@@ -5,3 +5,11 @@ type: software
 version: "2.4.1-rc1"
 authors:
   - name: "Oral photograph segmentation study team"
+repository-code: "https://github.com/jialing-li1992/oral-segmentation-reproducibility"
+url: "https://github.com/jialing-li1992/oral-segmentation-reproducibility/releases/tag/v2.4.1-rc1"
+keywords:
+  - oral photograph segmentation
+  - cross-dataset evaluation
+  - reproducibility
+  - SMART-OM
+  - OralTriD

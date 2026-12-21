@@ -1,10 +1,17 @@
 # Oral photograph segmentation
 
-**Evaluation protocol sensitivity · v2.4.1-rc1 · Research software**
+**Evaluation protocol sensitivity** · [v2.4.1-rc1](https://github.com/jialing-li1992/oral-segmentation-reproducibility/releases/tag/v2.4.1-rc1) · [Citation](CITATION.cff)
 
 How much do patient grouping, duplicate photographs and encoder initialization change segmentation scores? This repository accompanies *Evaluation protocol sensitivity in oral photograph segmentation: patient grouping, duplicate-image handling, and bidirectional cross-dataset evaluation*. It contains the analysis code, aggregate results, synthetic examples and configuration records for SMART-OM and OralTriD.
 
 [Study package](reproduction/README.md) · [Data access](reproduction/DATA_ACCESS.md) · [Reproduction guide](reproduction/REPRODUCIBILITY.md) · [Rights and access](LICENSE_STATUS.md)
+
+## Choose a download
+
+| To do this | Download |
+|---|---|
+| Verify the code and aggregate results | [Repository source ZIP](https://github.com/jialing-li1992/oral-segmentation-reproducibility/archive/refs/tags/v2.4.1-rc1.zip). Extract it and run the check below from the directory containing `verify_release.py`. |
+| Match the manuscript supplement exactly | [Additional file 4](https://github.com/jialing-li1992/oral-segmentation-reproducibility/releases/download/v2.4.1-rc1/Additional-file-4-v2.4.1-rc1.zip) and its [SHA-256 checksum](https://github.com/jialing-li1992/oral-segmentation-reproducibility/releases/download/v2.4.1-rc1/SHA256SUMS.txt). Use the README inside that archive. |
 
 ## Check the results offline
 
@@ -25,7 +32,7 @@ A successful run reports `PASS`, verifies 298 files, and runs 2,388 checks of th
 | Does ImageNet initialization change the gap between transferred and within-dataset Dice? | [Paired design](reproduction/pretraining/README.md) · [Contrasts](reproduction/pretraining/aggregate/PRETRAINING_DICE_CONTRASTS.csv) | 24 paired-design fits, 48 selected and 48 final evaluations |
 | Does restricting the training labels or replacing draws from an empty reference affect Dice? | [Source analysis](reproduction/extensions/source/README.md) · [Results](reproduction/extensions/source/EXTENSION_REPORT.md) | 15 additional SegFormer fits, 30 selected and 30 final evaluations |
 
-The last two analyses were exploratory additions during peer review. On split 11, the ImageNet comparison used DeepLabV3+ with ResNet-50 and SegFormer MiT-B0, two training sources and three seeds. The source analysis used random initialization throughout. It reused three existing controls only for the empty-reference comparison. Similar label names do not establish clinical equivalence.
+The last two analyses were exploratory additions during peer review. The primary estimate for initialization is the change in the transfer gap, calculated as (cross-dataset Dice − within-dataset Dice) with ImageNet initialization minus the same gap with random initialization. On split 11, the ImageNet comparison used DeepLabV3+ with ResNet-50 and SegFormer MiT-B0, two training sources and three seeds. The source analysis used random initialization throughout. It reused three existing controls only for the empty-reference comparison. Similar label names do not establish clinical equivalence.
 
 ## Run the wider test suite
 
@@ -46,9 +53,9 @@ Run commands from the [full quick start](reproduction/REPRODUCIBILITY_QUICKSTART
 
 ## Package integrity and access
 
-The contents of [reproduction/](reproduction/) match the 298 files in the original **Additional file 4**. The repository adds this navigation page, citation and rights information, Git settings and the offline checker. The original archive and a Git source download therefore have different ZIP digests. The SHA-256 of the original attachment is `948c16d4595810eb6ad5da38d98a254c150c39cb6818dc41b0f55ef8bbe3423e`.
+The 298 files under [reproduction/](reproduction/) are byte-for-byte copies of **Additional file 4**. Statements about local review, pending distribution or the absence of a repository describe when that attachment was prepared. For the current software version and terms, see the [root citation](CITATION.cff) and [rights notice](LICENSE_STATUS.md). The repository adds this navigation page, citation and rights information, Git settings and the offline checker. The original archive and a Git source download therefore have different ZIP digests. The SHA-256 of the original attachment is `948c16d4595810eb6ad5da38d98a254c150c39cb6818dc41b0f55ef8bbe3423e`.
 
-SMART-OM is evaluated by patient. OralTriD is evaluated by unique image because patient linkage is unavailable. The repository excludes clinical photographs, masks, case scores and model weights. Keep restricted materials out of repositories, issues and build logs. The software is for research review and has no assigned open-source license or software DOI.
+SMART-OM is evaluated by patient. OralTriD is evaluated by unique image because patient linkage is unavailable. The repository excludes clinical photographs, masks, case scores and model weights. Keep restricted materials out of repositories, issues and build logs. This research software has no assigned open-source license or software DOI. It has not been validated for clinical use.
 
 ## Cite the data
 

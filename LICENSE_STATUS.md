@@ -1,6 +1,8 @@
 # Rights and access
 
-The software and the accompanying aggregate tables are provided as a research candidate for review. No open-source license has been assigned. The study team has not granted permission for public redistribution through this candidate. See the [software and dependency notices](reproduction/LICENSE_STATUS.md).
+This repository makes the study code and aggregate tables available for research review. No open-source license has been assigned. The repository grants no additional rights to redistribute the software or its derivatives beyond applicable law and the GitHub Terms of Service. Contact the rights holders for other uses. See the [software and dependency notices](reproduction/LICENSE_STATUS.md).
+
+The study attachment under `reproduction/` is preserved as prepared for manuscript review. Its distribution notes describe the original candidate.
 
 The source datasets and upstream model weights have separate terms. Obtain them from the original providers only after verifying that the intended use is permitted. No clinical images, case-level results, participant links, model checkpoints or third-party weights accompany this repository.
 
