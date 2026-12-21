@@ -1,0 +1,21 @@
+{
+  "model": "U-Net",
+  "initialization": "RANDOM_INITIALIZATION_FROM_SCRATCH",
+  "updates_per_source_max": 100,
+  "updates_per_source_actual": 4,
+  "sample_train_records_per_source": 32,
+  "sample_validation_records_per_source": 8,
+  "physical_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "training_seeds": [
+    101
+  ],
+  "split_seed": 11,
+  "split_protocols": {
+    "SMART-OM": "A-P",
+    "OralTriD": "B-D"
+  },
+  "no_test_records": true,
+  "smoke_results_excluded_from_formal_registry": true
+}

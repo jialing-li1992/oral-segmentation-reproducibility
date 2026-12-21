@@ -1,0 +1,18 @@
+{
+  "pool": "manifests/C1_SMART_PATIENT_POOL.csv",
+  "protocols": [
+    "A-I",
+    "A-P"
+  ],
+  "splits": [
+    11,
+    23,
+    37
+  ],
+  "main_split_seed": 11,
+  "sensitivity_models": [
+    "U-Net",
+    "SegFormer MiT-B0"
+  ],
+  "core_split_protocol": "C.5A frozen"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "DeepLabV3+",
+  "architecture": "DeepLabV3+",
+  "implementation_source": "D0_experiment_freeze/src/models.py::DeepLabV3Plus",
+  "package": "PyTorch / D0_experiment_freeze.src.models",
+  "package_version": "2.14.0",
+  "parameter_count": 40347041,
+  "initialization": "RANDOM_INITIALIZATION_FROM_SCRATCH; Kaiming Conv2d; truncated-normal Linear; no external weights",
+  "pretrained": false,
+  "input_channels": 3,
+  "output_channels": 1,
+  "target_resolution": [
+    512,
+    512
+  ],
+  "reference_source": "Chen et al., Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation, ECCV 2018",
+  "implementation_source_sha256": "58d69d94df9d3b255e460c38aef8862346dcee6ac32122ccd04bf55bff8903f8"
+}

@@ -1,0 +1,18 @@
+{
+  "batch": "V22-C3-01",
+  "frozen": "2026-12-19T22:44:48.105353+08:00",
+  "sha256": {
+    "C3_ADDITIONAL_SPLIT_MATRIX.csv": "6ef1716fa0c8090ca0f29aad57807bfd14cab6d8a6622207f4592205ff0b3911",
+    "C3_ADDITIONAL_SPLIT_PROTOCOL.md": "92e11fdb8b23b0d9e7249daf8ca2e04b66a51598e6d24f5ad94badac73daf69d",
+    "runs.csv": "d24ff9b17b297acc2683a0f6421088b4b7f16bac6358435d161eeb75ba28ad90",
+    "C3_EVALUATION_RUNS.csv": "48b0fe561fb9b28409902938d9ec9d578f7f95edf865e5b4ff4f8f927ae0b998",
+    "frozen_split_hashes.csv": "7dc6457ce7faea3b99691ed50516ec4e0cc9ee05b58ed3cd8d99206bfc8b537c",
+    "frozen_mask_cache_manifest.csv": "b5f607bba15306c59037caa460751b968f229b4c9f0624b5d29d458b24eecacc",
+    "c3_evaluate.py": "c05cdeb2ac258bfa78ec152b6a3b37c99394e94670e6608e13eac5c4b8cad655",
+    "analyze.py": "2cdb24071502d8b222e704ac971044dc477cb88baa3a41a77b54de591d70a805",
+    "models.py": "58d69d94df9d3b255e460c38aef8862346dcee6ac32122ccd04bf55bff8903f8",
+    "dataset.py": "78b8830b29b62fc7a6a21d9e35a722d8117f453d0fd80fb9002658c28c51cc1b",
+    "data.py": "9fda90dd50f45dd47a78fde521877ac75ea69c751dd2c8c168ef26e574a68b45",
+    "metrics.py": "dbc219662b7c5cca35bec0321befce4aa180f083494468c12d0649fedfd4c03d"
+  }
+}

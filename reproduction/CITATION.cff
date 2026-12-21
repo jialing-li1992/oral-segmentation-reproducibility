@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "This local release candidate has no assigned DOI. Confirm software attribution before publication. Cite the associated manuscript and both upstream datasets."
+title: "Oral photograph segmentation: evaluation protocol sensitivity and reproducibility materials"
+type: software
+version: "2.4.1-rc1"
+authors:
+  - name: "Oral photograph segmentation study team"
+references:
+  - type: data
+    title: "SMART-OM v1"
+    doi: "10.6084/m9.figshare.31341790.v1"
+    authors:
+      - name: "SMART-OM dataset authors"
+  - type: data
+    title: "OralTriD v2"
+    doi: "10.5281/zenodo.15702341"
+    authors:
+      - name: "OralTriD dataset authors"

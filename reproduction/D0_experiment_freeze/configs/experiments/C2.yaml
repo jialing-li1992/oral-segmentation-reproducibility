@@ -1,0 +1,19 @@
+{
+  "pool": "manifests/C2_ORALTRID_POOL.csv",
+  "protocols": [
+    "B-R",
+    "B-G",
+    "B-D"
+  ],
+  "splits": [
+    11,
+    23,
+    37
+  ],
+  "main_split_seed": 11,
+  "sensitivity_models": [
+    "U-Net",
+    "SegFormer MiT-B0"
+  ],
+  "core_split_protocol": "C.5A frozen"
+}

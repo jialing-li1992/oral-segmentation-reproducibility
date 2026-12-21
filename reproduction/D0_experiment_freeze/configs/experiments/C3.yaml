@@ -1,0 +1,13 @@
+{
+  "smart_pool": "manifests/C3_SMART_POOL.csv",
+  "oraltrid_pool": "manifests/C3_ORALTRID_POOL.csv",
+  "smart_split": "frozen_splits/C3_smart_seed11.csv",
+  "oraltrid_reference": "frozen_splits/C3_oraltrid_seed11.csv",
+  "training": "none; reuse C1 A-P / C2 B-D checkpoints",
+  "evaluation_directions": [
+    "SMART-OM→SMART-OM",
+    "SMART-OM→OralTriD",
+    "OralTriD→OralTriD",
+    "OralTriD→SMART-OM"
+  ]
+}
