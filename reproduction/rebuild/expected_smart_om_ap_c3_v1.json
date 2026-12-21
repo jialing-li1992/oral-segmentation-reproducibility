@@ -1,0 +1,167 @@
+{
+  "pool": {
+    "eligibility_records": 326,
+    "eligible_records": 280,
+    "eligible_patients": 139,
+    "c3_records": 117,
+    "c3_patients": 62
+  },
+  "ap": {
+    "11": {
+      "records_by_role": {
+        "train": 162,
+        "validation": 59,
+        "test": 59
+      },
+      "patients_by_role": {
+        "train": 88,
+        "validation": 26,
+        "test": 25
+      },
+      "unique_images_by_role": {
+        "train": 162,
+        "validation": 58,
+        "test": 59
+      },
+      "patient_overlap_pairs": 0,
+      "image_overlap_pairs": 0,
+      "semantic_sha256": "748ef78fe9f6c782d894a604c979a2e89edb5f92e131085864b52a0bd812e249",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0
+      }
+    },
+    "23": {
+      "records_by_role": {
+        "train": 162,
+        "validation": 59,
+        "test": 59
+      },
+      "patients_by_role": {
+        "train": 88,
+        "validation": 26,
+        "test": 25
+      },
+      "unique_images_by_role": {
+        "train": 162,
+        "validation": 58,
+        "test": 59
+      },
+      "patient_overlap_pairs": 0,
+      "image_overlap_pairs": 0,
+      "semantic_sha256": "eabf06c9e54102b0be456b8178a0afdd7506b953cdd2bf4b58c46f8ec122f297",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0
+      }
+    },
+    "37": {
+      "records_by_role": {
+        "train": 162,
+        "validation": 59,
+        "test": 59
+      },
+      "patients_by_role": {
+        "train": 88,
+        "validation": 26,
+        "test": 25
+      },
+      "unique_images_by_role": {
+        "train": 162,
+        "validation": 59,
+        "test": 58
+      },
+      "patient_overlap_pairs": 0,
+      "image_overlap_pairs": 0,
+      "semantic_sha256": "5a2be40d6e6c2b2362ce2e83e38da981d69e9c44b56fc75852656f38c5a0be6a",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0
+      }
+    }
+  },
+  "c3": {
+    "11": {
+      "records_by_role": {
+        "train": 66,
+        "validation": 25,
+        "test": 26
+      },
+      "patients_by_role": {
+        "train": 30,
+        "validation": 16,
+        "test": 16
+      },
+      "unique_images_by_role": {
+        "train": 66,
+        "validation": 25,
+        "test": 26
+      },
+      "patient_overlap_pairs": 0,
+      "image_overlap_pairs": 0,
+      "semantic_sha256": "e62647ee9d87a6b9abca204c76bb82e31aebf077c882b6368efd26b97b3f5976",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0,
+        "source_ap_file_hash_matches": true
+      }
+    },
+    "23": {
+      "records_by_role": {
+        "train": 66,
+        "validation": 25,
+        "test": 26
+      },
+      "patients_by_role": {
+        "train": 30,
+        "validation": 16,
+        "test": 16
+      },
+      "unique_images_by_role": {
+        "train": 66,
+        "validation": 25,
+        "test": 26
+      },
+      "patient_overlap_pairs": 0,
+      "image_overlap_pairs": 0,
+      "semantic_sha256": "ad173ddb192b33e28e9dc12403ff6884671fb27289c7f6ca1574b6ba33144293",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0,
+        "source_ap_file_hash_matches": true
+      }
+    },
+    "37": {
+      "records_by_role": {
+        "train": 66,
+        "validation": 25,
+        "test": 26
+      },
+      "patients_by_role": {
+        "train": 30,
+        "validation": 16,
+        "test": 16
+      },
+      "unique_images_by_role": {
+        "train": 66,
+        "validation": 25,
+        "test": 26
+      },
+      "patient_overlap_pairs": 0,
+      "image_overlap_pairs": 0,
+      "semantic_sha256": "76471293678170e58d4809d14d9490d35a1fad14887638f690fab3ac3d6ab3ce",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0,
+        "source_ap_file_hash_matches": true
+      }
+    }
+  },
+  "status": "VERIFIED"
+}

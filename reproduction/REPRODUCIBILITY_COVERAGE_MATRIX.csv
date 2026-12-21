@@ -1,0 +1,25 @@
+﻿module,level,entry,verified_scope,evidence,limitation
+"Source pairing, eligibility, polygon masks",4,"A3_data_canonicalization/scripts, D0_experiment_freeze/src/data.py",Two authorized upstream releases,docs/VALIDATION.md,Local verification of specified versions
+"A-I, A-P, B-R, B-G, B-D and C3",4,rebuild/all_protocols.py,21 ordered partitions and 3 common reference maps,docs/VALIDATION.md,OralTriD patient linkage unknown
+SMART-OM patient overlap and exact-image isolation,4,scripts/audit_splits.py,"24 files, 120 S4 fields",docs/VALIDATION.md,Historical exposure comparisons retained
+Near candidates and controlled allocation,4,rebuild/all_protocols.py --controlled,"C1, C2-A and C2-B ordered members, references and weights",docs/VALIDATION.md,Candidate review is not clinical adjudication
+Five local models and validation-winner loading,4,scripts/check_archive.py,95 original source winners with 6000 steps and 60 validation entries per fit,docs/VALIDATION.md,No historical retraining
+Historical portable training and restart,3,scripts/historical.py exercise,U-Net CPU synthetic restart after update 1,docs/VALIDATION.md,Full portable reconstruction not trained
+Historical portable inference and scoring,3,scripts/historical.py exercise,Generated RGB and polygon through original-space scoring,docs/VALIDATION.md,Exact CUDA reproduction not tested
+"Controlled training, inference and C2-C reference switching",3,verify_candidate.py --smoke,"Both representative networks, 14 synthetic fits and 18 synthetic inference passes",docs/VALIDATION.md,No new real controlled fits
+"Historical C1, C2, C3 case uncertainty",4,scripts/recalculate.py,"16850 archived rows, including 1908 fixed-reference replacements",docs/VALIDATION.md,Restricted scores required
+C3 historical Dice pairs,4,transfer/check_historical_pairs.py,"60 archive cells, 30 seed contrasts and 10 paired intervals",docs/VALIDATION.md,Stored score replay
+Controlled formal estimates,4,replication/verify_controlled_archive.py,"8664 archived score rows, 220 pooled and 660 seedwise",docs/VALIDATION.md,Restricted original export required
+Controlled complete tables and independent score replay,4,scripts/recalculate.py,"S1–S4, 312/936/192/96 rows",docs/VALIDATION.md,Ordered restricted grid required
+C1 synthetic patient union,3,supplement/c1_patient_union_bootstrap/historical_c1_union_bootstrap.py,"Point 0.25, interval [-0.0625, 0.50], 4673 of 5000 draws",docs/VALIDATION.md,Synthetic only
+Manuscript Tables 10–17,4,scripts/manuscript_tables.py,672 display cells from recomputation plus design aggregates,docs/VALIDATION.md,Table 10 uses archived matching and partition summaries
+Case export minimization,4,scripts/export_scores.py,"No original IDs or paths exported, cross-arm ordinal order retained",docs/VALIDATION.md,Still restricted
+Legacy CUDA queue and original archive orchestration,2,D0_experiment_freeze/scripts,Code provenance,docs/VALIDATION.md,Requires original archive and approved CUDA environment
+Post-review split extension,4,c3_additional/,24 real evaluation cells with 2224 saved masks,supplement/c3_additional/C3_INDEPENDENT_VERIFICATION.md,"Internal check, training seed 101 only"
+Historical C3 aggregate checker,3,scripts/check_c3_v2.py,Historical summary and fault injection,docs/VALIDATION.md,Arithmetic and structure only
+New C3 from upstream annotations,4,c3_additional/raw_replay.py,All 2224 restored predictions and 556 reconstructed references,supplement/c3_additional/C3_INDEPENDENT_VERIFICATION.md,Requires approved predictions
+Nine historical figures,4,figures/plot.py,Reconstruction from aggregate data,docs/VALIDATION.md,Bitmap exact under original plotting environment only
+V2.4 aggregate replay,2,pretraining/replay.py,288 contrast rows and 28 plotted values,pretraining/aggregate,Case intervals require restricted scores
+V2.4 controlled workflow,4,pretraining/README.md,24 fits and 96 evaluations including final step,pretraining/aggregate/FIT_AUDIT.csv,Exact private archive and model clearance required
+V2.4.1 aggregate arithmetic,2,extensions/source/check_source.py,80 rows across two checkpoints and 200 arithmetic checks,extensions/source/EXTENSION_REPORT.md,No clinical data required
+V2.4.1 controlled replay,4,extensions/source/source_replay.py,"15 new fits and 60 new evaluations, with three previous B-D scratch controls",extensions/source/README.md,"Separate access to case records, masks or training inputs depending on replay route"

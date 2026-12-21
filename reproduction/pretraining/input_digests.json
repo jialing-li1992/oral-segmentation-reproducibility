@@ -1,0 +1,19 @@
+{
+  "audit": "142f2eea92ab9ad367ca8e56c6d3b0e5eb95a5ffb5a7b47356248cc6764ef879",
+  "archive": {
+    "registry/frozen_split_hashes.csv": "7dc6457ce7faea3b99691ed50516ec4e0cc9ee05b58ed3cd8d99206bfc8b537c",
+    "registry/runs.csv": "d24ff9b17b297acc2683a0f6421088b4b7f16bac6358435d161eeb75ba28ad90",
+    "registry/C3_EVALUATION_RUNS.csv": "48b0fe561fb9b28409902938d9ec9d578f7f95edf865e5b4ff4f8f927ae0b998",
+    "frozen_splits/smart_ap_seed11.csv": "2c299905897a84351978f67977b79fc6e4aed6ce353a982e3906e20345b9e69e",
+    "frozen_splits/oraltrid_bd_seed11.csv": "bbc7faebe449d8bf238d817b899d803f55bfbf6148a19afb432053bd3e407a9b",
+    "frozen_splits/C3_smart_seed11.csv": "92c27973973ad3e014c39052282368e41d61d633811d2df92c622be2a69cf16a",
+    "frozen_splits/C3_oraltrid_seed11.csv": "5ec7d1cf897ac9789bb64d54900dace07879905b624297de1dcf8fbc9ea5819b",
+    "frozen_splits/oraltrid_frozen_test_reference.csv": "e776ce35b0802698296ae5530df9f72b9be50c938effdf262f49c4e3de1add44",
+    "registry/data_manifest_hashes.csv": "d3a822936bc6a32493c45183f5993128ad7f0f089117f4f0bfe5f6d9de6f4329",
+    "manifests/C1_SMART_PATIENT_POOL.csv": "7e48e4f27572aa21257179daeae682e663e4c1041aa394b69d29ed35b4ecd440",
+    "manifests/C2_ORALTRID_POOL.csv": "b7b161d22179b388fd513d8b389a426de02150c83118bd281a6ff173d98c4c35",
+    "data_validation/frozen_mask_cache_manifest.csv": "b5f607bba15306c59037caa460751b968f229b4c9f0624b5d29d458b24eecacc",
+    "manifests/smart_om_lesion_canonical.csv": "fc704bb68b9189397de4cf27500771cf0818409f8b094b5a4c17d9829cddbb6b",
+    "manifests/oraltrid_canonical.csv": "44d4a027b0653b24e2a1dec7b2608b871a6e1d5753308b5cc9fffe9a16423b89"
+  }
+}

@@ -1,0 +1,93 @@
+architecture,protocol,selected_optimizer_update,fits_at_selected_update
+U-Net,A-I,200,1
+U-Net,A-I,1200,1
+U-Net,A-I,1600,1
+U-Net,A-I,1700,1
+U-Net,A-I,2800,1
+U-Net,A-P,200,2
+U-Net,A-P,300,1
+U-Net,A-P,700,1
+U-Net,A-P,4400,1
+U-Net,B-R,1500,1
+U-Net,B-R,2100,1
+U-Net,B-R,2800,1
+U-Net,B-R,4000,1
+U-Net,B-R,4600,1
+U-Net,B-G,1600,1
+U-Net,B-G,2400,1
+U-Net,B-G,2700,1
+U-Net,B-G,5200,1
+U-Net,B-G,5800,1
+U-Net,B-D,1400,1
+U-Net,B-D,2200,1
+U-Net,B-D,2300,1
+U-Net,B-D,2700,1
+U-Net,B-D,3100,1
+Attention U-Net,A-I,800,1
+Attention U-Net,A-I,900,1
+Attention U-Net,A-I,4100,1
+Attention U-Net,A-P,400,1
+Attention U-Net,A-P,900,1
+Attention U-Net,A-P,1400,1
+Attention U-Net,B-R,4000,1
+Attention U-Net,B-R,4600,1
+Attention U-Net,B-R,4800,1
+Attention U-Net,B-G,2700,1
+Attention U-Net,B-G,5200,1
+Attention U-Net,B-G,5800,1
+Attention U-Net,B-D,1800,1
+Attention U-Net,B-D,2200,1
+Attention U-Net,B-D,4000,1
+DeepLabV3+,A-I,300,1
+DeepLabV3+,A-I,2900,1
+DeepLabV3+,A-I,4100,1
+DeepLabV3+,A-P,200,2
+DeepLabV3+,A-P,300,1
+DeepLabV3+,B-R,1000,1
+DeepLabV3+,B-R,1500,1
+DeepLabV3+,B-R,1900,1
+DeepLabV3+,B-G,1500,1
+DeepLabV3+,B-G,4400,1
+DeepLabV3+,B-G,5200,1
+DeepLabV3+,B-D,3100,1
+DeepLabV3+,B-D,3200,1
+DeepLabV3+,B-D,4900,1
+SegNet,A-I,1100,1
+SegNet,A-I,1400,1
+SegNet,A-I,1800,1
+SegNet,A-P,100,1
+SegNet,A-P,400,1
+SegNet,A-P,1800,1
+SegNet,B-R,2600,1
+SegNet,B-R,3100,1
+SegNet,B-R,3800,1
+SegNet,B-G,4000,1
+SegNet,B-G,4200,1
+SegNet,B-G,4600,1
+SegNet,B-D,3100,1
+SegNet,B-D,4000,1
+SegNet,B-D,4900,1
+SegFormer MiT-B0,A-I,1300,1
+SegFormer MiT-B0,A-I,2100,1
+SegFormer MiT-B0,A-I,2500,1
+SegFormer MiT-B0,A-I,2600,1
+SegFormer MiT-B0,A-I,2900,1
+SegFormer MiT-B0,A-P,1900,1
+SegFormer MiT-B0,A-P,2100,1
+SegFormer MiT-B0,A-P,2200,1
+SegFormer MiT-B0,A-P,2700,1
+SegFormer MiT-B0,A-P,3100,1
+SegFormer MiT-B0,B-R,1400,1
+SegFormer MiT-B0,B-R,2300,1
+SegFormer MiT-B0,B-R,2400,1
+SegFormer MiT-B0,B-R,2600,1
+SegFormer MiT-B0,B-R,3500,1
+SegFormer MiT-B0,B-G,1500,1
+SegFormer MiT-B0,B-G,2000,1
+SegFormer MiT-B0,B-G,2100,1
+SegFormer MiT-B0,B-G,2500,1
+SegFormer MiT-B0,B-G,4100,1
+SegFormer MiT-B0,B-D,1700,2
+SegFormer MiT-B0,B-D,2100,1
+SegFormer MiT-B0,B-D,2500,1
+SegFormer MiT-B0,B-D,2600,1

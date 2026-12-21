@@ -1,0 +1,11 @@
+Design feature,C1  SMART-OM,C2-A  OralTriD
+Test per arm,"25 images, 25 patients",160 image identities
+Validation per arm,"15 images, 15 patients",157 image identities
+Training per arm,"170 images, 98 patients",430 image identities
+Shared training base,"145 images, 73 patients",414 identities
+Replacement,One other photo of each test patient,Same test photo with a different mask
+Exact match variables,"Category, diagnosis set, site, area band, 500-pixel width and height bins","Category, area band and exact width and height"
+Matched pairs,25 / 25,16 / 16
+"Mean area (%), donor / replacement",20.99 / 21.28,5.35 / 5.37
+"Absolute area gap (pp), median / max",0.720 / 2.688,0.029 / 0.297
+"Log-size gap, median / max",0.056 / 0.160,0.000 / 0.000

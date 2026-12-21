@@ -1,0 +1,6 @@
+# 纯合成 CPU 冒烟的直接依赖，使用 Python 3.12。
+numpy==2.5.3
+pillow==12.3.0
+pytest==9.1.1
+scipy==1.18.1
+torch==2.14.0

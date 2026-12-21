@@ -1,0 +1,7 @@
+Model,Quantity,Canonical,Alternate,"Change, pp [95% CI]"
+U-Net,Isolated (%),60.65,60.18,"−0.47 [−3.01, 1.46]"
+U-Net,Exposed (%),70.85,71.45,"+0.60 [−1.47, 2.42]"
+U-Net,Arm gap (pp),+10.19,+11.27,"+1.07 [−0.09, 2.87]"
+SegFormer,Isolated (%),40.46,40.99,"+0.53 [−1.05, 2.20]"
+SegFormer,Exposed (%),42.72,43.35,"+0.63 [−0.76, 2.14]"
+SegFormer,Arm gap (pp),+2.26,+2.36,"+0.10 [−0.30, 0.59]"

@@ -1,0 +1,149 @@
+{
+  "run_id": "P24_SEGFORMER_B-D_PRETRAINED_303",
+  "architecture": "SEGFORMER",
+  "source": "OralTriD",
+  "protocol": "B-D",
+  "init": "PRETRAINED",
+  "seed": 303,
+  "split_seed": 11,
+  "model": "SegFormer MiT-B0",
+  "training": {
+    "input": {
+      "color": "RGB",
+      "target_height": 512,
+      "target_width": 512,
+      "aspect_ratio_preserved": true,
+      "resize": "bilinear",
+      "padding": "centered_black",
+      "save_spatial_metadata": [
+        "scale",
+        "padding_left",
+        "padding_right",
+        "padding_top",
+        "padding_bottom"
+      ]
+    },
+    "mask": {
+      "foreground": 1,
+      "background": 0,
+      "resize_interpolation": "nearest",
+      "padding_valid_mask": true,
+      "exclude_invalid_pixels_from_loss_and_metrics": true
+    },
+    "augmentation": {
+      "train_only": true,
+      "horizontal_flip_probability": 0.5,
+      "rotation_degrees": [
+        -15,
+        15
+      ],
+      "brightness_factor": [
+        0.85,
+        1.15
+      ],
+      "contrast_factor": [
+        0.85,
+        1.15
+      ],
+      "image_mask_geometry_synchronized": true,
+      "forbidden": [
+        "random_crop",
+        "CutMix",
+        "MixUp",
+        "Mosaic",
+        "elastic_deformation",
+        "test-derived crop",
+        "lesion-centered crop",
+        "diffusion synthetic images"
+      ]
+    },
+    "initialization": "PRETRAINED",
+    "loss": {
+      "name": "0.5 * BCEWithLogitsLoss + 0.5 * foreground Dice loss",
+      "bce_weight": 0.5,
+      "dice_weight": 0.5,
+      "dice_smooth": 1e-06,
+      "valid_pixel_mask_supported": true
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001
+    },
+    "schedule": {
+      "name": "linear warmup then cosine decay",
+      "warmup_optimizer_updates": 300,
+      "total_optimizer_updates": 6000,
+      "minimum_learning_rate": 1e-06,
+      "validation_interval_updates": 100
+    },
+    "batch": {
+      "effective_batch_size": 8,
+      "physical_batch_size": 1,
+      "gradient_accumulation_steps": 8
+    },
+    "mixed_precision": false,
+    "checkpoint": {
+      "save_best_validation_dice": true,
+      "save_final_step_6000": true,
+      "best_selection_source": "source validation set only",
+      "target_dataset_never_selects_checkpoint": true
+    },
+    "prediction_threshold": {
+      "probability_gte": 0.5,
+      "test_or_target_tuning": false
+    },
+    "metrics": {
+      "primary": "foreground Dice",
+      "secondary": [
+        "foreground IoU",
+        "pixel precision",
+        "pixel recall"
+      ],
+      "boundary": [
+        "ASSD",
+        "HD95"
+      ],
+      "boundary_spaces": [
+        "original pixels",
+        "normalized by image diagonal"
+      ],
+      "evaluate_after_unpadding_and_restore_to_original_resolution": true,
+      "precision_zero_predictions": "NA",
+      "empty_prediction_boundary": "NA; set empty_prediction_failure=true"
+    },
+    "training_seeds": [
+      303
+    ],
+    "forbidden_initialization": [
+      "COCO",
+      "medical pretrained",
+      "foundation model"
+    ],
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "device": "mps",
+  "dtype": "float32",
+  "updates": 6000,
+  "draws": 48000,
+  "full_finetune": true,
+  "historical_config_hash": "e041f8db2f7307546e60e6af31f3b12f29a58dfbe9f19ddd702fdee61881bfc9",
+  "split_hash": "bbc7faebe449d8bf238d817b899d803f55bfbf6148a19afb432053bd3e407a9b",
+  "reference_digest": {
+    "SMART-OM": "1a0106150f559664aa8b226285675ee4afd75c96d18ddb446298794a5174e3bf",
+    "OralTriD": "17e6654e20f4a0bc269a973df7c434dc0806781c58b83ddfa60a44a73b1b62ff"
+  },
+  "checkpoint_rule": "earliest maximum source validation Dice",
+  "weights": "nvidia/mit-b0@80983a413c30d36a39c20203974ae7807835e2b4 conditional on license, source verification, mapping and smoke test"
+}

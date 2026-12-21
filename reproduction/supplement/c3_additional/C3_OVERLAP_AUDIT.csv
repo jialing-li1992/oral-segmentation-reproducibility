@@ -1,0 +1,46 @@
+split_seed,scope,left,right,exact_images,reference_arrays,patients,near_candidates
+11,SMART-OM,train,validation,0,0,0,0
+11,SMART-OM,train,test,0,0,0,0
+11,SMART-OM,validation,test,0,0,0,0
+11,OralTriD,train,validation,0,0,unknown,8
+11,OralTriD,train,test,0,0,unknown,9
+11,OralTriD,validation,test,0,0,unknown,0
+11,SMART-OM vs OralTriD,train,train,0,0,unknown,0
+11,SMART-OM vs OralTriD,train,validation,0,0,unknown,0
+11,SMART-OM vs OralTriD,train,test,0,0,unknown,0
+11,SMART-OM vs OralTriD,validation,train,0,0,unknown,0
+11,SMART-OM vs OralTriD,validation,validation,0,0,unknown,0
+11,SMART-OM vs OralTriD,validation,test,0,0,unknown,0
+11,SMART-OM vs OralTriD,test,train,0,0,unknown,0
+11,SMART-OM vs OralTriD,test,validation,0,0,unknown,0
+11,SMART-OM vs OralTriD,test,test,0,0,unknown,0
+23,SMART-OM,train,validation,0,0,0,0
+23,SMART-OM,train,test,0,0,0,0
+23,SMART-OM,validation,test,0,0,0,0
+23,OralTriD,train,validation,0,0,unknown,6
+23,OralTriD,train,test,0,0,unknown,9
+23,OralTriD,validation,test,0,0,unknown,3
+23,SMART-OM vs OralTriD,train,train,0,0,unknown,0
+23,SMART-OM vs OralTriD,train,validation,0,0,unknown,0
+23,SMART-OM vs OralTriD,train,test,0,0,unknown,0
+23,SMART-OM vs OralTriD,validation,train,0,0,unknown,0
+23,SMART-OM vs OralTriD,validation,validation,0,0,unknown,0
+23,SMART-OM vs OralTriD,validation,test,0,0,unknown,0
+23,SMART-OM vs OralTriD,test,train,0,0,unknown,0
+23,SMART-OM vs OralTriD,test,validation,0,0,unknown,0
+23,SMART-OM vs OralTriD,test,test,0,0,unknown,0
+37,SMART-OM,train,validation,0,0,0,0
+37,SMART-OM,train,test,0,0,0,0
+37,SMART-OM,validation,test,0,0,0,0
+37,OralTriD,train,validation,0,0,unknown,9
+37,OralTriD,train,test,0,0,unknown,7
+37,OralTriD,validation,test,0,0,unknown,3
+37,SMART-OM vs OralTriD,train,train,0,0,unknown,0
+37,SMART-OM vs OralTriD,train,validation,0,0,unknown,0
+37,SMART-OM vs OralTriD,train,test,0,0,unknown,0
+37,SMART-OM vs OralTriD,validation,train,0,0,unknown,0
+37,SMART-OM vs OralTriD,validation,validation,0,0,unknown,0
+37,SMART-OM vs OralTriD,validation,test,0,0,unknown,0
+37,SMART-OM vs OralTriD,test,train,0,0,unknown,0
+37,SMART-OM vs OralTriD,test,validation,0,0,unknown,0
+37,SMART-OM vs OralTriD,test,test,0,0,unknown,0

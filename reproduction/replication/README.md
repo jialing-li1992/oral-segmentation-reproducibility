@@ -1,0 +1,3 @@
+# Archived controlled analysis
+
+Use the six original exports to run the commands in [the controlled-access guide](../RESTRICTED_REPRODUCTION_GUIDE.md). The prespecified estimator is preserved verbatim in [method_code](../supplement/method_code/README.md). The wrapper compares every key in the prespecified subset, ensures the estimator and aggregate checker match their recorded digests and optionally compares the independent score-cache analysis to Controlled S1–S4. It creates a new report outside the sealed copy. Treat the report and source archive as controlled. Ordinal-score replay has a different input schema.

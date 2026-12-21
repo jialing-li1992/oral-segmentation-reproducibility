@@ -1,0 +1,16 @@
+{
+  "datasets": {
+    "SMART-OM": {"operations": {
+      "real_manifest_build": {"status": "HOLD", "evidence": []},
+      "train": {"status": "HOLD", "evidence": []},
+      "inference": {"status": "HOLD", "evidence": []},
+      "rescore_saved_masks": {"status": "HOLD", "evidence": []}
+    }},
+    "OralTriD": {"operations": {
+      "real_manifest_build": {"status": "HOLD", "evidence": []},
+      "train": {"status": "HOLD", "evidence": []},
+      "inference": {"status": "HOLD", "evidence": []},
+      "rescore_saved_masks": {"status": "HOLD", "evidence": []}
+    }}
+  }
+}

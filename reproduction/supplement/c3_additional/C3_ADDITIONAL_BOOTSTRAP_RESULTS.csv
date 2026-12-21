@@ -1,0 +1,97 @@
+model,split_seed,training_seed,target,unit,images,units,metric,finite_units_within,finite_units_cross,ci_low,ci_high,valid_replicates,replicates,bootstrap_seed,method,generator
+U-Net,11,101,SMART-OM,patient,26,16,dice,16,16,-0.6887352481683265,-0.4927621637989036,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,iou,16,16,-0.5430911949705309,-0.37627887128148124,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,precision,16,12,-0.48139363276637204,0.11979294287806842,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,recall,16,16,-0.7726869355108034,-0.5311667655070054,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,assd,16,12,79.45988385682843,315.70009127756333,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,hd95,16,12,118.22557015471904,481.9012332604995,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,normalized_assd,16,12,0.06011989058185175,0.19713356746036406,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,SMART-OM,patient,26,16,normalized_hd95,16,12,0.08649372605542935,0.29801264797833615,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,dice,16,16,-0.6158545436128644,-0.38190252279088777,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,iou,16,16,-0.4989064385712339,-0.2921798651991994,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,precision,16,10,-0.40214701322446067,0.18378703841091423,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,recall,16,16,-0.7663064300411101,-0.526006762512524,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,assd,16,10,68.40528515830259,215.72481431923214,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,hd95,16,10,64.53126955194166,409.7764354291943,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,normalized_assd,16,10,0.05533647591976898,0.1788325814027408,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,SMART-OM,patient,26,16,normalized_hd95,16,10,0.06951108399533547,0.3169726994225612,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,dice,16,16,-0.6008669878081597,-0.35591700762504563,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,iou,16,16,-0.4552412964677421,-0.2556760987792142,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,precision,16,10,-0.1908823137858996,0.29172967093183694,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,recall,16,16,-0.8415795695166712,-0.6782018690426951,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,assd,16,10,-9.376186411791718,156.82160856049987,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,hd95,16,10,-28.571736963554788,306.29294020512725,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,normalized_assd,16,10,0.0009620813829949052,0.10323559579247682,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,SMART-OM,patient,26,16,normalized_hd95,16,10,-0.010509299721744818,0.19969224713887523,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,dice,160,160,-0.31388871634184506,-0.22829489465066702,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,iou,160,160,-0.2825269801980473,-0.20578663808080924,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,precision,152,160,-0.4824765246751372,-0.3852628194496836,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,recall,160,160,-0.06806278901717075,0.054453704137274024,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,assd,152,160,137.60260214904685,216.7548689029462,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,hd95,152,160,235.50523099346256,386.0163665925157,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,normalized_assd,152,160,0.03809373950400452,0.0600061581921958,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,11,101,OralTriD,unique_image_identity,160,160,normalized_hd95,152,160,0.06519698596671869,0.10686430840406506,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,dice,159,159,-0.29000961209611287,-0.1955326532634465,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,iou,159,159,-0.2682619374204676,-0.18669437904582642,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,precision,143,151,-0.5411067061482359,-0.44259802122517183,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,recall,159,159,0.08967254217310054,0.22101148547332156,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,assd,143,151,148.20933366954395,237.8471462166329,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,hd95,143,151,302.20934185864024,457.5656525192105,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,normalized_assd,143,151,0.041030094349191824,0.0658453189710268,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,23,101,OralTriD,unique_image_identity,159,159,normalized_hd95,143,151,0.08366327209401131,0.12667192698991697,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,dice,159,159,-0.31902794871070816,-0.2384057544633443,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,iou,159,159,-0.28461327167006606,-0.21326418896647084,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,precision,149,159,-0.5154358586671755,-0.42398166636235946,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,recall,159,159,0.12457883844714285,0.2325725921406158,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,assd,149,159,215.5383787541672,285.44334716144925,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,hd95,149,159,379.12259268741275,509.01605038259623,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,normalized_assd,149,159,0.05966938651700185,0.07902179421099481,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+U-Net,37,101,OralTriD,unique_image_identity,159,159,normalized_hd95,149,159,0.10495584429627104,0.14091539348673693,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,dice,16,16,-0.5307508693510223,-0.30553643846538486,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,iou,16,16,-0.43249102628000885,-0.2360055170935162,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,precision,16,16,-0.23160282082149336,0.06643864535455826,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,recall,16,16,-0.7326549393143714,-0.4420343607758551,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,assd,16,16,11.021694301107589,125.2836383877586,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,hd95,16,16,-10.04280204258405,197.59326028279585,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,normalized_assd,16,16,0.008531554758694621,0.06875457790390384,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,SMART-OM,patient,26,16,normalized_hd95,16,16,-0.0051140072302641925,0.11492320838782562,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,dice,16,16,-0.5152533812273947,-0.27339885640918765,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,iou,16,16,-0.44193497978326113,-0.23501293616231347,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,precision,16,16,-0.09595964213321569,0.09369755317072506,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,recall,16,16,-0.6800902060896499,-0.44059922476942504,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,assd,16,16,34.44729332075987,152.32791444813077,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,hd95,16,16,60.0597791929352,255.88961646464668,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,normalized_assd,16,16,0.021311806309654308,0.08760225166429111,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,SMART-OM,patient,26,16,normalized_hd95,16,16,0.03429978534539436,0.15839723048242416,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,dice,16,16,-0.39513425570963695,-0.08483488366848517,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,iou,16,16,-0.3258572077980671,-0.058636828651588195,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,precision,16,16,-0.0005726565079796873,0.317296660195226,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,recall,16,16,-0.6962761609606144,-0.42219574012858757,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,assd,16,16,-35.96766082509958,193.90090596170631,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,hd95,16,16,-73.95781174294582,242.06746433385078,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,normalized_assd,16,16,-0.015430652241858911,0.11334211947857457,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,SMART-OM,patient,26,16,normalized_hd95,16,16,-0.031102013207419416,0.14487931654037797,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,dice,160,160,-0.2709083533090436,-0.21079815676047914,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,iou,160,160,-0.2237068200961222,-0.17006943882204179,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,precision,160,160,-0.3890552028327339,-0.3057604938973635,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,recall,160,160,0.3713564108674038,0.4613427249408186,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,assd,160,160,332.8442117911828,388.94634325148905,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,hd95,160,160,485.50286125173795,572.3424227604585,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,normalized_assd,160,160,0.0921441927795466,0.10767543963164776,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,11,101,OralTriD,unique_image_identity,160,160,normalized_hd95,160,160,0.13440603038116786,0.15844659053839524,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,dice,159,159,-0.22571051724679841,-0.1628085445514044,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,iou,159,159,-0.191586659857807,-0.1357722986790607,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,precision,157,159,-0.3552946881521842,-0.28182924256917524,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,recall,159,159,0.28383630062441073,0.36939401682414025,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,assd,157,159,234.22834064646878,284.6608906487049,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,hd95,157,159,331.94156063069704,419.4795395493428,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,normalized_assd,157,159,0.06484349317302214,0.0788051798875432,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,23,101,OralTriD,unique_image_identity,159,159,normalized_hd95,157,159,0.09189430391383116,0.11612821310998103,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,dice,159,159,-0.29030952615731676,-0.22853222300722328,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,iou,159,159,-0.23935766959400426,-0.18321671754866314,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,precision,159,159,-0.3260948972851682,-0.25349783964420247,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,recall,159,159,0.2294702524525148,0.31162995249555436,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,assd,159,159,354.9461218148979,423.0676512780563,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,hd95,159,159,469.911452660919,559.0593391461751,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,normalized_assd,159,159,0.0982628590680837,0.11712154166169553,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64
+SegFormer MiT-B0,37,101,OralTriD,unique_image_identity,159,159,normalized_hd95,159,159,0.13008972350845466,0.1547693175863595,5000,5000,20260927,"shared multinomial frequencies, percentile",PCG64

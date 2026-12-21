@@ -1,0 +1,9 @@
+# Target and isolation audit
+
+Each A-P test subset was filtered for OPMD before checking identity uniqueness. All three contained 26 unique photographs from 16 verified patient groups. Their union was 56 photographs and 34 patients. The dual-labelled photograph was absent from split-11 and split-23 target tests. Split 37 used its OPMD reference for both source models in each architecture, whereas C1 used the normal-variation record. No new target selection followed scoring.
+
+The conflict-excluded B-D targets included 160, 159 and 159 unique images, with 379 across the three splits. We checked the split-11 reference entries and canonical order against the two D2.1 maps. No artificial balancing was applied. Subject and lesion records are unavailable. Do not infer identities from filenames or similarity.
+
+No exact images or identical reference arrays crossed development and testing within A-P or B-D. SMART-OM patient sets were disjoint across roles. No exact bytes or matching decoded pixels were recorded between the datasets. The historical candidate screen found no cross-dataset match at pHash distance ≤6 or dHash distance ≤8. These checks do not exclude all variants or patient overlap. All 18 within-dataset pair counts were independently checked. OralTriD training/test counts were 9, 9 and 7, validation/test 0, 3 and 3. Splits 23 and 37 contained 27 distinct unresolved cross-role candidate pairs, including 17 involving testing. They were retained without adjudication. The source and target annotation tasks differ.
+
+Within each split all four predictions per target image have the same target key, grouping key and reference. The 556 target positions yielded 2,224 saved predictions. The identity-level roster and fingerprints are restricted. The accompanying cohort, exclusion, overlap and replay tables contain aggregates only.

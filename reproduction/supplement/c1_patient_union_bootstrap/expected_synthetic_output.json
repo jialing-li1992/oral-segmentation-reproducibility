@@ -1,0 +1,22 @@
+{
+  "contrast": "A-P minus A-I",
+  "point": 0.25,
+  "case_bootstrap_95_percent_interval": [
+    -0.0625,
+    0.5
+  ],
+  "arm_patients": {
+    "A-I": 3,
+    "A-P": 3
+  },
+  "shared_patients": 2,
+  "union_patients": 4,
+  "calculable_patients": {
+    "A-I": 3,
+    "A-P": 2
+  },
+  "replicates": 5000,
+  "calculable_replicates": 4673,
+  "seed": 20260927,
+  "scope": "Historical partially overlapping case distributions, conditional on retained fits"
+}

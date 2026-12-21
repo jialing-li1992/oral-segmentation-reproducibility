@@ -1,0 +1,7 @@
+model,seed,registered_images,other_images,control_draws,weighted_arm_draws,other_control_draws,other_weighted_arm_draws,total_draws_per_arm
+U-Net,101,14,416,1562,3025,46438,44975,48000
+U-Net,202,14,416,1565,3029,46435,44971,48000
+U-Net,303,14,416,1562,3028,46438,44972,48000
+SegFormer MiT-B0,101,14,416,1562,3025,46438,44975,48000
+SegFormer MiT-B0,202,14,416,1565,3029,46435,44971,48000
+SegFormer MiT-B0,303,14,416,1562,3028,46438,44972,48000

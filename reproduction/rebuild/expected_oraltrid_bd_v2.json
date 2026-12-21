@@ -1,0 +1,67 @@
+{
+  "pool": {
+    "canonical_records": 808,
+    "excluded_cross_class_records": 2,
+    "eligible_records": 806,
+    "eligible_unique_images": 765,
+    "eligible_exact_duplicate_groups": 41
+  },
+  "seed11_reference": {
+    "records": 160,
+    "with_alternative_versions": 16,
+    "semantic_sha256": "2b703d191fd78ae61656319a765d6f701e087d6223b64134da8775f5428256e3",
+    "historical_comparison": {
+      "ordered_rows_match": true,
+      "historical_rows_missing": 0,
+      "unexpected_rebuilt_rows": 0
+    }
+  },
+  "splits": {
+    "11": {
+      "records": 765,
+      "records_by_role": {
+        "train": 448,
+        "validation": 157,
+        "test": 160
+      },
+      "unique_image_identities": 765,
+      "semantic_sha256": "187eee3687c7b45fc4416b2f4c6d53fb56dc5c67c0c5da0fc2f889d60f3d1329",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0
+      }
+    },
+    "23": {
+      "records": 765,
+      "records_by_role": {
+        "train": 450,
+        "validation": 156,
+        "test": 159
+      },
+      "unique_image_identities": 765,
+      "semantic_sha256": "e44933c391202ec020d383f4a96ee73631e9f0fb3fe7748573bb7ec0071b6490",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0
+      }
+    },
+    "37": {
+      "records": 765,
+      "records_by_role": {
+        "train": 448,
+        "validation": 158,
+        "test": 159
+      },
+      "unique_image_identities": 765,
+      "semantic_sha256": "50dc66dd5d12f8e1346db104bb3fba159ecd466315e67d758169706395e6c0f1",
+      "historical_comparison": {
+        "ordered_rows_match": true,
+        "historical_rows_missing": 0,
+        "unexpected_rebuilt_rows": 0
+      }
+    }
+  },
+  "status": "VERIFIED"
+}

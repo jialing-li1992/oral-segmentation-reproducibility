@@ -1,0 +1,4 @@
+split_seed,train_n,validation_n,test_n,train_test,validation_test,validation_test_only,triple_overlap,affected_runs
+11,469,162,160,11,5,5,0,15
+23,467,160,159,8,4,4,0,2
+37,469,163,159,9,5,5,0,2

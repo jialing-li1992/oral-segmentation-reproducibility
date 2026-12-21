@@ -1,0 +1,13 @@
+category,topic,summary
+coverage,cohort units,"Records, identities, references and known patients are reported separately."
+coverage,saved-score verification,A separate implementation checked historical saved predictions and reference lineage.
+coverage,fixed-target C3 comparison,Both sources use the same examples and reference inside each target.
+limitation,C1 composition,A-I and A-P compare different test sets even with shared bootstrap weights.
+limitation,C1 extra-split exposure,Two split-23 A-I fits had one exact-image train/test overlap.
+limitation,C2 combined changes,"B-R has train/test and validation/test identity overlaps, including train/test same-reference cases."
+limitation,checkpoint selection,Retrospective exclusions or weighting change several best steps without alternative test scores.
+limitation,conditioning on computability,Boundaries reflect a subset with defined distances. Report the failure denominator separately.
+limitation,C3 target size and compatibility,"The SMART-OM target is 16 patients. Disease mix, acquisition and reference definitions differ."
+limitation,OralTriD clustering,Unknown patient identities prevent patient-level interval estimates and independence claims.
+limitation,architecture and multiplicity,Pointwise within-model intervals do not test architecture-by-protocol interaction.
+limitation,clinical and training scope,From-scratch segmentation scores do not measure patient-level diagnostic accuracy.

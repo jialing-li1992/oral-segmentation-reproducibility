@@ -1,0 +1,5 @@
+# v2.4.0-rc1
+
+This candidate adds the exploratory ImageNet initialization comparison to the historical V2.2 engineering package. It includes all 24 frozen configurations, training and evaluation programs, deterministic encoder conversion, separate aggregate summaries, paired interaction analysis, software tests, independent verification and the plotting program for Figures S3 and S4. The local model implementations and scientific settings are unchanged. Synthetic verification uses disposable temporary directories. The distribution scheduler reads an optional future budget deadline from the environment. The study used its original prespecified cutoff. The legacy protocol, rebuild tools and historical tests remain available.
+
+The source inventory identifies each adapted or unchanged V2.4 study program. New package utilities handle input verification and aggregate arithmetic. The software remains a local candidate. No public repository, tag or DOI is asserted. Review source attribution, licensing and privacy obligations before any distribution. Weight and upstream data access must be arranged separately.

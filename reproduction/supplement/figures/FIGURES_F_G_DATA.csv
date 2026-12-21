@@ -1,0 +1,23 @@
+figure,comparison,row,estimate_pp,lower95_pp,upper95_pp
+F,"C1    Different photograph of the same patient, 25 patients",U-Net,-0.6044201325091481,-3.4236631228555665,2.490107346706285
+F,"C1    Different photograph of the same patient, 25 patients",SegFormer MiT-B0,-1.6640701616649323,-4.796609520969458,1.446056366217129
+F,"C2-A    Identical photograph, 16 exposed identities",U-Net,10.194679123636375,4.84494856874786,16.08405761516511
+F,"C2-A    Identical photograph, 16 exposed identities",SegFormer MiT-B0,2.25689004293006,-0.09104273372059865,4.6200735588264195
+F,C2-A    All 160 test identities,U-Net,0.33139566132545095,-1.0946249752110104,1.8198881306683896
+F,C2-A    All 160 test identities,SegFormer MiT-B0,0.10142264560715764,-0.7945816286098837,0.9672510775004188
+F,C2-A    Other 144 test identities,U-Net,-0.7645247233757646,-2.1139202763700773,0.6125442728255537
+F,C2-A    Other 144 test identities,SegFormer MiT-B0,-0.13807373187318395,-1.0692296629712164,0.741381944667413
+F,"C2-B    Double training weight, all 160 test identities",U-Net,2.718064348757443,1.2366908654762188,4.227478855936321
+F,"C2-B    Double training weight, all 160 test identities",SegFormer MiT-B0,0.703297965189642,-0.15574215009045628,1.5651032441863082
+G,"Patient grouping    Historical, A-P − A-I",U-Net,4.831942728850258,-4.230074073867853,13.47253039018381
+G,"Patient grouping    Historical, A-P − A-I",SegFormer MiT-B0,-0.057485092508968716,-6.480904985676052,6.338175435251585
+G,"Controlled    Same patient − isolated, 25 patients",U-Net,-0.6044201325091481,-3.4236631228555665,2.490107346706285
+G,"Controlled    Same patient − isolated, 25 patients",SegFormer MiT-B0,-1.6640701616649323,-4.796609520969458,1.446056366217129
+G,"Exact-image exposure    Historical, B-G − B-R",U-Net,-3.7803462266526755,-5.659447787412035,-1.982298327828803
+G,"Exact-image exposure    Historical, B-G − B-R",SegFormer MiT-B0,0.435557510266138,-0.4640727526887661,1.3365459022499788
+G,"Controlled    Same image − isolated, 160 identities",U-Net,0.33139566132545095,-1.0946249752110104,1.8198881306683896
+G,"Controlled    Same image − isolated, 160 identities",SegFormer MiT-B0,0.10142264560715764,-0.7945816286098837,0.9672510775004188
+G,"Training multiplicity    Historical, B-D − B-G",U-Net,3.272335755547928,1.232528294110297,5.261615308243824
+G,"Training multiplicity    Historical, B-D − B-G",SegFormer MiT-B0,0.57398441056985,-0.4634055956629692,1.6127018008520926
+G,"Controlled    Double weight − uniform, 160 identities",U-Net,2.718064348757443,1.2366908654762188,4.227478855936321
+G,"Controlled    Double weight − uniform, 160 identities",SegFormer MiT-B0,0.703297965189642,-0.15574215009045628,1.5651032441863082

@@ -1,0 +1,41 @@
+{
+  "smart": {
+    "records": 326,
+    "raw_via_files": 198,
+    "paired_exclusions_reason_combinations": {
+      "SUBJECT_ID_NOT_RELIABLE": 39,
+      "NO_VALID_CLOSED_POLYGON|BINARY_MASK_NOT_CONVERTIBLE": 1
+    }
+  },
+  "paired": {
+    "records": 320,
+    "unique_sha": 319,
+    "known_patients": 140,
+    "excluded_missing_patient_ids": 39,
+    "empty_masks": 1
+  },
+  "eligible": {
+    "records": 280,
+    "unique_sha": 279,
+    "known_patients": 139,
+    "class_records": {
+      "02. Variation from normal": 163,
+      "03. OPMD": 117
+    }
+  },
+  "oral": {
+    "records": 808,
+    "unique_sha": 766,
+    "duplicate_sha_groups": 42
+  },
+  "core": {
+    "records": 806,
+    "unique_sha": 765,
+    "duplicate_sha_groups": 41
+  },
+  "smart_target": {
+    "unique_sha": 26,
+    "known_patients": 16
+  },
+  "oral_target": 160
+}

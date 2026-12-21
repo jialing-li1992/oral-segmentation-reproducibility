@@ -1,0 +1,7 @@
+arm,patient_id,score
+A-I,synthetic-shared-1,0.25
+A-I,synthetic-shared-2,0.50
+A-I,synthetic-A-I-only-1,0.75
+A-P,synthetic-shared-1,0.50
+A-P,synthetic-shared-2,
+A-P,synthetic-A-P-only-1,1.00

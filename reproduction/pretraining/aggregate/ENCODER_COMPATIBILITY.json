@@ -1,0 +1,199 @@
+{
+  "architecture_audits": {
+    "DEEPLABV3PLUS": {
+      "architecture": "DEEPLABV3PLUS",
+      "model_parameters": 40347041,
+      "encoder_parameters": 23508032,
+      "loaded_parameters": 23508032,
+      "coverage": 1.0,
+      "state_tensors": 318,
+      "parameter_tensors": 159,
+      "buffer_tensors": 159,
+      "source_tensors": 320,
+      "missing": [],
+      "unexpected": [],
+      "shape_mismatches": [],
+      "excluded": [
+        "fc.bias",
+        "fc.weight"
+      ],
+      "tensor_exact": true,
+      "max_abs_tensor_error": 0.0,
+      "sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "status": "VERIFIED",
+      "head_before_sha256": "baa257b76f9fb493c8f03761d6a908b02bf24290cd8867c6b9888bed20f4f859",
+      "head_after_sha256": "baa257b76f9fb493c8f03761d6a908b02bf24290cd8867c6b9888bed20f4f859",
+      "encoder_before_sha256": "d5b7bea431afd52113aebe3603f94e45859eb3a73d9f05ac66200ed9d6b347da",
+      "encoder_after_sha256": "d2ce82a8e070281ca625cdf7a23f6989e6701f331a65d339551ac3582dab4387",
+      "rng_preserved": true,
+      "all_trainable": true,
+      "features": {
+        "stem": {
+          "shape": [
+            1,
+            64,
+            32,
+            40
+          ],
+          "max_abs_error": 0.0,
+          "rtol": 0,
+          "atol": 0
+        },
+        "layer1": {
+          "shape": [
+            1,
+            256,
+            32,
+            40
+          ],
+          "max_abs_error": 0.0,
+          "rtol": 0,
+          "atol": 0
+        },
+        "layer2": {
+          "shape": [
+            1,
+            512,
+            16,
+            20
+          ],
+          "max_abs_error": 0.0,
+          "rtol": 0,
+          "atol": 0
+        },
+        "layer3": {
+          "shape": [
+            1,
+            1024,
+            8,
+            10
+          ],
+          "max_abs_error": 0.0,
+          "rtol": 0,
+          "atol": 0
+        },
+        "layer4_native": {
+          "reference": [
+            1,
+            2048,
+            4,
+            5
+          ],
+          "local": [
+            1,
+            2048,
+            8,
+            10
+          ],
+          "comparison": "NOT_COMPARABLE_OS32_VS_OS16"
+        },
+        "layer4_os16": {
+          "shape": [
+            1,
+            2048,
+            8,
+            10
+          ],
+          "max_abs_error": 0.0,
+          "rtol": 0,
+          "atol": 0
+        }
+      },
+      "max_abs_feature_error": 0.0,
+      "rejections": []
+    },
+    "SEGFORMER": {
+      "architecture": "SEGFORMER",
+      "model_parameters": 3714401,
+      "encoder_parameters": 3319392,
+      "loaded_parameters": 3319392,
+      "coverage": 1.0,
+      "state_tensors": 176,
+      "parameter_tensors": 176,
+      "buffer_tensors": 0,
+      "source_tensors": 194,
+      "missing": [],
+      "unexpected": [],
+      "shape_mismatches": [],
+      "excluded": [
+        "classifier.bias",
+        "classifier.weight"
+      ],
+      "tensor_exact": true,
+      "max_abs_tensor_error": 0.0,
+      "sha256": "4af8348c2a802bf76115d34797ff5ce1d9f110bb8593c22d9b66d8bd7fa227fc",
+      "status": "VERIFIED",
+      "head_before_sha256": "b31fd131f4cf07ea135b6fd47378648cb2115c9486943c9998a73ae83d62af11",
+      "head_after_sha256": "b31fd131f4cf07ea135b6fd47378648cb2115c9486943c9998a73ae83d62af11",
+      "encoder_before_sha256": "6ecfc2731bd3b08c19605e00b8b846379003726378ab8e20e7d95bc5778ef1d9",
+      "encoder_after_sha256": "754acc595b56abb0a00ddac55047fb0ec75e29d20c19526f6288839db1d9e511",
+      "rng_preserved": true,
+      "all_trainable": true,
+      "features": {
+        "stage1": {
+          "shape": [
+            1,
+            32,
+            32,
+            40
+          ],
+          "max_abs_error": 8.344650268554688e-07,
+          "rtol": 5e-05,
+          "atol": 5e-05
+        },
+        "stage2": {
+          "shape": [
+            1,
+            64,
+            16,
+            20
+          ],
+          "max_abs_error": 6.556510925292969e-07,
+          "rtol": 5e-05,
+          "atol": 5e-05
+        },
+        "stage3": {
+          "shape": [
+            1,
+            160,
+            8,
+            10
+          ],
+          "max_abs_error": 1.0728836059570312e-06,
+          "rtol": 5e-05,
+          "atol": 5e-05
+        },
+        "stage4": {
+          "shape": [
+            1,
+            256,
+            4,
+            5
+          ],
+          "max_abs_error": 1.2874603271484375e-05,
+          "rtol": 5e-05,
+          "atol": 5e-05
+        }
+      },
+      "max_abs_feature_error": 1.2874603271484375e-05,
+      "rejections": []
+    }
+  },
+  "mode": "REGISTERED_ONLY",
+  "models_py_sha256": "58d69d94df9d3b255e460c38aef8862346dcee6ac32122ccd04bf55bff8903f8",
+  "mapping_sha256": "f5ac404487c5d711660f2766ab715d77fbda7de8072826b71bf076ce6ed9f4e7",
+  "torch": "2.14.0",
+  "torchvision": "0.29.0",
+  "device": "cpu",
+  "precision": "FP32",
+  "fixed_input": {
+    "seed": 20260927,
+    "shape": [
+      1,
+      3,
+      128,
+      160
+    ]
+  },
+  "transformers": "4.49.0"
+}

@@ -1,0 +1,7 @@
+split_seed,target,images,units,patients,OPMD,OBU,OLK,OLP
+11,SMART-OM,26,16,16,26,0,0,0
+11,OralTriD,160,160,unknown,0,45,57,58
+23,SMART-OM,26,16,16,26,0,0,0
+23,OralTriD,159,159,unknown,0,45,56,58
+37,SMART-OM,26,16,16,26,0,0,0
+37,OralTriD,159,159,unknown,0,45,56,58

@@ -1,0 +1,7 @@
+split_seed,target,parent,test_records,eligible_unique,unit,selection
+11,SMART-OM,A-P,59,26,patient,OPMD before deduplication
+11,OralTriD,B-D,160,160,unique_image_identity,canonical B-D
+23,SMART-OM,A-P,59,26,patient,OPMD before deduplication
+23,OralTriD,B-D,159,159,unique_image_identity,canonical B-D
+37,SMART-OM,A-P,59,26,patient,OPMD before deduplication
+37,OralTriD,B-D,159,159,unique_image_identity,canonical B-D

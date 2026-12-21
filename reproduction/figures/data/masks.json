@@ -1,0 +1,56 @@
+[
+  {
+    "split_seed": 11,
+    "scoring_scope": "CANONICAL",
+    "train_test": 11,
+    "same_annotation_path": 6,
+    "same_annotation_bytes": 6,
+    "same_mask_file_bytes": 6,
+    "same_mask_pixels": 6
+  },
+  {
+    "split_seed": 11,
+    "scoring_scope": "EXECUTED",
+    "train_test": 11,
+    "same_annotation_path": 6,
+    "same_annotation_bytes": 6,
+    "same_mask_file_bytes": 6,
+    "same_mask_pixels": 6
+  },
+  {
+    "split_seed": 23,
+    "scoring_scope": "CANONICAL",
+    "train_test": 8,
+    "same_annotation_path": 4,
+    "same_annotation_bytes": 4,
+    "same_mask_file_bytes": 4,
+    "same_mask_pixels": 4
+  },
+  {
+    "split_seed": 23,
+    "scoring_scope": "EXECUTED",
+    "train_test": 8,
+    "same_annotation_path": 0,
+    "same_annotation_bytes": 0,
+    "same_mask_file_bytes": 0,
+    "same_mask_pixels": 0
+  },
+  {
+    "split_seed": 37,
+    "scoring_scope": "CANONICAL",
+    "train_test": 9,
+    "same_annotation_path": 4,
+    "same_annotation_bytes": 4,
+    "same_mask_file_bytes": 4,
+    "same_mask_pixels": 4
+  },
+  {
+    "split_seed": 37,
+    "scoring_scope": "EXECUTED",
+    "train_test": 9,
+    "same_annotation_path": 0,
+    "same_annotation_bytes": 0,
+    "same_mask_file_bytes": 0,
+    "same_mask_pixels": 0
+  }
+]

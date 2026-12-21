@@ -1,0 +1,17 @@
+{
+  "draws": 5000,
+  "generator": "NumPy PCG64",
+  "bootstrap_seed": 20260927,
+  "checked_aggregate_values": 780,
+  "independent_max_abs_error_pp": 4.263256414560601e-14,
+  "absolute_tolerance_pp": 1e-09,
+  "new_fits": 15,
+  "reused_fits": 3,
+  "new_score_rows": 5580,
+  "reused_score_rows": 1116,
+  "mask_dice_max_error": 1.1102230246251565e-16,
+  "primary_evaluations": 30,
+  "final_evaluations": 30,
+  "prior_control_evaluations_each_checkpoint": 6,
+  "status": "PASS"
+}

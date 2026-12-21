@@ -1,0 +1,7 @@
+target,left,right,shared_images,shared_patients,union_images
+SMART-OM,11,23,8,5,44
+SMART-OM,11,37,10,6,42
+SMART-OM,23,37,8,5,44
+OralTriD,11,23,30,unknown,289
+OralTriD,11,37,34,unknown,285
+OralTriD,23,37,41,unknown,277

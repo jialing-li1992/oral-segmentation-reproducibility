@@ -1,0 +1,937 @@
+experiment,split,model,checkpoint,cohort,contrast,metric,seed,n_units_defined,left,right,estimate,analysis,reported_difference_unit,difference
+C1,primary,unet,best,full,arm_effect,dice,101,25,0.5236044975169112,0.48127427864869937,-0.04233021886821181,prespecified,percentage points,-4.233021886821181
+C1,primary,unet,best,full,arm_effect,dice,202,25,0.48481854563615345,0.490011912700875,0.005193367064721566,prespecified,percentage points,0.5193367064721566
+C1,primary,unet,best,full,arm_effect,dice,303,25,0.4831016188664842,0.5021058666946998,0.019004247828215637,prespecified,percentage points,1.9004247828215637
+C1,primary,unet,best,full,arm_effect,iou,101,25,0.3916936662520928,0.3647273731359721,-0.0269662931161207,prespecified,percentage points,-2.69662931161207
+C1,primary,unet,best,full,arm_effect,iou,202,25,0.35755638113758287,0.35598747464207464,-0.0015689064955082266,prespecified,percentage points,-0.15689064955082266
+C1,primary,unet,best,full,arm_effect,iou,303,25,0.3599013774533042,0.3733908786351609,0.013489501181856711,prespecified,percentage points,1.3489501181856711
+C1,primary,unet,best,full,arm_effect,empty_failure,101,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,best,full,arm_effect,empty_failure,202,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,best,full,arm_effect,empty_failure,303,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,best,full,arm_effect,assd,101,25,131.73907809130162,133.96007158241065,2.220993491109027,prespecified,pixels,2.220993491109027
+C1,primary,unet,best,full,arm_effect,assd,202,25,128.82767928158574,127.15864636786911,-1.6690329137166344,prespecified,pixels,-1.6690329137166344
+C1,primary,unet,best,full,arm_effect,assd,303,25,137.38682200289918,131.48884862697741,-5.897973375921765,prespecified,pixels,-5.897973375921765
+C1,primary,unet,best,full,arm_effect,hd95,101,25,356.61452936508977,364.31312525975045,7.698595894660684,prespecified,pixels,7.698595894660684
+C1,primary,unet,best,full,arm_effect,hd95,202,25,391.27488922205634,348.31309402267124,-42.96179519938511,prespecified,pixels,-42.96179519938511
+C1,primary,unet,best,full,arm_effect,hd95,303,25,393.5420791863258,397.83958656951864,4.297507383192851,prespecified,pixels,4.297507383192851
+C1,primary,unet,best,full,arm_effect,assd_normalized,101,25,0.07566366213525426,0.078780024624602,0.0031163624893477404,prespecified,fraction of diagonal,0.0031163624893477404
+C1,primary,unet,best,full,arm_effect,assd_normalized,202,25,0.07512643620901951,0.07420555575591531,-0.0009208804531042059,prespecified,fraction of diagonal,-0.0009208804531042059
+C1,primary,unet,best,full,arm_effect,assd_normalized,303,25,0.07987110359494834,0.07554684538276224,-0.0043242582121860995,prespecified,fraction of diagonal,-0.0043242582121860995
+C1,primary,unet,best,full,arm_effect,hd95_normalized,101,25,0.20548405742685394,0.21090039156625326,0.00541633413939932,prespecified,fraction of diagonal,0.00541633413939932
+C1,primary,unet,best,full,arm_effect,hd95_normalized,202,25,0.2246272331396502,0.2016073027536455,-0.023019930386004694,prespecified,fraction of diagonal,-0.023019930386004694
+C1,primary,unet,best,full,arm_effect,hd95_normalized,303,25,0.23075956779893492,0.2309218784284864,0.0001623106295514931,prespecified,fraction of diagonal,0.0001623106295514931
+C1,primary,unet,best,full,arm_effect,precision,101,25,0.49175289647351206,0.49741385695552326,0.005660960482011137,supplementary,percentage points,0.5660960482011137
+C1,primary,unet,best,full,arm_effect,precision,202,25,0.5422680954541864,0.5195085962932448,-0.022759499160941537,supplementary,percentage points,-2.2759499160941536
+C1,primary,unet,best,full,arm_effect,precision,303,25,0.49228371569218476,0.5940012270909214,0.10171751139873667,supplementary,percentage points,10.171751139873667
+C1,primary,unet,best,full,arm_effect,recall,101,25,0.6710650108981449,0.5295749929226269,-0.14149001797551797,supplementary,percentage points,-14.149001797551797
+C1,primary,unet,best,full,arm_effect,recall,202,25,0.554857682339639,0.5725632611558389,0.01770557881619989,supplementary,percentage points,1.770557881619989
+C1,primary,unet,best,full,arm_effect,recall,303,25,0.5785369796604389,0.5755701263635626,-0.002966853296876253,supplementary,percentage points,-0.2966853296876253
+C1,primary,unet,best,registered_exposure,arm_effect,dice,101,25,0.5236044975169112,0.48127427864869937,-0.04233021886821181,prespecified,percentage points,-4.233021886821181
+C1,primary,unet,best,registered_exposure,arm_effect,dice,202,25,0.48481854563615345,0.490011912700875,0.005193367064721566,prespecified,percentage points,0.5193367064721566
+C1,primary,unet,best,registered_exposure,arm_effect,dice,303,25,0.4831016188664842,0.5021058666946998,0.019004247828215637,prespecified,percentage points,1.9004247828215637
+C1,primary,unet,best,registered_exposure,arm_effect,iou,101,25,0.3916936662520928,0.3647273731359721,-0.0269662931161207,prespecified,percentage points,-2.69662931161207
+C1,primary,unet,best,registered_exposure,arm_effect,iou,202,25,0.35755638113758287,0.35598747464207464,-0.0015689064955082266,prespecified,percentage points,-0.15689064955082266
+C1,primary,unet,best,registered_exposure,arm_effect,iou,303,25,0.3599013774533042,0.3733908786351609,0.013489501181856711,prespecified,percentage points,1.3489501181856711
+C1,primary,unet,best,registered_exposure,arm_effect,empty_failure,101,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,best,registered_exposure,arm_effect,empty_failure,202,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,best,registered_exposure,arm_effect,empty_failure,303,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,best,registered_exposure,arm_effect,assd,101,25,131.73907809130162,133.96007158241065,2.220993491109027,prespecified,pixels,2.220993491109027
+C1,primary,unet,best,registered_exposure,arm_effect,assd,202,25,128.82767928158574,127.15864636786911,-1.6690329137166344,prespecified,pixels,-1.6690329137166344
+C1,primary,unet,best,registered_exposure,arm_effect,assd,303,25,137.38682200289918,131.48884862697741,-5.897973375921765,prespecified,pixels,-5.897973375921765
+C1,primary,unet,best,registered_exposure,arm_effect,hd95,101,25,356.61452936508977,364.31312525975045,7.698595894660684,prespecified,pixels,7.698595894660684
+C1,primary,unet,best,registered_exposure,arm_effect,hd95,202,25,391.27488922205634,348.31309402267124,-42.96179519938511,prespecified,pixels,-42.96179519938511
+C1,primary,unet,best,registered_exposure,arm_effect,hd95,303,25,393.5420791863258,397.83958656951864,4.297507383192851,prespecified,pixels,4.297507383192851
+C1,primary,unet,best,registered_exposure,arm_effect,assd_normalized,101,25,0.07566366213525426,0.078780024624602,0.0031163624893477404,prespecified,fraction of diagonal,0.0031163624893477404
+C1,primary,unet,best,registered_exposure,arm_effect,assd_normalized,202,25,0.07512643620901951,0.07420555575591531,-0.0009208804531042059,prespecified,fraction of diagonal,-0.0009208804531042059
+C1,primary,unet,best,registered_exposure,arm_effect,assd_normalized,303,25,0.07987110359494834,0.07554684538276224,-0.0043242582121860995,prespecified,fraction of diagonal,-0.0043242582121860995
+C1,primary,unet,best,registered_exposure,arm_effect,hd95_normalized,101,25,0.20548405742685394,0.21090039156625326,0.00541633413939932,prespecified,fraction of diagonal,0.00541633413939932
+C1,primary,unet,best,registered_exposure,arm_effect,hd95_normalized,202,25,0.2246272331396502,0.2016073027536455,-0.023019930386004694,prespecified,fraction of diagonal,-0.023019930386004694
+C1,primary,unet,best,registered_exposure,arm_effect,hd95_normalized,303,25,0.23075956779893492,0.2309218784284864,0.0001623106295514931,prespecified,fraction of diagonal,0.0001623106295514931
+C1,primary,unet,best,registered_exposure,arm_effect,precision,101,25,0.49175289647351206,0.49741385695552326,0.005660960482011137,supplementary,percentage points,0.5660960482011137
+C1,primary,unet,best,registered_exposure,arm_effect,precision,202,25,0.5422680954541864,0.5195085962932448,-0.022759499160941537,supplementary,percentage points,-2.2759499160941536
+C1,primary,unet,best,registered_exposure,arm_effect,precision,303,25,0.49228371569218476,0.5940012270909214,0.10171751139873667,supplementary,percentage points,10.171751139873667
+C1,primary,unet,best,registered_exposure,arm_effect,recall,101,25,0.6710650108981449,0.5295749929226269,-0.14149001797551797,supplementary,percentage points,-14.149001797551797
+C1,primary,unet,best,registered_exposure,arm_effect,recall,202,25,0.554857682339639,0.5725632611558389,0.01770557881619989,supplementary,percentage points,1.770557881619989
+C1,primary,unet,best,registered_exposure,arm_effect,recall,303,25,0.5785369796604389,0.5755701263635626,-0.002966853296876253,supplementary,percentage points,-0.2966853296876253
+C1,primary,segformer_mit_b0,best,full,arm_effect,dice,101,25,0.5401387115664472,0.5709488647473604,0.03081015318091318,prespecified,percentage points,3.081015318091318
+C1,primary,segformer_mit_b0,best,full,arm_effect,dice,202,25,0.585724864709521,0.5606498757047571,-0.025074989004763903,prespecified,percentage points,-2.5074989004763903
+C1,primary,segformer_mit_b0,best,full,arm_effect,dice,303,25,0.5558767796672686,0.5002195106411709,-0.05565726902609769,prespecified,percentage points,-5.565726902609769
+C1,primary,segformer_mit_b0,best,full,arm_effect,iou,101,25,0.3917418338193258,0.42121412927830065,0.02947229545897484,prespecified,percentage points,2.9472295458974838
+C1,primary,segformer_mit_b0,best,full,arm_effect,iou,202,25,0.43770751768955873,0.4090823090878677,-0.028625208601691043,prespecified,percentage points,-2.8625208601691043
+C1,primary,segformer_mit_b0,best,full,arm_effect,iou,303,25,0.40628222139564873,0.36912534150055826,-0.03715687989509048,prespecified,percentage points,-3.715687989509048
+C1,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,101,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,202,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,303,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,best,full,arm_effect,assd,101,25,160.62533743069164,132.84314706954987,-27.782190361141772,prespecified,pixels,-27.782190361141772
+C1,primary,segformer_mit_b0,best,full,arm_effect,assd,202,25,138.4148093636674,133.36080410542004,-5.054005258247344,prespecified,pixels,-5.054005258247344
+C1,primary,segformer_mit_b0,best,full,arm_effect,assd,303,25,148.32588959306233,127.02446310912286,-21.301426483939466,prespecified,pixels,-21.301426483939466
+C1,primary,segformer_mit_b0,best,full,arm_effect,hd95,101,25,414.4396144852844,356.59412433401195,-57.84549015127243,prespecified,pixels,-57.84549015127243
+C1,primary,segformer_mit_b0,best,full,arm_effect,hd95,202,25,370.74506375569314,364.09523423440174,-6.6498295212913945,prespecified,pixels,-6.6498295212913945
+C1,primary,segformer_mit_b0,best,full,arm_effect,hd95,303,25,383.38991858241536,344.9555624459426,-38.434356136472786,prespecified,pixels,-38.434356136472786
+C1,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,101,25,0.09329669959381666,0.07642002320437351,-0.01687667638944315,prespecified,fraction of diagonal,-0.01687667638944315
+C1,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,202,25,0.0794125663850471,0.0775038363025128,-0.0019087300825342962,prespecified,fraction of diagonal,-0.0019087300825342962
+C1,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,303,25,0.08585664943440983,0.07057030825270856,-0.015286341181701274,prespecified,fraction of diagonal,-0.015286341181701274
+C1,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,101,25,0.2368868301627854,0.20392502235751042,-0.03296180780527497,prespecified,fraction of diagonal,-0.03296180780527497
+C1,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,202,25,0.21258012893640146,0.2113690533380098,-0.0012110755983916754,prespecified,fraction of diagonal,-0.0012110755983916754
+C1,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,303,25,0.22066688957445144,0.1932492140654019,-0.027417675509049527,prespecified,fraction of diagonal,-0.027417675509049527
+C1,primary,segformer_mit_b0,best,full,arm_effect,precision,101,25,0.42386408370444045,0.468039495351592,0.04417541164715147,supplementary,percentage points,4.417541164715147
+C1,primary,segformer_mit_b0,best,full,arm_effect,precision,202,25,0.46151701592402206,0.4748507361162205,0.013333720192198419,supplementary,percentage points,1.333372019219842
+C1,primary,segformer_mit_b0,best,full,arm_effect,precision,303,25,0.4402764940618769,0.5695903370786108,0.1293138430167339,supplementary,percentage points,12.93138430167339
+C1,primary,segformer_mit_b0,best,full,arm_effect,recall,101,25,0.8936611047204127,0.8830763128898798,-0.01058479183053311,supplementary,percentage points,-1.0584791830533111
+C1,primary,segformer_mit_b0,best,full,arm_effect,recall,202,25,0.9190793742582501,0.8485827998841983,-0.07049657437405178,supplementary,percentage points,-7.049657437405179
+C1,primary,segformer_mit_b0,best,full,arm_effect,recall,303,25,0.9124643422369612,0.5827183098827531,-0.32974603235420796,supplementary,percentage points,-32.974603235420794
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,dice,101,25,0.5401387115664472,0.5709488647473604,0.03081015318091318,prespecified,percentage points,3.081015318091318
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,dice,202,25,0.585724864709521,0.5606498757047571,-0.025074989004763903,prespecified,percentage points,-2.5074989004763903
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,dice,303,25,0.5558767796672686,0.5002195106411709,-0.05565726902609769,prespecified,percentage points,-5.565726902609769
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,iou,101,25,0.3917418338193258,0.42121412927830065,0.02947229545897484,prespecified,percentage points,2.9472295458974838
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,iou,202,25,0.43770751768955873,0.4090823090878677,-0.028625208601691043,prespecified,percentage points,-2.8625208601691043
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,iou,303,25,0.40628222139564873,0.36912534150055826,-0.03715687989509048,prespecified,percentage points,-3.715687989509048
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,empty_failure,101,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,empty_failure,202,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,empty_failure,303,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd,101,25,160.62533743069164,132.84314706954987,-27.782190361141772,prespecified,pixels,-27.782190361141772
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd,202,25,138.4148093636674,133.36080410542004,-5.054005258247344,prespecified,pixels,-5.054005258247344
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd,303,25,148.32588959306233,127.02446310912286,-21.301426483939466,prespecified,pixels,-21.301426483939466
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95,101,25,414.4396144852844,356.59412433401195,-57.84549015127243,prespecified,pixels,-57.84549015127243
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95,202,25,370.74506375569314,364.09523423440174,-6.6498295212913945,prespecified,pixels,-6.6498295212913945
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95,303,25,383.38991858241536,344.9555624459426,-38.434356136472786,prespecified,pixels,-38.434356136472786
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd_normalized,101,25,0.09329669959381666,0.07642002320437351,-0.01687667638944315,prespecified,fraction of diagonal,-0.01687667638944315
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd_normalized,202,25,0.0794125663850471,0.0775038363025128,-0.0019087300825342962,prespecified,fraction of diagonal,-0.0019087300825342962
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd_normalized,303,25,0.08585664943440983,0.07057030825270856,-0.015286341181701274,prespecified,fraction of diagonal,-0.015286341181701274
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95_normalized,101,25,0.2368868301627854,0.20392502235751042,-0.03296180780527497,prespecified,fraction of diagonal,-0.03296180780527497
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95_normalized,202,25,0.21258012893640146,0.2113690533380098,-0.0012110755983916754,prespecified,fraction of diagonal,-0.0012110755983916754
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95_normalized,303,25,0.22066688957445144,0.1932492140654019,-0.027417675509049527,prespecified,fraction of diagonal,-0.027417675509049527
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,precision,101,25,0.42386408370444045,0.468039495351592,0.04417541164715147,supplementary,percentage points,4.417541164715147
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,precision,202,25,0.46151701592402206,0.4748507361162205,0.013333720192198419,supplementary,percentage points,1.333372019219842
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,precision,303,25,0.4402764940618769,0.5695903370786108,0.1293138430167339,supplementary,percentage points,12.93138430167339
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,recall,101,25,0.8936611047204127,0.8830763128898798,-0.01058479183053311,supplementary,percentage points,-1.0584791830533111
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,recall,202,25,0.9190793742582501,0.8485827998841983,-0.07049657437405178,supplementary,percentage points,-7.049657437405179
+C1,primary,segformer_mit_b0,best,registered_exposure,arm_effect,recall,303,25,0.9124643422369612,0.5827183098827531,-0.32974603235420796,supplementary,percentage points,-32.974603235420794
+C2_A,primary,unet,best,full,arm_effect,dice,101,160,0.5120028974918189,0.48860310807645996,-0.023399789415358974,prespecified,percentage points,-2.3399789415358976
+C2_A,primary,unet,best,full,arm_effect,dice,202,160,0.4842811212222423,0.48592318772013227,0.001642066497889949,prespecified,percentage points,0.1642066497889949
+C2_A,primary,unet,best,full,arm_effect,dice,303,160,0.4379150833999378,0.46961467615717006,0.031699592757232276,prespecified,percentage points,3.1699592757232278
+C2_A,primary,unet,best,full,arm_effect,iou,101,160,0.3946637965673742,0.3694319228892138,-0.025231873678160432,prespecified,percentage points,-2.5231873678160435
+C2_A,primary,unet,best,full,arm_effect,iou,202,160,0.37085769385702905,0.373017740714452,0.002160046857422937,prespecified,percentage points,0.2160046857422937
+C2_A,primary,unet,best,full,arm_effect,iou,303,160,0.33850988465786874,0.36861912156112514,0.030109236903256398,prespecified,percentage points,3.01092369032564
+C2_A,primary,unet,best,full,arm_effect,empty_failure,101,160,0.09375,0.0625,-0.03125,prespecified,percentage points,-3.125
+C2_A,primary,unet,best,full,arm_effect,empty_failure,202,160,0.075,0.0875,0.012499999999999997,prespecified,percentage points,1.2499999999999998
+C2_A,primary,unet,best,full,arm_effect,empty_failure,303,160,0.13125,0.1375,0.0062500000000000056,prespecified,percentage points,0.6250000000000006
+C2_A,primary,unet,best,full,arm_effect,assd,101,143,135.2040583686051,132.9682862319608,-2.2357721366443,prespecified,pixels,-2.2357721366443
+C2_A,primary,unet,best,full,arm_effect,assd,202,144,170.9536615129247,148.1328249974407,-22.82083651548399,prespecified,pixels,-22.82083651548399
+C2_A,primary,unet,best,full,arm_effect,assd,303,129,153.26982128018693,139.80407498311888,-13.465746297068051,prespecified,pixels,-13.465746297068051
+C2_A,primary,unet,best,full,arm_effect,hd95,101,143,462.49357021329615,451.22323142840594,-11.270338784890214,prespecified,pixels,-11.270338784890214
+C2_A,primary,unet,best,full,arm_effect,hd95,202,144,505.1233048179794,462.8666938034707,-42.25661101450868,prespecified,pixels,-42.25661101450868
+C2_A,primary,unet,best,full,arm_effect,hd95,303,129,442.6373747510309,423.28347682989374,-19.35389792113716,prespecified,pixels,-19.35389792113716
+C2_A,primary,unet,best,full,arm_effect,assd_normalized,101,143,0.03742972951775346,0.036810781038338874,-0.0006189484794145855,prespecified,fraction of diagonal,-0.0006189484794145855
+C2_A,primary,unet,best,full,arm_effect,assd_normalized,202,144,0.04732660681718234,0.04100891378007915,-0.006317693037103195,prespecified,fraction of diagonal,-0.006317693037103195
+C2_A,primary,unet,best,full,arm_effect,assd_normalized,303,129,0.04243103367586433,0.038703192605592275,-0.0037278410702720546,prespecified,fraction of diagonal,-0.0037278410702720546
+C2_A,primary,unet,best,full,arm_effect,hd95_normalized,101,143,0.12803616581973457,0.12491609873460449,-0.003120067085130074,prespecified,fraction of diagonal,-0.003120067085130074
+C2_A,primary,unet,best,full,arm_effect,hd95_normalized,202,144,0.13983773046890197,0.12813946090736314,-0.011698269561538827,prespecified,fraction of diagonal,-0.011698269561538827
+C2_A,primary,unet,best,full,arm_effect,hd95_normalized,303,129,0.12253920045958229,0.11718129054886477,-0.005357909910717523,prespecified,fraction of diagonal,-0.005357909910717523
+C2_A,primary,unet,best,full,arm_effect,precision,101,143,0.6913425496477168,0.6383206138318644,-0.05302193581585225,supplementary,percentage points,-5.302193581585225
+C2_A,primary,unet,best,full,arm_effect,precision,202,144,0.6031176946320254,0.6607144717098048,0.05759677707777936,supplementary,percentage points,5.759677707777936
+C2_A,primary,unet,best,full,arm_effect,precision,303,129,0.6978181889043441,0.7243095628590968,0.026491373954752654,supplementary,percentage points,2.6491373954752655
+C2_A,primary,unet,best,full,arm_effect,recall,101,160,0.5599859705528669,0.569134479914222,0.009148509361355056,supplementary,percentage points,0.9148509361355056
+C2_A,primary,unet,best,full,arm_effect,recall,202,160,0.6384334422795422,0.5477278240029245,-0.09070561827661784,supplementary,percentage points,-9.070561827661784
+C2_A,primary,unet,best,full,arm_effect,recall,303,160,0.47302084349127327,0.4853394079050018,0.012318564413728434,supplementary,percentage points,1.2318564413728434
+C2_A,primary,unet,best,registered_exposure,arm_effect,dice,101,16,0.6168077952426266,0.6770247118315788,0.06021691658895212,prespecified,percentage points,6.021691658895212
+C2_A,primary,unet,best,registered_exposure,arm_effect,dice,202,16,0.608899758576032,0.689570697820711,0.08067093924467905,prespecified,percentage points,8.067093924467905
+C2_A,primary,unet,best,registered_exposure,arm_effect,dice,303,16,0.5939355787285713,0.7588880966040309,0.16495251787545961,prespecified,percentage points,16.49525178754596
+C2_A,primary,unet,best,registered_exposure,arm_effect,iou,101,16,0.4951992446883396,0.5439614608965461,0.04876221620820648,prespecified,percentage points,4.8762216208206475
+C2_A,primary,unet,best,registered_exposure,arm_effect,iou,202,16,0.47409122567055567,0.5620671333349303,0.08797590766437463,prespecified,percentage points,8.797590766437462
+C2_A,primary,unet,best,registered_exposure,arm_effect,iou,303,16,0.47238900159304287,0.6511351360157435,0.1787461344227006,prespecified,percentage points,17.87461344227006
+C2_A,primary,unet,best,registered_exposure,arm_effect,empty_failure,101,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,best,registered_exposure,arm_effect,empty_failure,202,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,best,registered_exposure,arm_effect,empty_failure,303,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,best,registered_exposure,arm_effect,assd,101,15,102.17073987189626,121.03818482553406,18.8674449536378,prespecified,pixels,18.8674449536378
+C2_A,primary,unet,best,registered_exposure,arm_effect,assd,202,15,138.69635051511304,88.11619874014909,-50.58015177496395,prespecified,pixels,-50.58015177496395
+C2_A,primary,unet,best,registered_exposure,arm_effect,assd,303,15,98.26362118042987,42.49574931965867,-55.767871860771194,prespecified,pixels,-55.767871860771194
+C2_A,primary,unet,best,registered_exposure,arm_effect,hd95,101,15,390.445202853887,518.2308709863254,127.78566813243839,prespecified,pixels,127.78566813243839
+C2_A,primary,unet,best,registered_exposure,arm_effect,hd95,202,15,472.06097153670737,399.57860420373555,-72.48236733297182,prespecified,pixels,-72.48236733297182
+C2_A,primary,unet,best,registered_exposure,arm_effect,hd95,303,15,335.8127531914864,149.4192335902767,-186.39351960120973,prespecified,pixels,-186.39351960120973
+C2_A,primary,unet,best,registered_exposure,arm_effect,assd_normalized,101,15,0.02828482520552671,0.033508066059587845,0.005223240854061135,prespecified,fraction of diagonal,0.005223240854061135
+C2_A,primary,unet,best,registered_exposure,arm_effect,assd_normalized,202,15,0.03839653149114097,0.024393982878713902,-0.014002548612427071,prespecified,fraction of diagonal,-0.014002548612427071
+C2_A,primary,unet,best,registered_exposure,arm_effect,assd_normalized,303,15,0.027203183148476553,0.011764472323401973,-0.01543871082507458,prespecified,fraction of diagonal,-0.01543871082507458
+C2_A,primary,unet,best,registered_exposure,arm_effect,hd95_normalized,101,15,0.10809038212804753,0.14346641338150884,0.03537603125346131,prespecified,fraction of diagonal,0.03537603125346131
+C2_A,primary,unet,best,registered_exposure,arm_effect,hd95_normalized,202,15,0.13068479373848224,0.1106188620141313,-0.020065931724350936,prespecified,fraction of diagonal,-0.020065931724350936
+C2_A,primary,unet,best,registered_exposure,arm_effect,hd95_normalized,303,15,0.09296600022391113,0.04136504159354976,-0.05160095863036137,prespecified,fraction of diagonal,-0.05160095863036137
+C2_A,primary,unet,best,registered_exposure,arm_effect,precision,101,15,0.712086436242989,0.6361600086295964,-0.07592642761339248,supplementary,percentage points,-7.592642761339248
+C2_A,primary,unet,best,registered_exposure,arm_effect,precision,202,15,0.6058439609151187,0.7529002830598397,0.147056322144721,supplementary,percentage points,14.7056322144721
+C2_A,primary,unet,best,registered_exposure,arm_effect,precision,303,15,0.6854891274856059,0.8160013040687754,0.13051217658316958,supplementary,percentage points,13.051217658316958
+C2_A,primary,unet,best,registered_exposure,arm_effect,recall,101,16,0.6348241639005483,0.8490929504603104,0.21426878655976217,supplementary,percentage points,21.426878655976218
+C2_A,primary,unet,best,registered_exposure,arm_effect,recall,202,16,0.7791857602211147,0.7301531571374351,-0.04903260308367955,supplementary,percentage points,-4.903260308367955
+C2_A,primary,unet,best,registered_exposure,arm_effect,recall,303,16,0.6657849641660982,0.7885625074606948,0.12277754329459639,supplementary,percentage points,12.27775432945964
+C2_A,primary,unet,best,not_registered,arm_effect,dice,101,144,0.5003579088528403,0.46766737432589117,-0.03269053452694909,prespecified,percentage points,-3.2690534526949087
+C2_A,primary,unet,best,not_registered,arm_effect,dice,202,144,0.4704346059607101,0.4632956865978459,-0.007138919362864149,prespecified,percentage points,-0.7138919362864149
+C2_A,primary,unet,best,not_registered,arm_effect,dice,303,144,0.4205794728078672,0.4374731849964077,0.016893712188540466,prespecified,percentage points,1.6893712188540466
+C2_A,primary,unet,best,not_registered,arm_effect,iou,101,144,0.3834931912206002,0.35003975199951004,-0.033453439221090175,prespecified,percentage points,-3.3453439221090173
+C2_A,primary,unet,best,not_registered,arm_effect,iou,202,144,0.35938730143330383,0.35201225264550984,-0.007375048787793992,prespecified,percentage points,-0.7375048787793992
+C2_A,primary,unet,best,not_registered,arm_effect,iou,303,144,0.32363442722062713,0.3372284532883897,0.013594026067762555,prespecified,percentage points,1.3594026067762555
+C2_A,primary,unet,best,not_registered,arm_effect,empty_failure,101,144,0.09722222222222222,0.0625,-0.034722222222222224,prespecified,percentage points,-3.4722222222222223
+C2_A,primary,unet,best,not_registered,arm_effect,empty_failure,202,144,0.0763888888888889,0.09027777777777778,0.013888888888888881,prespecified,percentage points,1.3888888888888882
+C2_A,primary,unet,best,not_registered,arm_effect,empty_failure,303,144,0.1388888888888889,0.14583333333333334,0.0069444444444444475,prespecified,percentage points,0.6944444444444448
+C2_A,primary,unet,best,not_registered,arm_effect,assd,101,128,139.0751503799382,134.36634499052641,-4.708805389411793,prespecified,pixels,-4.708805389411793
+C2_A,primary,unet,best,not_registered,arm_effect,assd,202,129,174.70451162894932,155.11150246921883,-19.593009159730485,prespecified,pixels,-19.593009159730485
+C2_A,primary,unet,best,not_registered,arm_effect,assd,303,114,160.50747918804976,152.6078020441005,-7.899677143949248,prespecified,pixels,-7.899677143949248
+C2_A,primary,unet,best,not_registered,arm_effect,hd95,101,128,470.9367382632269,443.3707736677123,-27.56596459551463,prespecified,pixels,-27.56596459551463
+C2_A,primary,unet,best,not_registered,arm_effect,hd95,202,129,508.96776217626655,470.2257739894865,-38.74198818678002,prespecified,pixels,-38.74198818678002
+C2_A,primary,unet,best,not_registered,arm_effect,hd95,303,114,456.6932460088656,459.3182456772119,2.6249996683463337,prespecified,pixels,2.6249996683463337
+C2_A,primary,unet,best,not_registered,arm_effect,assd_normalized,101,128,0.03850139799184253,0.03719781794991126,-0.0013035800419312696,prespecified,fraction of diagonal,-0.0013035800419312696
+C2_A,primary,unet,best,not_registered,arm_effect,assd_normalized,202,129,0.048364987669047635,0.04294088248954021,-0.005424105179507428,prespecified,fraction of diagonal,-0.005424105179507428
+C2_A,primary,unet,best,not_registered,arm_effect,assd_normalized,303,114,0.04443469821894168,0.0422477610637752,-0.002186937155166477,prespecified,fraction of diagonal,-0.002186937155166477
+C2_A,primary,unet,best,not_registered,arm_effect,hd95_normalized,101,128,0.1303735623461042,0.12274223373692039,-0.007631328609183807,prespecified,fraction of diagonal,-0.007631328609183807
+C2_A,primary,unet,best,not_registered,arm_effect,hd95_normalized,202,129,0.14090202543755548,0.13017673984843664,-0.010725285589118838,prespecified,fraction of diagonal,-0.010725285589118838
+C2_A,primary,unet,best,not_registered,arm_effect,hd95_normalized,303,114,0.12643041101690744,0.12715711277982725,0.0007267017629198069,prespecified,fraction of diagonal,0.0007267017629198069
+C2_A,primary,unet,best,not_registered,arm_effect,precision,101,128,0.6889116254373333,0.6385738097540052,-0.050337815683328006,supplementary,percentage points,-5.033781568332801
+C2_A,primary,unet,best,not_registered,arm_effect,precision,202,129,0.6028006869246889,0.6499951913202657,0.04719450439557686,supplementary,percentage points,4.719450439557686
+C2_A,primary,unet,best,not_registered,arm_effect,precision,303,114,0.6994404338278621,0.7122448600683494,0.01280442624048727,supplementary,percentage points,1.280442624048727
+C2_A,primary,unet,best,not_registered,arm_effect,recall,101,144,0.5516706157364578,0.5380279831868788,-0.013642632549579068,supplementary,percentage points,-1.3642632549579068
+C2_A,primary,unet,best,not_registered,arm_effect,recall,202,144,0.6227942958415897,0.5274583425435344,-0.09533595329805543,supplementary,percentage points,-9.533595329805543
+C2_A,primary,unet,best,not_registered,arm_effect,recall,303,144,0.45160260786073714,0.4516479523988136,4.534453807644106e-05,supplementary,percentage points,0.004534453807644106
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,dice,101,16,0.6168077952426266,0.6770247118315788,0.06021691658895212,prespecified,percentage points,6.021691658895212
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,dice,202,16,0.608899758576032,0.689570697820711,0.08067093924467905,prespecified,percentage points,8.067093924467905
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,dice,303,16,0.5939355787285713,0.7588880966040309,0.16495251787545961,prespecified,percentage points,16.49525178754596
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,iou,101,16,0.4951992446883396,0.5439614608965461,0.04876221620820648,prespecified,percentage points,4.8762216208206475
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,iou,202,16,0.47409122567055567,0.5620671333349303,0.08797590766437463,prespecified,percentage points,8.797590766437462
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,iou,303,16,0.47238900159304287,0.6511351360157435,0.1787461344227006,prespecified,percentage points,17.87461344227006
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,empty_failure,101,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,empty_failure,202,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,empty_failure,303,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,assd,101,15,102.17073987189626,121.03818482553406,18.8674449536378,prespecified,pixels,18.8674449536378
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,assd,202,15,138.69635051511304,88.11619874014909,-50.58015177496395,prespecified,pixels,-50.58015177496395
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,assd,303,15,98.26362118042987,42.49574931965867,-55.767871860771194,prespecified,pixels,-55.767871860771194
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,hd95,101,15,390.445202853887,518.2308709863254,127.78566813243839,prespecified,pixels,127.78566813243839
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,hd95,202,15,472.06097153670737,399.57860420373555,-72.48236733297182,prespecified,pixels,-72.48236733297182
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,hd95,303,15,335.8127531914864,149.4192335902767,-186.39351960120973,prespecified,pixels,-186.39351960120973
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,assd_normalized,101,15,0.02828482520552671,0.033508066059587845,0.005223240854061135,prespecified,fraction of diagonal,0.005223240854061135
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,assd_normalized,202,15,0.03839653149114097,0.024393982878713902,-0.014002548612427071,prespecified,fraction of diagonal,-0.014002548612427071
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,assd_normalized,303,15,0.027203183148476553,0.011764472323401973,-0.01543871082507458,prespecified,fraction of diagonal,-0.01543871082507458
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,hd95_normalized,101,15,0.10809038212804753,0.14346641338150884,0.03537603125346131,prespecified,fraction of diagonal,0.03537603125346131
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,hd95_normalized,202,15,0.13068479373848224,0.1106188620141313,-0.020065931724350936,prespecified,fraction of diagonal,-0.020065931724350936
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,hd95_normalized,303,15,0.09296600022391113,0.04136504159354976,-0.05160095863036137,prespecified,fraction of diagonal,-0.05160095863036137
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,precision,101,15,0.712086436242989,0.6361600086295964,-0.07592642761339248,supplementary,percentage points,-7.592642761339248
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,precision,202,15,0.6058439609151187,0.7529002830598397,0.147056322144721,supplementary,percentage points,14.7056322144721
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,precision,303,15,0.6854891274856059,0.8160013040687754,0.13051217658316958,supplementary,percentage points,13.051217658316958
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,recall,101,16,0.6348241639005483,0.8490929504603104,0.21426878655976217,supplementary,percentage points,21.426878655976218
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,recall,202,16,0.7791857602211147,0.7301531571374351,-0.04903260308367955,supplementary,percentage points,-4.903260308367955
+C2_A,primary,unet,best,alternate_reference_canonical_subset,arm_effect,recall,303,16,0.6657849641660982,0.7885625074606948,0.12277754329459639,supplementary,percentage points,12.27775432945964
+C2_A,primary,unet,best,alternate_reference,arm_effect,dice,101,16,0.608792000800489,0.6867105857016299,0.07791858490114098,supplementary,percentage points,7.791858490114098
+C2_A,primary,unet,best,alternate_reference,arm_effect,dice,202,16,0.6133590265433653,0.6875945246418591,0.07423549809849384,supplementary,percentage points,7.4235498098493835
+C2_A,primary,unet,best,alternate_reference,arm_effect,dice,303,16,0.5832923393543106,0.7691139249102239,0.18582158555591335,supplementary,percentage points,18.582158555591334
+C2_A,primary,unet,best,alternate_reference,arm_effect,iou,101,16,0.49007768508797345,0.5547298088483383,0.06465212376036487,supplementary,percentage points,6.4652123760364875
+C2_A,primary,unet,best,alternate_reference,arm_effect,iou,202,16,0.47539780690651506,0.5610078267759444,0.08561001986942932,supplementary,percentage points,8.561001986942932
+C2_A,primary,unet,best,alternate_reference,arm_effect,iou,303,16,0.46484581859266694,0.6641729728776211,0.19932715428495426,supplementary,percentage points,19.932715428495428
+C2_A,primary,unet,best,alternate_reference,arm_effect,empty_failure,101,16,0.0625,0.0625,0.0,supplementary,percentage points,0.0
+C2_A,primary,unet,best,alternate_reference,arm_effect,empty_failure,202,16,0.0625,0.0625,0.0,supplementary,percentage points,0.0
+C2_A,primary,unet,best,alternate_reference,arm_effect,empty_failure,303,16,0.0625,0.0625,0.0,supplementary,percentage points,0.0
+C2_A,primary,unet,best,alternate_reference,arm_effect,assd,101,15,102.48568594482086,117.78178900180913,15.296103056988295,supplementary,pixels,15.296103056988295
+C2_A,primary,unet,best,alternate_reference,arm_effect,assd,202,15,136.3162856170071,85.8481778367502,-50.46810778025692,supplementary,pixels,-50.46810778025692
+C2_A,primary,unet,best,alternate_reference,arm_effect,assd,303,15,95.15620260605152,40.3774161493051,-54.77878645674643,supplementary,pixels,-54.77878645674643
+C2_A,primary,unet,best,alternate_reference,arm_effect,hd95,101,15,395.1591776389535,510.9920299685998,115.8328523296463,supplementary,pixels,115.8328523296463
+C2_A,primary,unet,best,alternate_reference,arm_effect,hd95,202,15,469.7807182606945,392.5864360070072,-77.19428225368728,supplementary,pixels,-77.19428225368728
+C2_A,primary,unet,best,alternate_reference,arm_effect,hd95,303,15,327.2874239207907,151.13296927125927,-176.1544546495314,supplementary,pixels,-176.1544546495314
+C2_A,primary,unet,best,alternate_reference,arm_effect,assd_normalized,101,15,0.02837201449898791,0.03260656934154947,0.004234554842561567,supplementary,fraction of diagonal,0.004234554842561567
+C2_A,primary,unet,best,alternate_reference,arm_effect,assd_normalized,202,15,0.03773763717653442,0.023766106689351356,-0.013971530487183071,supplementary,fraction of diagonal,-0.013971530487183071
+C2_A,primary,unet,best,alternate_reference,arm_effect,assd_normalized,303,15,0.0263429291136433,0.011178035506700391,-0.015164893606942906,supplementary,fraction of diagonal,-0.015164893606942906
+C2_A,primary,unet,best,alternate_reference,arm_effect,hd95_normalized,101,15,0.10939539325927791,0.14146242130771466,0.032067028048436745,supplementary,fraction of diagonal,0.032067028048436745
+C2_A,primary,unet,best,alternate_reference,arm_effect,hd95_normalized,202,15,0.13005353115374202,0.10868315854853958,-0.02137037260520244,supplementary,fraction of diagonal,-0.02137037260520244
+C2_A,primary,unet,best,alternate_reference,arm_effect,hd95_normalized,303,15,0.09060585828363026,0.04183947012608111,-0.048766388157549155,supplementary,fraction of diagonal,-0.048766388157549155
+C2_A,primary,unet,best,alternate_reference,arm_effect,precision,101,15,0.7136621422872954,0.6520181401717922,-0.061644002115503214,supplementary,percentage points,-6.164400211550322
+C2_A,primary,unet,best,alternate_reference,arm_effect,precision,202,15,0.6089863386132145,0.7685873181047062,0.15960097949149174,supplementary,percentage points,15.960097949149175
+C2_A,primary,unet,best,alternate_reference,arm_effect,precision,303,15,0.6846850068737905,0.8437202914697933,0.1590352845960027,supplementary,percentage points,15.903528459600269
+C2_A,primary,unet,best,alternate_reference,arm_effect,recall,101,16,0.6196734752435622,0.8462128977350267,0.22653942249146442,supplementary,percentage points,22.653942249146443
+C2_A,primary,unet,best,alternate_reference,arm_effect,recall,202,16,0.771561154396631,0.7187081323315421,-0.05285302206508881,supplementary,percentage points,-5.285302206508881
+C2_A,primary,unet,best,alternate_reference,arm_effect,recall,303,16,0.6549683532879413,0.7906793753869097,0.13571102209896838,supplementary,percentage points,13.571102209896837
+C2_A,primary,unet,best,alternate_reference,control_alternate_minus_canonical,dice,101,16,0.6168077952426266,0.608792000800489,-0.008015794442137625,prespecified,percentage points,-0.8015794442137625
+C2_A,primary,unet,best,alternate_reference,control_alternate_minus_canonical,dice,202,16,0.608899758576032,0.6133590265433653,0.0044592679673333135,prespecified,percentage points,0.44592679673333135
+C2_A,primary,unet,best,alternate_reference,control_alternate_minus_canonical,dice,303,16,0.5939355787285713,0.5832923393543107,-0.010643239374260594,prespecified,percentage points,-1.0643239374260594
+C2_A,primary,unet,best,alternate_reference,control_alternate_minus_canonical,iou,101,16,0.4951992446883396,0.49007768508797345,-0.0051215596003661434,prespecified,percentage points,-0.5121559600366143
+C2_A,primary,unet,best,alternate_reference,control_alternate_minus_canonical,iou,202,16,0.47409122567055567,0.475397806906515,0.0013065812359593365,prespecified,percentage points,0.13065812359593365
+C2_A,primary,unet,best,alternate_reference,control_alternate_minus_canonical,iou,303,16,0.47238900159304287,0.46484581859266694,-0.00754318300037593,prespecified,percentage points,-0.754318300037593
+C2_A,primary,unet,best,alternate_reference,exposure_alternate_minus_canonical,dice,101,16,0.6770247118315788,0.68671058570163,0.009685873870051265,prespecified,percentage points,0.9685873870051265
+C2_A,primary,unet,best,alternate_reference,exposure_alternate_minus_canonical,dice,202,16,0.689570697820711,0.6875945246418591,-0.0019761731788519032,prespecified,percentage points,-0.19761731788519032
+C2_A,primary,unet,best,alternate_reference,exposure_alternate_minus_canonical,dice,303,16,0.7588880966040309,0.7691139249102239,0.010225828306193008,prespecified,percentage points,1.0225828306193008
+C2_A,primary,unet,best,alternate_reference,exposure_alternate_minus_canonical,iou,101,16,0.5439614608965461,0.5547298088483383,0.010768347951792268,prespecified,percentage points,1.0768347951792268
+C2_A,primary,unet,best,alternate_reference,exposure_alternate_minus_canonical,iou,202,16,0.5620671333349303,0.5610078267759445,-0.0010593065589857842,prespecified,percentage points,-0.10593065589857842
+C2_A,primary,unet,best,alternate_reference,exposure_alternate_minus_canonical,iou,303,16,0.6511351360157435,0.6641729728776211,0.01303783686187765,prespecified,percentage points,1.303783686187765
+C2_A,primary,unet,best,alternate_reference,reference_by_arm_difference_in_differences,dice,101,16,0.06021691658895204,0.07791858490114098,0.017701668312188938,prespecified,percentage points,1.7701668312188938
+C2_A,primary,unet,best,alternate_reference,reference_by_arm_difference_in_differences,dice,202,16,0.08067093924467927,0.07423549809849381,-0.006435441146185467,prespecified,percentage points,-0.6435441146185467
+C2_A,primary,unet,best,alternate_reference,reference_by_arm_difference_in_differences,dice,303,16,0.16495251787545964,0.18582158555591335,0.020869067680453712,prespecified,percentage points,2.0869067680453712
+C2_A,primary,unet,best,alternate_reference,reference_by_arm_difference_in_differences,iou,101,16,0.04876221620820652,0.06465212376036487,0.015889907552158355,prespecified,percentage points,1.5889907552158355
+C2_A,primary,unet,best,alternate_reference,reference_by_arm_difference_in_differences,iou,202,16,0.08797590766437471,0.08561001986942933,-0.0023658877949453844,prespecified,percentage points,-0.23658877949453844
+C2_A,primary,unet,best,alternate_reference,reference_by_arm_difference_in_differences,iou,303,16,0.17874613442270051,0.1993271542849543,0.020581019862253774,prespecified,percentage points,2.0581019862253775
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,dice,101,160,0.4144638781277705,0.38376082038881437,-0.030703057738956152,prespecified,percentage points,-3.0703057738956154
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,dice,202,160,0.39882364846696766,0.3973555512900581,-0.0014680971769095441,prespecified,percentage points,-0.1468097176909544
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,dice,303,160,0.40717837661848577,0.4423922109025654,0.03521383428407965,prespecified,percentage points,3.521383428407965
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,iou,101,160,0.29390342998961144,0.2701601763641866,-0.023743253625424843,prespecified,percentage points,-2.3743253625424843
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,iou,202,160,0.28312825120019797,0.28412588243479864,0.000997631234600671,prespecified,percentage points,0.0997631234600671
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,iou,303,160,0.2928699506283606,0.32143204787798896,0.028562097249628382,prespecified,percentage points,2.856209724962838
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,101,160,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,202,160,0.00625,0.00625,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,303,160,0.0,0.0125,0.0125,prespecified,percentage points,1.25
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,assd,101,160,224.91868001872595,259.1820771072359,34.26339708850995,prespecified,pixels,34.26339708850995
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,assd,202,159,225.57860815177435,221.76203071526,-3.8165774365143363,prespecified,pixels,-3.8165774365143363
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,assd,303,158,226.41015038318213,192.4273320585616,-33.982818324620524,prespecified,pixels,-33.982818324620524
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,hd95,101,160,631.4286950775672,665.4192584100342,33.99056333246699,prespecified,pixels,33.99056333246699
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,hd95,202,159,614.5253008547895,614.5846039424724,0.05930308768290615,prespecified,pixels,0.05930308768290615
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,hd95,303,158,616.495299692124,536.9227176233408,-79.57258206878328,prespecified,pixels,-79.57258206878328
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,101,160,0.062266217879639416,0.07175165567534472,0.009485437795705307,prespecified,fraction of diagonal,0.009485437795705307
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,202,159,0.062448911593269034,0.06139233486875366,-0.0010565767245153748,prespecified,fraction of diagonal,-0.0010565767245153748
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,303,158,0.0626791147482611,0.053271352041362505,-0.009407762706898595,prespecified,fraction of diagonal,-0.009407762706898595
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,101,160,0.17480396336970688,0.1842138701952978,0.009409906825590925,prespecified,fraction of diagonal,0.009409906825590925
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,202,159,0.1701244479666587,0.170140865362396,1.6417395737294838e-05,prespecified,fraction of diagonal,1.6417395737294838e-05
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,303,158,0.17066982008434084,0.1486410418079974,-0.022028778276343447,prespecified,fraction of diagonal,-0.022028778276343447
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,precision,101,160,0.4175006681618326,0.3346523429999464,-0.08284832516188623,supplementary,percentage points,-8.284832516188622
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,precision,202,159,0.3523324098167167,0.42143717517747425,0.06910476536075766,supplementary,percentage points,6.910476536075766
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,precision,303,158,0.3566305103304256,0.46216463142481823,0.10553412109439256,supplementary,percentage points,10.553412109439256
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,recall,101,160,0.6423990688639613,0.7324598638410944,0.09006079497713317,supplementary,percentage points,9.006079497713317
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,recall,202,160,0.7257694862366693,0.6397950115278518,-0.08597447470881739,supplementary,percentage points,-8.59744747088174
+C2_A,primary,segformer_mit_b0,best,full,arm_effect,recall,303,160,0.7063541426735489,0.6242608136152576,-0.08209332905829123,supplementary,percentage points,-8.209332905829122
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,dice,101,16,0.4209042934329243,0.3995932122825727,-0.021311081150351574,prespecified,percentage points,-2.1311081150351576
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,dice,202,16,0.38724331487259733,0.41859817250721454,0.031354857634617206,prespecified,percentage points,3.1354857634617206
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,dice,303,16,0.40566047046828274,0.46332339527191924,0.057662924803636495,prespecified,percentage points,5.766292480363649
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,iou,101,16,0.3007136649135559,0.2826400659623206,-0.01807359895123528,prespecified,percentage points,-1.8073598951235281
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,iou,202,16,0.2660413948839471,0.30742503078145245,0.04138363589750532,prespecified,percentage points,4.138363589750532
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,iou,303,16,0.2913885589686957,0.33603648765141175,0.044647928682716054,prespecified,percentage points,4.464792868271605
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,empty_failure,101,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,empty_failure,202,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,empty_failure,303,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd,101,16,212.24127091844173,255.99661922365445,43.75534830521272,prespecified,pixels,43.75534830521272
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd,202,16,233.81109821889032,218.2105185780757,-15.60057964081463,prespecified,pixels,-15.60057964081463
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd,303,16,230.5050335110269,174.76234461645095,-55.74268889457596,prespecified,pixels,-55.74268889457596
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95,101,16,638.5591023467358,666.815631466483,28.256529119747142,prespecified,pixels,28.256529119747142
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95,202,16,620.5496183029745,620.7877478619658,0.23812955899131794,prespecified,pixels,0.23812955899131794
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95,303,16,616.3326695161212,484.86945463071135,-131.46321488540985,prespecified,pixels,-131.46321488540985
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd_normalized,101,16,0.058756619134342235,0.07086979733165807,0.01211317819731584,prespecified,fraction of diagonal,0.01211317819731584
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd_normalized,202,16,0.06472798427930976,0.06040913850410446,-0.0043188457752052975,prespecified,fraction of diagonal,-0.0043188457752052975
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,assd_normalized,303,16,0.06381273728689957,0.04838099808401235,-0.01543173920288722,prespecified,fraction of diagonal,-0.01543173920288722
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95_normalized,101,16,0.17677793677447545,0.18460044043911586,0.007822503664640407,prespecified,fraction of diagonal,0.007822503664640407
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95_normalized,202,16,0.17179221279069892,0.17185813629248411,6.592350178519224e-05,prespecified,fraction of diagonal,6.592350178519224e-05
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,hd95_normalized,303,16,0.17062479774127923,0.13423067885114845,-0.03639411889013078,prespecified,fraction of diagonal,-0.03639411889013078
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,precision,101,16,0.3643627877801554,0.3244597090223702,-0.03990307875778522,supplementary,percentage points,-3.9903078757785218
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,precision,202,16,0.3219394215967357,0.4209590158525662,0.09901959425583046,supplementary,percentage points,9.901959425583046
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,precision,303,16,0.33771371754641144,0.4221023527800692,0.08438863523365776,supplementary,percentage points,8.438863523365777
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,recall,101,16,0.6823422293610781,0.7286218739293158,0.046279644568237605,supplementary,percentage points,4.627964456823761
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,recall,202,16,0.7499254761988845,0.6583422963438657,-0.0915831798550189,supplementary,percentage points,-9.15831798550189
+C2_A,primary,segformer_mit_b0,best,registered_exposure,arm_effect,recall,303,16,0.715054235851486,0.7185848831513125,0.0035306472998266267,supplementary,percentage points,0.3530647299826627
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,dice,101,144,0.41374827642719775,0.3820016657339522,-0.031746610693245525,prespecified,percentage points,-3.1746610693245527
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,dice,202,144,0.4001103521996754,0.39499526004370744,-0.0051150921559679485,prespecified,percentage points,-0.5115092155967949
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,dice,303,144,0.40734703285739726,0.4400665237504149,0.03271949089301762,prespecified,percentage points,3.271949089301762
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,iou,101,144,0.2931467372202843,0.2687735219643938,-0.02437321525589048,prespecified,percentage points,-2.4373215255890477
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,iou,202,144,0.2850267907908925,0.28153708817405937,-0.0034897026168331235,prespecified,percentage points,-0.34897026168331235
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,iou,303,144,0.29303454970165654,0.31980933234760867,0.026774782645952122,prespecified,percentage points,2.677478264595212
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,empty_failure,101,144,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,empty_failure,202,144,0.006944444444444444,0.006944444444444444,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,empty_failure,303,144,0.0,0.013888888888888888,0.013888888888888888,prespecified,percentage points,1.3888888888888888
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,assd,101,144,226.32728102986852,259.5360168720784,33.208735842209876,prespecified,pixels,33.208735842209876
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,assd,202,143,224.65749038202713,222.15940270263732,-2.498087679389812,prespecified,pixels,-2.498087679389812
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,assd,303,142,225.94875510117143,194.41775317879936,-31.53100192237207,prespecified,pixels,-31.53100192237207
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,hd95,101,144,630.6364276032152,665.2641058482068,34.62767824499156,prespecified,pixels,34.62767824499156
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,hd95,202,143,613.8512513500978,613.89054588155,0.039294531452242154,prespecified,pixels,0.039294531452242154
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,hd95,303,142,616.5136242189975,542.7878740168763,-73.72575020212116,prespecified,pixels,-73.72575020212116
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,assd_normalized,101,144,0.06265617329578355,0.07184963993575433,0.009193466639970782,prespecified,fraction of diagonal,0.009193466639970782
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,assd_normalized,202,143,0.062193910453572164,0.0615023428536095,-0.0006915675999626669,prespecified,fraction of diagonal,-0.0006915675999626669
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,assd_normalized,303,142,0.06255138263123142,0.05382237783937379,-0.008729004791857627,prespecified,fraction of diagonal,-0.008729004791857627
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,hd95_normalized,101,144,0.17458463299139926,0.1841709179459847,0.009586284954585439,prespecified,fraction of diagonal,0.009586284954585439
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,hd95_normalized,202,143,0.1699378449094234,0.16994872316042814,1.0878251004736716e-05,prespecified,fraction of diagonal,1.0878251004736716e-05
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,hd95_normalized,303,142,0.1706748930244042,0.1502647446763747,-0.020410148348029483,prespecified,fraction of diagonal,-0.020410148348029483
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,precision,101,144,0.42340487709313007,0.3357848578863437,-0.08762001920678636,supplementary,percentage points,-8.762001920678635
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,precision,202,143,0.35573302388328787,0.42149067552152003,0.06575765163823202,supplementary,percentage points,6.575765163823203
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,precision,303,142,0.35876197993989195,0.46667869099042364,0.1079167110505317,supplementary,percentage points,10.79167110505317
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,recall,101,144,0.637960939919837,0.7328863071646254,0.09492536724478823,supplementary,percentage points,9.492536724478823
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,recall,202,144,0.7230854873519788,0.6377342021038503,-0.08535128524812835,supplementary,percentage points,-8.535128524812835
+C2_A,primary,segformer_mit_b0,best,not_registered,arm_effect,recall,303,144,0.7053874656537781,0.6137803614445849,-0.09160710420919323,supplementary,percentage points,-9.160710420919322
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,dice,101,16,0.4209042934329243,0.3995932122825727,-0.021311081150351574,prespecified,percentage points,-2.1311081150351576
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,dice,202,16,0.38724331487259733,0.41859817250721454,0.031354857634617206,prespecified,percentage points,3.1354857634617206
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,dice,303,16,0.40566047046828274,0.46332339527191924,0.057662924803636495,prespecified,percentage points,5.766292480363649
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,iou,101,16,0.3007136649135559,0.2826400659623206,-0.01807359895123528,prespecified,percentage points,-1.8073598951235281
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,iou,202,16,0.2660413948839471,0.30742503078145245,0.04138363589750532,prespecified,percentage points,4.138363589750532
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,iou,303,16,0.2913885589686957,0.33603648765141175,0.044647928682716054,prespecified,percentage points,4.464792868271605
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,empty_failure,101,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,empty_failure,202,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,empty_failure,303,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,assd,101,16,212.24127091844173,255.99661922365445,43.75534830521272,prespecified,pixels,43.75534830521272
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,assd,202,16,233.81109821889032,218.2105185780757,-15.60057964081463,prespecified,pixels,-15.60057964081463
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,assd,303,16,230.5050335110269,174.76234461645095,-55.74268889457596,prespecified,pixels,-55.74268889457596
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,hd95,101,16,638.5591023467358,666.815631466483,28.256529119747142,prespecified,pixels,28.256529119747142
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,hd95,202,16,620.5496183029745,620.7877478619658,0.23812955899131794,prespecified,pixels,0.23812955899131794
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,hd95,303,16,616.3326695161212,484.86945463071135,-131.46321488540985,prespecified,pixels,-131.46321488540985
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,assd_normalized,101,16,0.058756619134342235,0.07086979733165807,0.01211317819731584,prespecified,fraction of diagonal,0.01211317819731584
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,assd_normalized,202,16,0.06472798427930976,0.06040913850410446,-0.0043188457752052975,prespecified,fraction of diagonal,-0.0043188457752052975
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,assd_normalized,303,16,0.06381273728689957,0.04838099808401235,-0.01543173920288722,prespecified,fraction of diagonal,-0.01543173920288722
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,hd95_normalized,101,16,0.17677793677447545,0.18460044043911586,0.007822503664640407,prespecified,fraction of diagonal,0.007822503664640407
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,hd95_normalized,202,16,0.17179221279069892,0.17185813629248411,6.592350178519224e-05,prespecified,fraction of diagonal,6.592350178519224e-05
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,hd95_normalized,303,16,0.17062479774127923,0.13423067885114845,-0.03639411889013078,prespecified,fraction of diagonal,-0.03639411889013078
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,precision,101,16,0.3643627877801554,0.3244597090223702,-0.03990307875778522,supplementary,percentage points,-3.9903078757785218
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,precision,202,16,0.3219394215967357,0.4209590158525662,0.09901959425583046,supplementary,percentage points,9.901959425583046
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,precision,303,16,0.33771371754641144,0.4221023527800692,0.08438863523365776,supplementary,percentage points,8.438863523365777
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,recall,101,16,0.6823422293610781,0.7286218739293158,0.046279644568237605,supplementary,percentage points,4.627964456823761
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,recall,202,16,0.7499254761988845,0.6583422963438657,-0.0915831798550189,supplementary,percentage points,-9.15831798550189
+C2_A,primary,segformer_mit_b0,best,alternate_reference_canonical_subset,arm_effect,recall,303,16,0.715054235851486,0.7185848831513125,0.0035306472998266267,supplementary,percentage points,0.3530647299826627
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,dice,101,16,0.4252213660830824,0.4030900271731205,-0.022131338909961912,supplementary,percentage points,-2.213133890996191
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,dice,202,16,0.39211969140573477,0.42500608569797893,0.032886394292244145,supplementary,percentage points,3.2886394292244145
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,dice,303,16,0.412289219285051,0.47234045129483304,0.06005123200978202,supplementary,percentage points,6.005123200978202
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,iou,101,16,0.30318471780747425,0.2852244142272837,-0.017960303580190577,supplementary,percentage points,-1.7960303580190577
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,iou,202,16,0.2693583800354837,0.31321955337646323,0.04386117334097961,supplementary,percentage points,4.3861173340979605
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,iou,303,16,0.29623790979528264,0.342342693317776,0.046104783522493406,supplementary,percentage points,4.61047835224934
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,empty_failure,101,16,0.0,0.0,0.0,supplementary,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,empty_failure,202,16,0.0,0.0,0.0,supplementary,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,empty_failure,303,16,0.0,0.0,0.0,supplementary,percentage points,0.0
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,assd,101,16,209.47637985050216,253.61321062598492,44.13683077548279,supplementary,pixels,44.13683077548279
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,assd,202,16,229.87697648830004,216.07371186751024,-13.80326462078984,supplementary,pixels,-13.80326462078984
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,assd,303,16,226.5592322970245,171.1782563105939,-55.380975986430585,supplementary,pixels,-55.380975986430585
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,hd95,101,16,640.0731606732375,678.3450158820558,38.27185520881844,supplementary,pixels,38.27185520881844
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,hd95,202,16,625.8065372800884,629.0007549293323,3.194217649243779,supplementary,pixels,3.194217649243779
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,hd95,303,16,620.2547044385994,484.10597955896685,-136.14872487963268,supplementary,pixels,-136.14872487963268
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,assd_normalized,101,16,0.05799119000397626,0.07020997735127074,0.012218787347294487,supplementary,fraction of diagonal,0.012218787347294487
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,assd_normalized,202,16,0.06363886673326352,0.05981758749466554,-0.003821279238597977,supplementary,fraction of diagonal,-0.003821279238597977
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,assd_normalized,303,16,0.06272038640665982,0.04738878337186045,-0.015331603034799367,supplementary,fraction of diagonal,-0.015331603034799367
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,hd95_normalized,101,16,0.177197086867445,0.18779222140625654,0.010595134538811526,supplementary,fraction of diagonal,0.010595134538811526
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,hd95_normalized,202,16,0.17324753194150194,0.17413181532821861,0.0008842833867166756,supplementary,fraction of diagonal,0.0008842833867166756
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,hd95_normalized,303,16,0.1717105691898501,0.13401931932707972,-0.03769124986277035,supplementary,fraction of diagonal,-0.03769124986277035
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,precision,101,16,0.36115447673606327,0.32420642811783174,-0.0369480486182316,supplementary,percentage points,-3.6948048618231604
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,precision,202,16,0.32173030182408746,0.42531014407958434,0.10357984225549693,supplementary,percentage points,10.357984225549693
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,precision,303,16,0.3380298789267635,0.42009696466971674,0.08206708574295321,supplementary,percentage points,8.206708574295321
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,recall,101,16,0.6731690069637538,0.7248468212288903,0.051677814265136394,supplementary,percentage points,5.167781426513639
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,recall,202,16,0.7459936276991438,0.6550244563221781,-0.09096917137696564,supplementary,percentage points,-9.096917137696565
+C2_A,primary,segformer_mit_b0,best,alternate_reference,arm_effect,recall,303,16,0.7183455323292034,0.7164783899807637,-0.001867142348439571,supplementary,percentage points,-0.1867142348439571
+C2_A,primary,segformer_mit_b0,best,alternate_reference,control_alternate_minus_canonical,dice,101,16,0.4209042934329243,0.42522136608308236,0.004317072650158071,prespecified,percentage points,0.43170726501580714
+C2_A,primary,segformer_mit_b0,best,alternate_reference,control_alternate_minus_canonical,dice,202,16,0.38724331487259733,0.3921196914057348,0.004876376533137494,prespecified,percentage points,0.4876376533137494
+C2_A,primary,segformer_mit_b0,best,alternate_reference,control_alternate_minus_canonical,dice,303,16,0.40566047046828274,0.412289219285051,0.006628748816768282,prespecified,percentage points,0.6628748816768282
+C2_A,primary,segformer_mit_b0,best,alternate_reference,control_alternate_minus_canonical,iou,101,16,0.3007136649135559,0.30318471780747425,0.0024710528939183574,prespecified,percentage points,0.24710528939183574
+C2_A,primary,segformer_mit_b0,best,alternate_reference,control_alternate_minus_canonical,iou,202,16,0.2660413948839471,0.2693583800354836,0.0033169851515365,prespecified,percentage points,0.33169851515365
+C2_A,primary,segformer_mit_b0,best,alternate_reference,control_alternate_minus_canonical,iou,303,16,0.2913885589686957,0.29623790979528275,0.004849350826587051,prespecified,percentage points,0.4849350826587051
+C2_A,primary,segformer_mit_b0,best,alternate_reference,exposure_alternate_minus_canonical,dice,101,16,0.3995932122825727,0.4030900271731205,0.0034968148905477614,prespecified,percentage points,0.34968148905477614
+C2_A,primary,segformer_mit_b0,best,alternate_reference,exposure_alternate_minus_canonical,dice,202,16,0.41859817250721454,0.42500608569797893,0.006407913190764392,prespecified,percentage points,0.6407913190764392
+C2_A,primary,segformer_mit_b0,best,alternate_reference,exposure_alternate_minus_canonical,dice,303,16,0.46332339527191924,0.47234045129483304,0.009017056022913805,prespecified,percentage points,0.9017056022913805
+C2_A,primary,segformer_mit_b0,best,alternate_reference,exposure_alternate_minus_canonical,iou,101,16,0.2826400659623206,0.2852244142272837,0.0025843482649630656,prespecified,percentage points,0.25843482649630656
+C2_A,primary,segformer_mit_b0,best,alternate_reference,exposure_alternate_minus_canonical,iou,202,16,0.30742503078145245,0.3132195533764633,0.0057945225950108425,prespecified,percentage points,0.5794522595010843
+C2_A,primary,segformer_mit_b0,best,alternate_reference,exposure_alternate_minus_canonical,iou,303,16,0.33603648765141175,0.3423426933177761,0.006306205666364362,prespecified,percentage points,0.6306205666364362
+C2_A,primary,segformer_mit_b0,best,alternate_reference,reference_by_arm_difference_in_differences,dice,101,16,-0.02131108115035167,-0.022131338909961912,-0.0008202577596102406,prespecified,percentage points,-0.08202577596102406
+C2_A,primary,segformer_mit_b0,best,alternate_reference,reference_by_arm_difference_in_differences,dice,202,16,0.03135485763461729,0.032886394292244145,0.0015315366576268558,prespecified,percentage points,0.15315366576268558
+C2_A,primary,segformer_mit_b0,best,alternate_reference,reference_by_arm_difference_in_differences,dice,303,16,0.05766292480363647,0.06005123200978202,0.0023883072061455513,prespecified,percentage points,0.23883072061455513
+C2_A,primary,segformer_mit_b0,best,alternate_reference,reference_by_arm_difference_in_differences,iou,101,16,-0.018073598951235302,-0.017960303580190577,0.00011329537104472556,prespecified,percentage points,0.011329537104472556
+C2_A,primary,segformer_mit_b0,best,alternate_reference,reference_by_arm_difference_in_differences,iou,202,16,0.04138363589750535,0.04386117334097961,0.002477537443474259,prespecified,percentage points,0.24775374434742592
+C2_A,primary,segformer_mit_b0,best,alternate_reference,reference_by_arm_difference_in_differences,iou,303,16,0.044647928682716165,0.046104783522493406,0.0014568548397772413,prespecified,percentage points,0.14568548397772413
+C2_B,primary,unet,best,full,arm_effect,dice,101,160,0.5120028974918189,0.5218408543935693,0.009837956901750378,prespecified,percentage points,0.9837956901750378
+C2_B,primary,unet,best,full,arm_effect,dice,202,160,0.4842811212222423,0.5040384546702018,0.01975733344795949,prespecified,percentage points,1.975733344795949
+C2_B,primary,unet,best,full,arm_effect,dice,303,160,0.4379150833999378,0.48986172351295243,0.05194664011301464,prespecified,percentage points,5.194664011301464
+C2_B,primary,unet,best,full,arm_effect,iou,101,160,0.3946637965673742,0.40793659775882657,0.013272801191452355,prespecified,percentage points,1.3272801191452355
+C2_B,primary,unet,best,full,arm_effect,iou,202,160,0.37085769385702905,0.38917782929359357,0.018320135436564522,prespecified,percentage points,1.8320135436564522
+C2_B,primary,unet,best,full,arm_effect,iou,303,160,0.33850988465786874,0.3760811310454343,0.03757124638756554,prespecified,percentage points,3.7571246387565536
+C2_B,primary,unet,best,full,arm_effect,empty_failure,101,160,0.09375,0.075,-0.018750000000000003,prespecified,percentage points,-1.8750000000000002
+C2_B,primary,unet,best,full,arm_effect,empty_failure,202,160,0.075,0.0875,0.012499999999999997,prespecified,percentage points,1.2499999999999998
+C2_B,primary,unet,best,full,arm_effect,empty_failure,303,160,0.13125,0.04375,-0.08750000000000001,prespecified,percentage points,-8.75
+C2_B,primary,unet,best,full,arm_effect,assd,101,142,135.49622457830856,136.43040550585582,0.9341809275472599,prespecified,pixels,0.9341809275472599
+C2_B,primary,unet,best,full,arm_effect,assd,202,143,168.46492022014087,149.2798074366875,-19.185112783453377,prespecified,pixels,-19.185112783453377
+C2_B,primary,unet,best,full,arm_effect,assd,303,139,160.52111477432558,181.97987887658016,21.458764102254577,prespecified,pixels,21.458764102254577
+C2_B,primary,unet,best,full,arm_effect,hd95,101,142,464.08216045281756,461.67584174289726,-2.406318709920299,prespecified,pixels,-2.406318709920299
+C2_B,primary,unet,best,full,arm_effect,hd95,202,143,503.17073862225203,471.2846626605382,-31.886075961713857,prespecified,pixels,-31.886075961713857
+C2_B,primary,unet,best,full,arm_effect,hd95,303,139,444.2136080394944,552.0001757607172,107.78656772122281,prespecified,pixels,107.78656772122281
+C2_B,primary,unet,best,full,arm_effect,assd_normalized,101,142,0.03751061246117526,0.037769229989825265,0.0002586175286500014,prespecified,fraction of diagonal,0.0002586175286500014
+C2_B,primary,unet,best,full,arm_effect,assd_normalized,202,143,0.04663762665968884,0.04132644302425006,-0.005311183635438782,prespecified,fraction of diagonal,-0.005311183635438782
+C2_B,primary,unet,best,full,arm_effect,assd_normalized,303,139,0.04443847307830818,0.05037909162056319,0.005940618542255013,prespecified,fraction of diagonal,0.005940618542255013
+C2_B,primary,unet,best,full,arm_effect,hd95_normalized,101,142,0.1284759492382006,0.12780978684978847,-0.0006661623884121337,prespecified,fraction of diagonal,-0.0006661623884121337
+C2_B,primary,unet,best,full,arm_effect,hd95_normalized,202,143,0.13929718438283453,0.13046988131937406,-0.008827303063460468,prespecified,fraction of diagonal,-0.008827303063460468
+C2_B,primary,unet,best,full,arm_effect,hd95_normalized,303,139,0.12297556299452354,0.15281506725299326,0.02983950425846972,prespecified,fraction of diagonal,0.02983950425846972
+C2_B,primary,unet,best,full,arm_effect,precision,101,142,0.6913962515205163,0.6798600491225258,-0.011536202397990634,supplementary,percentage points,-1.1536202397990634
+C2_B,primary,unet,best,full,arm_effect,precision,202,143,0.6026852584588867,0.6634898215496816,0.06080456309079496,supplementary,percentage points,6.080456309079496
+C2_B,primary,unet,best,full,arm_effect,precision,303,139,0.6826265622121861,0.5592881397227899,-0.12333842248939611,supplementary,percentage points,-12.333842248939611
+C2_B,primary,unet,best,full,arm_effect,recall,101,160,0.5599859705528669,0.5869650755696119,0.02697910501674492,supplementary,percentage points,2.697910501674492
+C2_B,primary,unet,best,full,arm_effect,recall,202,160,0.6384334422795422,0.5588398741955636,-0.07959356808397873,supplementary,percentage points,-7.959356808397873
+C2_B,primary,unet,best,full,arm_effect,recall,303,160,0.47302084349127327,0.6818806401550023,0.20885979666372897,supplementary,percentage points,20.885979666372897
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,dice,101,160,0.4144638781277705,0.4203723945631535,0.005908516435382982,prespecified,percentage points,0.5908516435382982
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,dice,202,160,0.39882364846696766,0.39996041369979846,0.0011367652328307942,prespecified,percentage points,0.11367652328307942
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,dice,303,160,0.40717837661848577,0.42123203390596037,0.014053657287474597,prespecified,percentage points,1.4053657287474597
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,iou,101,160,0.29390342998961144,0.30206930664600995,0.008165876656398507,prespecified,percentage points,0.8165876656398507
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,iou,202,160,0.28312825120019797,0.2836652351533447,0.0005369839531467191,prespecified,percentage points,0.05369839531467191
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,iou,303,160,0.2928699506283606,0.3061229707786406,0.013253020150280015,prespecified,percentage points,1.3253020150280015
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,101,160,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,202,160,0.00625,0.0,-0.00625,prespecified,percentage points,-0.625
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,empty_failure,303,160,0.0,0.025,0.025,prespecified,percentage points,2.5
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,assd,101,160,224.91868001872595,200.49134004072894,-24.427339977997008,prespecified,pixels,-24.427339977997008
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,assd,202,159,225.57860815177435,242.56597131307947,16.987363161305126,prespecified,pixels,16.987363161305126
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,assd,303,156,223.26952161121577,231.55456122576499,8.28503961454922,prespecified,pixels,8.28503961454922
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,hd95,101,160,631.4286950775672,562.5274554319033,-68.90123964566396,prespecified,pixels,-68.90123964566396
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,hd95,202,159,614.5253008547895,640.1134915384721,25.58819068368257,prespecified,pixels,25.58819068368257
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,hd95,303,156,609.7892664794456,638.7960641153878,29.006797635942235,prespecified,pixels,29.006797635942235
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,101,160,0.062266217879639416,0.05550378234888068,-0.006762435530758733,prespecified,fraction of diagonal,-0.006762435530758733
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,202,159,0.062448911593269034,0.06715167285664804,0.004702761263379006,prespecified,fraction of diagonal,0.004702761263379006
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,assd_normalized,303,156,0.06180966684211992,0.06410328728190738,0.0022936204397874596,prespecified,fraction of diagonal,0.0022936204397874596
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,101,160,0.17480396336970688,0.15572942674341622,-0.01907453662629066,prespecified,fraction of diagonal,-0.01907453662629066
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,202,159,0.1701244479666587,0.1772082520158523,0.007083804049193593,prespecified,fraction of diagonal,0.007083804049193593
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,hd95_normalized,303,156,0.1688133298848876,0.17684353698658242,0.00803020710169483,prespecified,fraction of diagonal,0.00803020710169483
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,precision,101,160,0.4175006681618326,0.417480333773501,-2.0334388331508245e-05,supplementary,percentage points,-0.0020334388331508246
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,precision,202,159,0.3523324098167167,0.32771384177813884,-0.024618568038577794,supplementary,percentage points,-2.4618568038577795
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,precision,303,156,0.36070247469487615,0.43226246430223,0.07155998960735378,supplementary,percentage points,7.155998960735379
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,recall,101,160,0.6423990688639613,0.6565931265040603,0.014194057640099048,supplementary,percentage points,1.4194057640099047
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,recall,202,160,0.7257694862366693,0.7914155329392599,0.06564604670259075,supplementary,percentage points,6.564604670259075
+C2_B,primary,segformer_mit_b0,best,full,arm_effect,recall,303,160,0.7063541426735489,0.6641306440001078,-0.042223498673441086,supplementary,percentage points,-4.222349867344109
+C1,primary,unet,final,full,arm_effect,dice,101,25,0.4169298353656357,0.4306960803945286,0.013766245028892898,prespecified,percentage points,1.3766245028892898
+C1,primary,unet,final,full,arm_effect,dice,202,25,0.38540350073053986,0.32414218074802775,-0.06126131998251211,prespecified,percentage points,-6.126131998251211
+C1,primary,unet,final,full,arm_effect,dice,303,25,0.4576186573140685,0.3931681987775116,-0.0644504585365569,prespecified,percentage points,-6.44504585365569
+C1,primary,unet,final,full,arm_effect,iou,101,25,0.3047498568233772,0.31256484108505583,0.007814984261678648,prespecified,percentage points,0.7814984261678648
+C1,primary,unet,final,full,arm_effect,iou,202,25,0.27493796069607734,0.2251364209912543,-0.04980153970482304,prespecified,percentage points,-4.980153970482304
+C1,primary,unet,final,full,arm_effect,iou,303,25,0.3465285712502408,0.2861124815952136,-0.060416089655027205,prespecified,percentage points,-6.0416089655027205
+C1,primary,unet,final,full,arm_effect,empty_failure,101,25,0.08,0.08,0.0,prespecified,percentage points,0.0
+C1,primary,unet,final,full,arm_effect,empty_failure,202,25,0.08,0.16,0.08,prespecified,percentage points,8.0
+C1,primary,unet,final,full,arm_effect,empty_failure,303,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,final,full,arm_effect,assd,101,21,108.57282765327028,104.02156315717528,-4.551264496095001,prespecified,pixels,-4.551264496095001
+C1,primary,unet,final,full,arm_effect,assd,202,21,132.1846391240681,143.52658944211674,11.341950318048646,prespecified,pixels,11.341950318048646
+C1,primary,unet,final,full,arm_effect,assd,303,25,127.22117985448236,180.14321007673644,52.92203022225408,prespecified,pixels,52.92203022225408
+C1,primary,unet,final,full,arm_effect,hd95,101,21,334.7941630468613,337.8114895485339,3.017326501672642,prespecified,pixels,3.017326501672642
+C1,primary,unet,final,full,arm_effect,hd95,202,21,405.35365577821307,397.1614470632195,-8.19220871499357,prespecified,pixels,-8.19220871499357
+C1,primary,unet,final,full,arm_effect,hd95,303,25,373.3765199696895,421.0732885447858,47.69676857509626,prespecified,pixels,47.69676857509626
+C1,primary,unet,final,full,arm_effect,assd_normalized,101,21,0.063558297587247,0.06071444054146042,-0.002843857045786581,prespecified,fraction of diagonal,-0.002843857045786581
+C1,primary,unet,final,full,arm_effect,assd_normalized,202,21,0.08233957891018644,0.08891823809234509,0.00657865918215865,prespecified,fraction of diagonal,0.00657865918215865
+C1,primary,unet,final,full,arm_effect,assd_normalized,303,25,0.07413094150211788,0.10225297312573631,0.028122031623618426,prespecified,fraction of diagonal,0.028122031623618426
+C1,primary,unet,final,full,arm_effect,hd95_normalized,101,21,0.1953373377835707,0.19829237678096995,0.0029550389973992397,prespecified,fraction of diagonal,0.0029550389973992397
+C1,primary,unet,final,full,arm_effect,hd95_normalized,202,21,0.25018146918539413,0.2444970008116397,-0.005684468373754442,prespecified,fraction of diagonal,-0.005684468373754442
+C1,primary,unet,final,full,arm_effect,hd95_normalized,303,25,0.21812838418549263,0.24427238481782246,0.026144000632329828,prespecified,fraction of diagonal,0.026144000632329828
+C1,primary,unet,final,full,arm_effect,precision,101,21,0.6145337295615446,0.663424271631791,0.04889054207024636,supplementary,percentage points,4.889054207024636
+C1,primary,unet,final,full,arm_effect,precision,202,21,0.6839507786784433,0.6228191850214901,-0.061131593656953274,supplementary,percentage points,-6.113159365695328
+C1,primary,unet,final,full,arm_effect,precision,303,25,0.5644398079776947,0.6029385328254591,0.03849872484776463,supplementary,percentage points,3.849872484776463
+C1,primary,unet,final,full,arm_effect,recall,101,25,0.4014814995839266,0.38594807315774715,-0.015533426426179484,supplementary,percentage points,-1.5533426426179484
+C1,primary,unet,final,full,arm_effect,recall,202,25,0.34958143335587666,0.2874909900122952,-0.0620904433435814,supplementary,percentage points,-6.20904433435814
+C1,primary,unet,final,full,arm_effect,recall,303,25,0.4758002597621841,0.3517273209593459,-0.1240729388028382,supplementary,percentage points,-12.40729388028382
+C1,primary,unet,final,registered_exposure,arm_effect,dice,101,25,0.4169298353656357,0.4306960803945286,0.013766245028892898,prespecified,percentage points,1.3766245028892898
+C1,primary,unet,final,registered_exposure,arm_effect,dice,202,25,0.38540350073053986,0.32414218074802775,-0.06126131998251211,prespecified,percentage points,-6.126131998251211
+C1,primary,unet,final,registered_exposure,arm_effect,dice,303,25,0.4576186573140685,0.3931681987775116,-0.0644504585365569,prespecified,percentage points,-6.44504585365569
+C1,primary,unet,final,registered_exposure,arm_effect,iou,101,25,0.3047498568233772,0.31256484108505583,0.007814984261678648,prespecified,percentage points,0.7814984261678648
+C1,primary,unet,final,registered_exposure,arm_effect,iou,202,25,0.27493796069607734,0.2251364209912543,-0.04980153970482304,prespecified,percentage points,-4.980153970482304
+C1,primary,unet,final,registered_exposure,arm_effect,iou,303,25,0.3465285712502408,0.2861124815952136,-0.060416089655027205,prespecified,percentage points,-6.0416089655027205
+C1,primary,unet,final,registered_exposure,arm_effect,empty_failure,101,25,0.08,0.08,0.0,prespecified,percentage points,0.0
+C1,primary,unet,final,registered_exposure,arm_effect,empty_failure,202,25,0.08,0.16,0.08,prespecified,percentage points,8.0
+C1,primary,unet,final,registered_exposure,arm_effect,empty_failure,303,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,unet,final,registered_exposure,arm_effect,assd,101,21,108.57282765327028,104.02156315717528,-4.551264496095001,prespecified,pixels,-4.551264496095001
+C1,primary,unet,final,registered_exposure,arm_effect,assd,202,21,132.1846391240681,143.52658944211674,11.341950318048646,prespecified,pixels,11.341950318048646
+C1,primary,unet,final,registered_exposure,arm_effect,assd,303,25,127.22117985448236,180.14321007673644,52.92203022225408,prespecified,pixels,52.92203022225408
+C1,primary,unet,final,registered_exposure,arm_effect,hd95,101,21,334.7941630468613,337.8114895485339,3.017326501672642,prespecified,pixels,3.017326501672642
+C1,primary,unet,final,registered_exposure,arm_effect,hd95,202,21,405.35365577821307,397.1614470632195,-8.19220871499357,prespecified,pixels,-8.19220871499357
+C1,primary,unet,final,registered_exposure,arm_effect,hd95,303,25,373.3765199696895,421.0732885447858,47.69676857509626,prespecified,pixels,47.69676857509626
+C1,primary,unet,final,registered_exposure,arm_effect,assd_normalized,101,21,0.063558297587247,0.06071444054146042,-0.002843857045786581,prespecified,fraction of diagonal,-0.002843857045786581
+C1,primary,unet,final,registered_exposure,arm_effect,assd_normalized,202,21,0.08233957891018644,0.08891823809234509,0.00657865918215865,prespecified,fraction of diagonal,0.00657865918215865
+C1,primary,unet,final,registered_exposure,arm_effect,assd_normalized,303,25,0.07413094150211788,0.10225297312573631,0.028122031623618426,prespecified,fraction of diagonal,0.028122031623618426
+C1,primary,unet,final,registered_exposure,arm_effect,hd95_normalized,101,21,0.1953373377835707,0.19829237678096995,0.0029550389973992397,prespecified,fraction of diagonal,0.0029550389973992397
+C1,primary,unet,final,registered_exposure,arm_effect,hd95_normalized,202,21,0.25018146918539413,0.2444970008116397,-0.005684468373754442,prespecified,fraction of diagonal,-0.005684468373754442
+C1,primary,unet,final,registered_exposure,arm_effect,hd95_normalized,303,25,0.21812838418549263,0.24427238481782246,0.026144000632329828,prespecified,fraction of diagonal,0.026144000632329828
+C1,primary,unet,final,registered_exposure,arm_effect,precision,101,21,0.6145337295615446,0.663424271631791,0.04889054207024636,supplementary,percentage points,4.889054207024636
+C1,primary,unet,final,registered_exposure,arm_effect,precision,202,21,0.6839507786784433,0.6228191850214901,-0.061131593656953274,supplementary,percentage points,-6.113159365695328
+C1,primary,unet,final,registered_exposure,arm_effect,precision,303,25,0.5644398079776947,0.6029385328254591,0.03849872484776463,supplementary,percentage points,3.849872484776463
+C1,primary,unet,final,registered_exposure,arm_effect,recall,101,25,0.4014814995839266,0.38594807315774715,-0.015533426426179484,supplementary,percentage points,-1.5533426426179484
+C1,primary,unet,final,registered_exposure,arm_effect,recall,202,25,0.34958143335587666,0.2874909900122952,-0.0620904433435814,supplementary,percentage points,-6.20904433435814
+C1,primary,unet,final,registered_exposure,arm_effect,recall,303,25,0.4758002597621841,0.3517273209593459,-0.1240729388028382,supplementary,percentage points,-12.40729388028382
+C1,primary,segformer_mit_b0,final,full,arm_effect,dice,101,25,0.49739496383017157,0.5264222020737703,0.029027238243598763,prespecified,percentage points,2.9027238243598763
+C1,primary,segformer_mit_b0,final,full,arm_effect,dice,202,25,0.5224444906471019,0.4151543565320477,-0.10729013411505417,prespecified,percentage points,-10.729013411505417
+C1,primary,segformer_mit_b0,final,full,arm_effect,dice,303,25,0.34822474779159585,0.4519382456546133,0.10371349786301748,prespecified,percentage points,10.371349786301748
+C1,primary,segformer_mit_b0,final,full,arm_effect,iou,101,25,0.3532958577547135,0.38419861904199776,0.030902761287284253,prespecified,percentage points,3.0902761287284255
+C1,primary,segformer_mit_b0,final,full,arm_effect,iou,202,25,0.38712191768844717,0.29851633710902464,-0.08860558057942253,prespecified,percentage points,-8.860558057942253
+C1,primary,segformer_mit_b0,final,full,arm_effect,iou,303,25,0.24778098217501676,0.32836827306910343,0.08058729089408667,prespecified,percentage points,8.058729089408667
+C1,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,101,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,202,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,303,25,0.12,0.0,-0.12,prespecified,percentage points,-12.0
+C1,primary,segformer_mit_b0,final,full,arm_effect,assd,101,25,182.92835661008874,165.74042720130947,-17.18792940877927,prespecified,pixels,-17.18792940877927
+C1,primary,segformer_mit_b0,final,full,arm_effect,assd,202,25,139.1242752104109,139.73332311813402,0.6090479077231237,prespecified,pixels,0.6090479077231237
+C1,primary,segformer_mit_b0,final,full,arm_effect,assd,303,22,158.7841719852359,138.66500372499297,-20.11916826024293,prespecified,pixels,-20.11916826024293
+C1,primary,segformer_mit_b0,final,full,arm_effect,hd95,101,25,435.79676098716345,419.7906176318014,-16.006143355362042,prespecified,pixels,-16.006143355362042
+C1,primary,segformer_mit_b0,final,full,arm_effect,hd95,202,25,387.23469245769303,345.50335014309616,-41.73134231459687,prespecified,pixels,-41.73134231459687
+C1,primary,segformer_mit_b0,final,full,arm_effect,hd95,303,22,433.34834816329817,359.7044049900511,-73.64394317324707,prespecified,pixels,-73.64394317324707
+C1,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,101,25,0.10364419778778694,0.09423869913852963,-0.009405498649257313,prespecified,fraction of diagonal,-0.009405498649257313
+C1,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,202,25,0.07936018006795005,0.0797982562806707,0.0004380762127206561,prespecified,fraction of diagonal,0.0004380762127206561
+C1,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,303,22,0.09074333242412863,0.07774124446767681,-0.013002087956451816,prespecified,fraction of diagonal,-0.013002087956451816
+C1,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,101,25,0.24670761490990245,0.23752471507453812,-0.009182899835364328,prespecified,fraction of diagonal,-0.009182899835364328
+C1,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,202,25,0.2199918319368233,0.19795789329387495,-0.022033938642948364,prespecified,fraction of diagonal,-0.022033938642948364
+C1,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,303,22,0.2462923154053316,0.20211379552191994,-0.04417851988341168,prespecified,fraction of diagonal,-0.04417851988341168
+C1,primary,segformer_mit_b0,final,full,arm_effect,precision,101,25,0.42601564943596865,0.4048820996796615,-0.02113354975630706,supplementary,percentage points,-2.113354975630706
+C1,primary,segformer_mit_b0,final,full,arm_effect,precision,202,25,0.5267384763874652,0.5302430750107735,0.0035045986233082503,supplementary,percentage points,0.35045986233082504
+C1,primary,segformer_mit_b0,final,full,arm_effect,precision,303,22,0.6105592052837391,0.5797475725028219,-0.03081163278091712,supplementary,percentage points,-3.081163278091712
+C1,primary,segformer_mit_b0,final,full,arm_effect,recall,101,25,0.8838442724677859,0.918984738330611,0.03514046586282534,supplementary,percentage points,3.514046586282534
+C1,primary,segformer_mit_b0,final,full,arm_effect,recall,202,25,0.7644727416382133,0.5059440930666493,-0.25852864857156416,supplementary,percentage points,-25.852864857156415
+C1,primary,segformer_mit_b0,final,full,arm_effect,recall,303,25,0.36367612809253397,0.4785063876019345,0.11483025950940054,supplementary,percentage points,11.483025950940053
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,dice,101,25,0.49739496383017157,0.5264222020737703,0.029027238243598763,prespecified,percentage points,2.9027238243598763
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,dice,202,25,0.5224444906471019,0.4151543565320477,-0.10729013411505417,prespecified,percentage points,-10.729013411505417
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,dice,303,25,0.34822474779159585,0.4519382456546133,0.10371349786301748,prespecified,percentage points,10.371349786301748
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,iou,101,25,0.3532958577547135,0.38419861904199776,0.030902761287284253,prespecified,percentage points,3.0902761287284255
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,iou,202,25,0.38712191768844717,0.29851633710902464,-0.08860558057942253,prespecified,percentage points,-8.860558057942253
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,iou,303,25,0.24778098217501676,0.32836827306910343,0.08058729089408667,prespecified,percentage points,8.058729089408667
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,empty_failure,101,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,empty_failure,202,25,0.0,0.0,0.0,prespecified,percentage points,0.0
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,empty_failure,303,25,0.12,0.0,-0.12,prespecified,percentage points,-12.0
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd,101,25,182.92835661008874,165.74042720130947,-17.18792940877927,prespecified,pixels,-17.18792940877927
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd,202,25,139.1242752104109,139.73332311813402,0.6090479077231237,prespecified,pixels,0.6090479077231237
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd,303,22,158.7841719852359,138.66500372499297,-20.11916826024293,prespecified,pixels,-20.11916826024293
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95,101,25,435.79676098716345,419.7906176318014,-16.006143355362042,prespecified,pixels,-16.006143355362042
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95,202,25,387.23469245769303,345.50335014309616,-41.73134231459687,prespecified,pixels,-41.73134231459687
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95,303,22,433.34834816329817,359.7044049900511,-73.64394317324707,prespecified,pixels,-73.64394317324707
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd_normalized,101,25,0.10364419778778694,0.09423869913852963,-0.009405498649257313,prespecified,fraction of diagonal,-0.009405498649257313
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd_normalized,202,25,0.07936018006795005,0.0797982562806707,0.0004380762127206561,prespecified,fraction of diagonal,0.0004380762127206561
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd_normalized,303,22,0.09074333242412863,0.07774124446767681,-0.013002087956451816,prespecified,fraction of diagonal,-0.013002087956451816
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95_normalized,101,25,0.24670761490990245,0.23752471507453812,-0.009182899835364328,prespecified,fraction of diagonal,-0.009182899835364328
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95_normalized,202,25,0.2199918319368233,0.19795789329387495,-0.022033938642948364,prespecified,fraction of diagonal,-0.022033938642948364
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95_normalized,303,22,0.2462923154053316,0.20211379552191994,-0.04417851988341168,prespecified,fraction of diagonal,-0.04417851988341168
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,precision,101,25,0.42601564943596865,0.4048820996796615,-0.02113354975630706,supplementary,percentage points,-2.113354975630706
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,precision,202,25,0.5267384763874652,0.5302430750107735,0.0035045986233082503,supplementary,percentage points,0.35045986233082504
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,precision,303,22,0.6105592052837391,0.5797475725028219,-0.03081163278091712,supplementary,percentage points,-3.081163278091712
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,recall,101,25,0.8838442724677859,0.918984738330611,0.03514046586282534,supplementary,percentage points,3.514046586282534
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,recall,202,25,0.7644727416382133,0.5059440930666493,-0.25852864857156416,supplementary,percentage points,-25.852864857156415
+C1,primary,segformer_mit_b0,final,registered_exposure,arm_effect,recall,303,25,0.36367612809253397,0.4785063876019345,0.11483025950940054,supplementary,percentage points,11.483025950940053
+C2_A,primary,unet,final,full,arm_effect,dice,101,160,0.4583365497484782,0.46508799270080453,0.006751442952326325,prespecified,percentage points,0.6751442952326325
+C2_A,primary,unet,final,full,arm_effect,dice,202,160,0.4733926302759127,0.46404478940979627,-0.009347840866116452,prespecified,percentage points,-0.9347840866116452
+C2_A,primary,unet,final,full,arm_effect,dice,303,160,0.43408436547910084,0.4501195548338603,0.01603518935475945,prespecified,percentage points,1.603518935475945
+C2_A,primary,unet,final,full,arm_effect,iou,101,160,0.3546703770675578,0.36525627505429376,0.010585897986735981,prespecified,percentage points,1.0585897986735981
+C2_A,primary,unet,final,full,arm_effect,iou,202,160,0.36658262902923555,0.3613722056997989,-0.005210423329436664,prespecified,percentage points,-0.5210423329436664
+C2_A,primary,unet,final,full,arm_effect,iou,303,160,0.3345993967444685,0.3521379891431714,0.017538592398702924,prespecified,percentage points,1.7538592398702924
+C2_A,primary,unet,final,full,arm_effect,empty_failure,101,160,0.10625,0.10625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,final,full,arm_effect,empty_failure,202,160,0.10625,0.11875,0.012499999999999997,prespecified,percentage points,1.2499999999999998
+C2_A,primary,unet,final,full,arm_effect,empty_failure,303,160,0.13125,0.15,0.01874999999999999,prespecified,percentage points,1.874999999999999
+C2_A,primary,unet,final,full,arm_effect,assd,101,137,150.39586613631525,162.5121870762699,12.116320939954647,prespecified,pixels,12.116320939954647
+C2_A,primary,unet,final,full,arm_effect,assd,202,137,148.22121436994772,148.1423997056723,-0.07881466427542705,prespecified,pixels,-0.07881466427542705
+C2_A,primary,unet,final,full,arm_effect,assd,303,134,147.2561763868776,131.87635459081025,-15.379821796067347,prespecified,pixels,-15.379821796067347
+C2_A,primary,unet,final,full,arm_effect,hd95,101,137,470.8862962846215,456.6592200677178,-14.227076216903697,prespecified,pixels,-14.227076216903697
+C2_A,primary,unet,final,full,arm_effect,hd95,202,137,476.6672011982196,484.06872557140395,7.4015243731843725,prespecified,pixels,7.4015243731843725
+C2_A,primary,unet,final,full,arm_effect,hd95,303,134,430.4678820039281,394.6560567961376,-35.81182520779049,prespecified,pixels,-35.81182520779049
+C2_A,primary,unet,final,full,arm_effect,assd_normalized,101,137,0.04163541137739745,0.04498967914868285,0.0033542677712853977,prespecified,fraction of diagonal,0.0033542677712853977
+C2_A,primary,unet,final,full,arm_effect,assd_normalized,202,137,0.041033383388056156,0.04101156443083361,-2.1818957222544122e-05,prespecified,fraction of diagonal,-2.1818957222544122e-05
+C2_A,primary,unet,final,full,arm_effect,assd_normalized,303,134,0.04076622342912803,0.036508491991151304,-0.004257731437976725,prespecified,fraction of diagonal,-0.004257731437976725
+C2_A,primary,unet,final,full,arm_effect,hd95_normalized,101,137,0.13035959804918634,0.12642099131612983,-0.0039386067330565155,prespecified,fraction of diagonal,-0.0039386067330565155
+C2_A,primary,unet,final,full,arm_effect,hd95_normalized,202,137,0.13195997683880767,0.13400900597780044,0.0020490291389927695,prespecified,fraction of diagonal,0.0020490291389927695
+C2_A,primary,unet,final,full,arm_effect,hd95_normalized,303,134,0.11917021266891638,0.10925610988799035,-0.009914102780926026,prespecified,fraction of diagonal,-0.009914102780926026
+C2_A,primary,unet,final,full,arm_effect,precision,101,137,0.7765396781804225,0.7934447452072132,0.016905067026790857,supplementary,percentage points,1.6905067026790856
+C2_A,primary,unet,final,full,arm_effect,precision,202,137,0.7656135639445688,0.7863511072896484,0.02073754334507981,supplementary,percentage points,2.073754334507981
+C2_A,primary,unet,final,full,arm_effect,precision,303,134,0.7874868845914818,0.7627287339053043,-0.02475815068617743,supplementary,percentage points,-2.475815068617743
+C2_A,primary,unet,final,full,arm_effect,recall,101,160,0.4336150666416481,0.443633851118551,0.010018784476902897,supplementary,percentage points,1.0018784476902898
+C2_A,primary,unet,final,full,arm_effect,recall,202,160,0.45841703045328525,0.4340552525960833,-0.02436177785720185,supplementary,percentage points,-2.4361777857201847
+C2_A,primary,unet,final,full,arm_effect,recall,303,160,0.4075203450570248,0.43183772655694075,0.024317381499915885,supplementary,percentage points,2.4317381499915887
+C2_A,primary,unet,final,registered_exposure,arm_effect,dice,101,16,0.6510388442755576,0.7544541360693955,0.1034152917938379,prespecified,percentage points,10.341529179383791
+C2_A,primary,unet,final,registered_exposure,arm_effect,dice,202,16,0.6725509172852849,0.7382529935689092,0.06570207628362423,prespecified,percentage points,6.570207628362423
+C2_A,primary,unet,final,registered_exposure,arm_effect,dice,303,16,0.5982855667465784,0.7798744082745298,0.1815888415279514,prespecified,percentage points,18.15888415279514
+C2_A,primary,unet,final,registered_exposure,arm_effect,iou,101,16,0.5271961783990462,0.6528449713704683,0.12564879297142206,prespecified,percentage points,12.564879297142205
+C2_A,primary,unet,final,registered_exposure,arm_effect,iou,202,16,0.5496118931332361,0.6338120848720947,0.08420019173885862,prespecified,percentage points,8.420019173885862
+C2_A,primary,unet,final,registered_exposure,arm_effect,iou,303,16,0.4921287294019069,0.6807874689067649,0.188658739504858,prespecified,percentage points,18.8658739504858
+C2_A,primary,unet,final,registered_exposure,arm_effect,empty_failure,101,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,final,registered_exposure,arm_effect,empty_failure,202,16,0.0625,0.0,-0.0625,prespecified,percentage points,-6.25
+C2_A,primary,unet,final,registered_exposure,arm_effect,empty_failure,303,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,final,registered_exposure,arm_effect,assd,101,15,87.57243293667742,37.23993056944763,-50.332502367229786,prespecified,pixels,-50.332502367229786
+C2_A,primary,unet,final,registered_exposure,arm_effect,assd,202,15,89.41624826324752,46.409551984224535,-43.00669627902299,prespecified,pixels,-43.00669627902299
+C2_A,primary,unet,final,registered_exposure,arm_effect,assd,303,15,87.2781009040977,31.31602887464028,-55.96207202945742,prespecified,pixels,-55.96207202945742
+C2_A,primary,unet,final,registered_exposure,arm_effect,hd95,101,15,309.49846240445805,172.4840536468018,-137.01440875765624,prespecified,pixels,-137.01440875765624
+C2_A,primary,unet,final,registered_exposure,arm_effect,hd95,202,15,505.43462114900814,307.0527465238096,-198.38187462519852,prespecified,pixels,-198.38187462519852
+C2_A,primary,unet,final,registered_exposure,arm_effect,hd95,303,15,326.64413594157185,123.8666259891025,-202.77750995246936,prespecified,pixels,-202.77750995246936
+C2_A,primary,unet,final,registered_exposure,arm_effect,assd_normalized,101,15,0.02424344740521901,0.010309457758096469,-0.01393398964712254,prespecified,fraction of diagonal,-0.01393398964712254
+C2_A,primary,unet,final,registered_exposure,arm_effect,assd_normalized,202,15,0.024753887030973865,0.012847964763556262,-0.011905922267417603,prespecified,fraction of diagonal,-0.011905922267417603
+C2_A,primary,unet,final,registered_exposure,arm_effect,assd_normalized,303,15,0.024161964877987215,0.008669491910903472,-0.015492472967083743,prespecified,fraction of diagonal,-0.015492472967083743
+C2_A,primary,unet,final,registered_exposure,arm_effect,hd95_normalized,101,15,0.08568118349211776,0.04775027874181463,-0.03793090475030313,prespecified,fraction of diagonal,-0.03793090475030313
+C2_A,primary,unet,final,registered_exposure,arm_effect,hd95_normalized,202,15,0.13992391490896597,0.0850041144381669,-0.05491980047079907,prespecified,fraction of diagonal,-0.05491980047079907
+C2_A,primary,unet,final,registered_exposure,arm_effect,hd95_normalized,303,15,0.09042777121024864,0.03429108832228222,-0.05613668288796642,prespecified,fraction of diagonal,-0.05613668288796642
+C2_A,primary,unet,final,registered_exposure,arm_effect,precision,101,15,0.8297403058396194,0.9096758276953653,0.07993552185574582,supplementary,percentage points,7.993552185574582
+C2_A,primary,unet,final,registered_exposure,arm_effect,precision,202,15,0.8509327968194077,0.9229096261676105,0.07197682934820267,supplementary,percentage points,7.197682934820267
+C2_A,primary,unet,final,registered_exposure,arm_effect,precision,303,15,0.8479985964733839,0.8877315782615999,0.039732981788216014,supplementary,percentage points,3.9732981788216013
+C2_A,primary,unet,final,registered_exposure,arm_effect,recall,101,16,0.606727852990248,0.7088336031186726,0.10210575012842446,supplementary,percentage points,10.210575012842446
+C2_A,primary,unet,final,registered_exposure,arm_effect,recall,202,16,0.6189791831642318,0.6797812057134849,0.06080202254925306,supplementary,percentage points,6.080202254925306
+C2_A,primary,unet,final,registered_exposure,arm_effect,recall,303,16,0.5490209957169635,0.7518829893274701,0.20286199361050655,supplementary,percentage points,20.286199361050656
+C2_A,primary,unet,final,not_registered,arm_effect,dice,101,144,0.4369251836899137,0.4329361989931832,-0.00398898469673048,prespecified,percentage points,-0.398898469673048
+C2_A,primary,unet,final,not_registered,arm_effect,dice,202,144,0.45126393171931567,0.433577211169895,-0.017686720549420665,prespecified,percentage points,-1.7686720549420665
+C2_A,primary,unet,final,not_registered,arm_effect,dice,303,144,0.4158397875604919,0.413480126673786,-0.0023596608867059166,prespecified,percentage points,-0.23596608867059166
+C2_A,primary,unet,final,not_registered,arm_effect,iou,101,144,0.33550084358628124,0.3333019754636076,-0.002198868122673614,prespecified,percentage points,-0.2198868122673614
+C2_A,primary,unet,final,not_registered,arm_effect,iou,202,144,0.346246044128791,0.33110110801398823,-0.015144936114802776,prespecified,percentage points,-1.5144936114802776
+C2_A,primary,unet,final,not_registered,arm_effect,iou,303,144,0.3170961375603086,0.31562138028055003,-0.0014747572797585429,prespecified,percentage points,-0.1474757279758543
+C2_A,primary,unet,final,not_registered,arm_effect,empty_failure,101,144,0.1111111111111111,0.1111111111111111,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,final,not_registered,arm_effect,empty_failure,202,144,0.1111111111111111,0.13194444444444445,0.020833333333333343,prespecified,percentage points,2.0833333333333344
+C2_A,primary,unet,final,not_registered,arm_effect,empty_failure,303,144,0.1388888888888889,0.1597222222222222,0.020833333333333315,prespecified,percentage points,2.0833333333333313
+C2_A,primary,unet,final,not_registered,arm_effect,assd,101,122,158.12005874282806,177.9145136959612,19.79445495313314,prespecified,pixels,19.79445495313314
+C2_A,primary,unet,final,not_registered,arm_effect,assd,202,122,155.45133315355838,160.65053672060438,5.199203567045998,prespecified,pixels,5.199203567045998
+C2_A,primary,unet,final,not_registered,arm_effect,assd,303,119,154.8164380023541,144.5520258995711,-10.264412102782984,prespecified,pixels,-10.264412102782984
+C2_A,primary,unet,final,not_registered,arm_effect,hd95,101,122,490.7290627452975,491.5987897096337,0.8697269643362233,prespecified,pixels,0.8697269643362233
+C2_A,primary,unet,final,not_registered,arm_effect,hd95,202,122,473.13022333541767,505.8329852903706,32.702761954952905,prespecified,pixels,32.702761954952905
+C2_A,primary,unet,final,not_registered,arm_effect,hd95,303,119,443.5549088185107,428.7891783264363,-14.765730492074397,prespecified,pixels,-14.765730492074397
+C2_A,primary,unet,final,not_registered,arm_effect,assd_normalized,101,122,0.043773767603484955,0.04925364079506642,0.005479873191581462,prespecified,fraction of diagonal,0.005479873191581462
+C2_A,primary,unet,final,not_registered,arm_effect,assd_normalized,202,122,0.0430349608090089,0.04447430209484313,0.001439341285834228,prespecified,fraction of diagonal,0.001439341285834228
+C2_A,primary,unet,final,not_registered,arm_effect,assd_normalized,303,119,0.04285919719607855,0.04001760964832539,-0.002841587547753162,prespecified,fraction of diagonal,-0.002841587547753162
+C2_A,primary,unet,final,not_registered,arm_effect,hd95_normalized,101,122,0.13585284574062928,0.13609361991133248,0.00024077417070320073,prespecified,fraction of diagonal,0.00024077417070320073
+C2_A,primary,unet,final,not_registered,arm_effect,hd95_normalized,202,122,0.13098080412526356,0.14003419756054225,0.009053393435278695,prespecified,fraction of diagonal,0.009053393435278695
+C2_A,primary,unet,final,not_registered,arm_effect,hd95_normalized,303,119,0.12279320949143749,0.11870548235425606,-0.004087727137181432,prespecified,fraction of diagonal,-0.004087727137181432
+C2_A,primary,unet,final,not_registered,arm_effect,precision,101,122,0.7699986174026523,0.779154038343916,0.00915542094126361,supplementary,percentage points,0.915542094126361
+C2_A,primary,unet,final,not_registered,arm_effect,precision,202,122,0.7551234943288098,0.7695611254603909,0.0144376311315811,supplementary,percentage points,1.44376311315811
+C2_A,primary,unet,final,not_registered,arm_effect,precision,303,119,0.7798593578836789,0.7469720728519897,-0.03288728503168921,supplementary,percentage points,-3.288728503168921
+C2_A,primary,unet,final,not_registered,arm_effect,recall,101,144,0.4143803126029148,0.41416721200742646,-0.0002131005954883874,supplementary,percentage points,-0.021310059548838738
+C2_A,primary,unet,final,not_registered,arm_effect,recall,202,144,0.44057679126318,0.406752368916372,-0.03382442234680795,supplementary,percentage points,-3.382442234680795
+C2_A,primary,unet,final,not_registered,arm_effect,recall,303,144,0.3917980505392539,0.3962771418046596,0.0044790912654058095,supplementary,percentage points,0.44790912654058096
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,dice,101,16,0.6510388442755576,0.7544541360693955,0.1034152917938379,prespecified,percentage points,10.341529179383791
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,dice,202,16,0.6725509172852849,0.7382529935689092,0.06570207628362423,prespecified,percentage points,6.570207628362423
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,dice,303,16,0.5982855667465784,0.7798744082745298,0.1815888415279514,prespecified,percentage points,18.15888415279514
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,iou,101,16,0.5271961783990462,0.6528449713704683,0.12564879297142206,prespecified,percentage points,12.564879297142205
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,iou,202,16,0.5496118931332361,0.6338120848720947,0.08420019173885862,prespecified,percentage points,8.420019173885862
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,iou,303,16,0.4921287294019069,0.6807874689067649,0.188658739504858,prespecified,percentage points,18.8658739504858
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,empty_failure,101,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,empty_failure,202,16,0.0625,0.0,-0.0625,prespecified,percentage points,-6.25
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,empty_failure,303,16,0.0625,0.0625,0.0,prespecified,percentage points,0.0
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,assd,101,15,87.57243293667742,37.23993056944763,-50.332502367229786,prespecified,pixels,-50.332502367229786
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,assd,202,15,89.41624826324752,46.409551984224535,-43.00669627902299,prespecified,pixels,-43.00669627902299
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,assd,303,15,87.2781009040977,31.31602887464028,-55.96207202945742,prespecified,pixels,-55.96207202945742
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,hd95,101,15,309.49846240445805,172.4840536468018,-137.01440875765624,prespecified,pixels,-137.01440875765624
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,hd95,202,15,505.43462114900814,307.0527465238096,-198.38187462519852,prespecified,pixels,-198.38187462519852
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,hd95,303,15,326.64413594157185,123.8666259891025,-202.77750995246936,prespecified,pixels,-202.77750995246936
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,assd_normalized,101,15,0.02424344740521901,0.010309457758096469,-0.01393398964712254,prespecified,fraction of diagonal,-0.01393398964712254
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,assd_normalized,202,15,0.024753887030973865,0.012847964763556262,-0.011905922267417603,prespecified,fraction of diagonal,-0.011905922267417603
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,assd_normalized,303,15,0.024161964877987215,0.008669491910903472,-0.015492472967083743,prespecified,fraction of diagonal,-0.015492472967083743
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,hd95_normalized,101,15,0.08568118349211776,0.04775027874181463,-0.03793090475030313,prespecified,fraction of diagonal,-0.03793090475030313
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,hd95_normalized,202,15,0.13992391490896597,0.0850041144381669,-0.05491980047079907,prespecified,fraction of diagonal,-0.05491980047079907
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,hd95_normalized,303,15,0.09042777121024864,0.03429108832228222,-0.05613668288796642,prespecified,fraction of diagonal,-0.05613668288796642
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,precision,101,15,0.8297403058396194,0.9096758276953653,0.07993552185574582,supplementary,percentage points,7.993552185574582
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,precision,202,15,0.8509327968194077,0.9229096261676105,0.07197682934820267,supplementary,percentage points,7.197682934820267
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,precision,303,15,0.8479985964733839,0.8877315782615999,0.039732981788216014,supplementary,percentage points,3.9732981788216013
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,recall,101,16,0.606727852990248,0.7088336031186726,0.10210575012842446,supplementary,percentage points,10.210575012842446
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,recall,202,16,0.6189791831642318,0.6797812057134849,0.06080202254925306,supplementary,percentage points,6.080202254925306
+C2_A,primary,unet,final,alternate_reference_canonical_subset,arm_effect,recall,303,16,0.5490209957169635,0.7518829893274701,0.20286199361050655,supplementary,percentage points,20.286199361050656
+C2_A,primary,unet,final,alternate_reference,arm_effect,dice,101,16,0.6373165922819852,0.7585810654167233,0.12126447313473795,supplementary,percentage points,12.126447313473795
+C2_A,primary,unet,final,alternate_reference,arm_effect,dice,202,16,0.6668004358500158,0.7468675407434437,0.080067104893428,supplementary,percentage points,8.0067104893428
+C2_A,primary,unet,final,alternate_reference,arm_effect,dice,303,16,0.5939375131552979,0.7921680330353416,0.19823051988004387,supplementary,percentage points,19.823051988004387
+C2_A,primary,unet,final,alternate_reference,arm_effect,iou,101,16,0.5135791374946098,0.6624556394440724,0.14887650194946253,supplementary,percentage points,14.887650194946254
+C2_A,primary,unet,final,alternate_reference,arm_effect,iou,202,16,0.5440395171400638,0.6489907085579022,0.10495119141783854,supplementary,percentage points,10.495119141783855
+C2_A,primary,unet,final,alternate_reference,arm_effect,iou,303,16,0.4868844563455623,0.6982123407261165,0.21132788438055414,supplementary,percentage points,21.132788438055414
+C2_A,primary,unet,final,alternate_reference,arm_effect,empty_failure,101,16,0.0625,0.0625,0.0,supplementary,percentage points,0.0
+C2_A,primary,unet,final,alternate_reference,arm_effect,empty_failure,202,16,0.0625,0.0,-0.0625,supplementary,percentage points,-6.25
+C2_A,primary,unet,final,alternate_reference,arm_effect,empty_failure,303,16,0.0625,0.0625,0.0,supplementary,percentage points,0.0
+C2_A,primary,unet,final,alternate_reference,arm_effect,assd,101,15,86.43121011494388,35.592648293703775,-50.83856182124009,supplementary,pixels,-50.83856182124009
+C2_A,primary,unet,final,alternate_reference,arm_effect,assd,202,15,88.13577775930038,44.8432241754458,-43.29255358385458,supplementary,pixels,-43.29255358385458
+C2_A,primary,unet,final,alternate_reference,arm_effect,assd,303,15,88.31123475376049,28.79717957822351,-59.514055175536974,supplementary,pixels,-59.514055175536974
+C2_A,primary,unet,final,alternate_reference,arm_effect,hd95,101,15,317.41875724027744,173.32297238146177,-144.09578485881562,supplementary,pixels,-144.09578485881562
+C2_A,primary,unet,final,alternate_reference,arm_effect,hd95,202,15,505.61421006950553,298.2816320940988,-207.33257797540682,supplementary,pixels,-207.33257797540682
+C2_A,primary,unet,final,alternate_reference,arm_effect,hd95,303,15,331.1927852990419,119.18460743185366,-212.0081778671882,supplementary,pixels,-212.0081778671882
+C2_A,primary,unet,final,alternate_reference,arm_effect,assd_normalized,101,15,0.02392751264665933,0.00985342610664717,-0.014074086540012165,supplementary,fraction of diagonal,-0.014074086540012165
+C2_A,primary,unet,final,alternate_reference,arm_effect,assd_normalized,202,15,0.02439940311091623,0.01241434444974224,-0.011985058661173994,supplementary,fraction of diagonal,-0.011985058661173994
+C2_A,primary,unet,final,alternate_reference,arm_effect,assd_normalized,303,15,0.02444797641503064,0.007972176689759523,-0.01647579972527112,supplementary,fraction of diagonal,-0.01647579972527112
+C2_A,primary,unet,final,alternate_reference,arm_effect,hd95_normalized,101,15,0.08787382842439753,0.04798252399912852,-0.039891304425268996,supplementary,fraction of diagonal,-0.039891304425268996
+C2_A,primary,unet,final,alternate_reference,arm_effect,hd95_normalized,202,15,0.13997363209053368,0.0825759296289632,-0.057397702461570485,supplementary,fraction of diagonal,-0.057397702461570485
+C2_A,primary,unet,final,alternate_reference,arm_effect,hd95_normalized,303,15,0.09168701384819551,0.032994923914871056,-0.058692089933324455,supplementary,fraction of diagonal,-0.058692089933324455
+C2_A,primary,unet,final,alternate_reference,arm_effect,precision,101,15,0.8250622092116396,0.9328060173819596,0.10774380817031988,supplementary,percentage points,10.774380817031988
+C2_A,primary,unet,final,alternate_reference,arm_effect,precision,202,15,0.8634409437926914,0.951060871912779,0.08761992812008766,supplementary,percentage points,8.761992812008765
+C2_A,primary,unet,final,alternate_reference,arm_effect,precision,303,15,0.8519234075826574,0.9218124549821827,0.06988904739952534,supplementary,percentage points,6.988904739952534
+C2_A,primary,unet,final,alternate_reference,arm_effect,recall,101,16,0.5928498830266633,0.7091454695792689,0.11629558655260562,supplementary,percentage points,11.629558655260562
+C2_A,primary,unet,final,alternate_reference,arm_effect,recall,202,16,0.6085521151249051,0.6824099727140703,0.07385785758916527,supplementary,percentage points,7.385785758916527
+C2_A,primary,unet,final,alternate_reference,arm_effect,recall,303,16,0.5468546364102344,0.7589518732037179,0.21209723679348375,supplementary,percentage points,21.209723679348375
+C2_A,primary,unet,final,alternate_reference,control_alternate_minus_canonical,dice,101,16,0.6510388442755576,0.6373165922819851,-0.013722251993572465,prespecified,percentage points,-1.3722251993572465
+C2_A,primary,unet,final,alternate_reference,control_alternate_minus_canonical,dice,202,16,0.6725509172852849,0.6668004358500159,-0.005750481435269017,prespecified,percentage points,-0.5750481435269017
+C2_A,primary,unet,final,alternate_reference,control_alternate_minus_canonical,dice,303,16,0.5982855667465784,0.5939375131552979,-0.004348053591280543,prespecified,percentage points,-0.4348053591280543
+C2_A,primary,unet,final,alternate_reference,control_alternate_minus_canonical,iou,101,16,0.5271961783990462,0.5135791374946097,-0.013617040904436495,prespecified,percentage points,-1.3617040904436495
+C2_A,primary,unet,final,alternate_reference,control_alternate_minus_canonical,iou,202,16,0.5496118931332361,0.5440395171400637,-0.005572375993172396,prespecified,percentage points,-0.5572375993172396
+C2_A,primary,unet,final,alternate_reference,control_alternate_minus_canonical,iou,303,16,0.4921287294019069,0.4868844563455624,-0.005244273056344506,prespecified,percentage points,-0.5244273056344506
+C2_A,primary,unet,final,alternate_reference,exposure_alternate_minus_canonical,dice,101,16,0.7544541360693955,0.7585810654167232,0.0041269293473277235,prespecified,percentage points,0.41269293473277235
+C2_A,primary,unet,final,alternate_reference,exposure_alternate_minus_canonical,dice,202,16,0.7382529935689092,0.746867540743444,0.008614547174534803,prespecified,percentage points,0.8614547174534803
+C2_A,primary,unet,final,alternate_reference,exposure_alternate_minus_canonical,dice,303,16,0.7798744082745298,0.7921680330353417,0.012293624760811861,prespecified,percentage points,1.229362476081186
+C2_A,primary,unet,final,alternate_reference,exposure_alternate_minus_canonical,iou,101,16,0.6528449713704683,0.6624556394440725,0.009610668073604223,prespecified,percentage points,0.9610668073604223
+C2_A,primary,unet,final,alternate_reference,exposure_alternate_minus_canonical,iou,202,16,0.6338120848720947,0.6489907085579024,0.01517862368580769,prespecified,percentage points,1.517862368580769
+C2_A,primary,unet,final,alternate_reference,exposure_alternate_minus_canonical,iou,303,16,0.6807874689067649,0.6982123407261164,0.017424871819351484,prespecified,percentage points,1.7424871819351484
+C2_A,primary,unet,final,alternate_reference,reference_by_arm_difference_in_differences,dice,101,16,0.1034152917938379,0.12126447313473795,0.01784918134090005,prespecified,percentage points,1.784918134090005
+C2_A,primary,unet,final,alternate_reference,reference_by_arm_difference_in_differences,dice,202,16,0.06570207628362426,0.080067104893428,0.014365028609803737,prespecified,percentage points,1.4365028609803736
+C2_A,primary,unet,final,alternate_reference,reference_by_arm_difference_in_differences,dice,303,16,0.18158884152795146,0.19823051988004387,0.016641678352092404,prespecified,percentage points,1.6641678352092404
+C2_A,primary,unet,final,alternate_reference,reference_by_arm_difference_in_differences,iou,101,16,0.12564879297142187,0.1488765019494625,0.023227708978040634,prespecified,percentage points,2.3227708978040633
+C2_A,primary,unet,final,alternate_reference,reference_by_arm_difference_in_differences,iou,202,16,0.08420019173885879,0.10495119141783855,0.020750999678979767,prespecified,percentage points,2.0750999678979767
+C2_A,primary,unet,final,alternate_reference,reference_by_arm_difference_in_differences,iou,303,16,0.18865873950485804,0.21132788438055414,0.0226691448756961,prespecified,percentage points,2.2669144875696103
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,dice,101,160,0.2916885023324835,0.28779997413373104,-0.003888528198752461,prespecified,percentage points,-0.3888528198752461
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,dice,202,160,0.3458402053014165,0.306183495667038,-0.039656709634378506,prespecified,percentage points,-3.9656709634378506
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,dice,303,160,0.3605139322841632,0.33957003798592067,-0.020943894298242505,prespecified,percentage points,-2.0943894298242505
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,iou,101,160,0.1970796909457593,0.19180309925673428,-0.005276591689025029,prespecified,percentage points,-0.5276591689025029
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,iou,202,160,0.24439903432167304,0.21358834785295483,-0.030810686468718207,prespecified,percentage points,-3.0810686468718207
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,iou,303,160,0.2549723480203431,0.23772424196301728,-0.017248106057325796,prespecified,percentage points,-1.7248106057325796
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,101,160,0.0,0.00625,0.00625,prespecified,percentage points,0.625
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,202,160,0.04375,0.08125,0.037500000000000006,prespecified,percentage points,3.7500000000000004
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,303,160,0.03125,0.05,0.018750000000000003,prespecified,percentage points,1.8750000000000002
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,assd,101,159,345.28527138350074,312.5930317466246,-32.69223963687614,prespecified,pixels,-32.69223963687614
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,assd,202,142,272.9056679731842,247.17826368451816,-25.727404288666065,prespecified,pixels,-25.727404288666065
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,assd,303,151,239.88861382456582,254.7416225105432,14.853008685977386,prespecified,pixels,14.853008685977386
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,hd95,101,159,813.713089325423,745.0933663225261,-68.61972300289688,prespecified,pixels,-68.61972300289688
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,hd95,202,142,713.3876851019741,653.6155450588351,-59.77214004313896,prespecified,pixels,-59.77214004313896
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,hd95,303,151,636.0219809512799,648.4180417059094,12.396060754629502,prespecified,pixels,12.396060754629502
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,101,159,0.09558836081025156,0.08653788036090135,-0.00905048044935021,prespecified,fraction of diagonal,-0.00905048044935021
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,202,142,0.07555087812711714,0.06842853435032516,-0.007122343776791981,prespecified,fraction of diagonal,-0.007122343776791981
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,303,151,0.06641047641752787,0.07052236554533284,0.0041118891278049685,prespecified,fraction of diagonal,0.0041118891278049685
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,101,159,0.2252673566607849,0.20627075476456558,-0.018996601896219323,prespecified,fraction of diagonal,-0.018996601896219323
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,202,142,0.1974933919650998,0.18094614433431827,-0.016547247630781525,prespecified,fraction of diagonal,-0.016547247630781525
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,303,151,0.17607556312732717,0.17950727373372385,0.0034317106063966873,prespecified,fraction of diagonal,0.0034317106063966873
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,precision,101,159,0.32374895964963385,0.4008184216866494,0.0770694620370155,supplementary,percentage points,7.706946203701549
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,precision,202,142,0.4350637400078232,0.5071101250290154,0.07204638502119225,supplementary,percentage points,7.2046385021192245
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,precision,303,151,0.4430567051547931,0.4815928874945483,0.038536182339755094,supplementary,percentage points,3.8536182339755096
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,recall,101,160,0.6416615304729548,0.48601428133511754,-0.15564724913783734,supplementary,percentage points,-15.564724913783735
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,recall,202,160,0.5582910811934276,0.4164562619255167,-0.141834819267911,supplementary,percentage points,-14.1834819267911
+C2_A,primary,segformer_mit_b0,final,full,arm_effect,recall,303,160,0.5438287718092598,0.5326735234900055,-0.01115524831925426,supplementary,percentage points,-1.115524831925426
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,dice,101,16,0.29074003866117903,0.3405843426937939,0.04984430403261486,prespecified,percentage points,4.984430403261486
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,dice,202,16,0.37630921672249934,0.37357490525043596,-0.0027343114720633777,prespecified,percentage points,-0.27343114720633777
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,dice,303,16,0.36196530402039123,0.4461789509573056,0.08421364693691435,prespecified,percentage points,8.421364693691435
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,iou,101,16,0.18915861339075365,0.2383126333367163,0.049154019945962635,prespecified,percentage points,4.915401994596263
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,iou,202,16,0.269133686545072,0.2655003857209821,-0.0036333008240899134,prespecified,percentage points,-0.36333008240899134
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,iou,303,16,0.2536760437475187,0.32952919016428056,0.07585314641676189,prespecified,percentage points,7.585314641676188
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,empty_failure,101,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,empty_failure,202,16,0.0,0.0625,0.0625,prespecified,percentage points,6.25
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,empty_failure,303,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd,101,16,309.31466677001725,255.9836259916364,-53.33104077838087,prespecified,pixels,-53.33104077838087
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd,202,15,305.9234532722366,212.56294100963842,-93.36051226259818,prespecified,pixels,-93.36051226259818
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd,303,16,256.38966274660777,217.29664649260593,-39.09301625400184,prespecified,pixels,-39.09301625400184
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95,101,16,765.7775969658425,653.4271536552153,-112.35044331062716,prespecified,pixels,-112.35044331062716
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95,202,15,823.3687880631927,678.4237472345372,-144.94504082865546,prespecified,pixels,-144.94504082865546
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95,303,16,709.3018531414212,554.6961055259196,-154.60574761550163,prespecified,pixels,-154.60574761550163
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd_normalized,101,16,0.08563030172890246,0.07086620030087465,-0.01476410142802781,prespecified,fraction of diagonal,-0.01476410142802781
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd_normalized,202,15,0.08469148224751649,0.05884566989696519,-0.0258458123505513,prespecified,fraction of diagonal,-0.0258458123505513
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,assd_normalized,303,16,0.07097860702960912,0.06015614325096122,-0.0108224637786479,prespecified,fraction of diagonal,-0.0108224637786479
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95_normalized,101,16,0.21199695239209126,0.18089399028386996,-0.031102962108221305,prespecified,fraction of diagonal,-0.031102962108221305
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95_normalized,202,15,0.22794042872992593,0.18781401729954184,-0.04012641143038409,prespecified,fraction of diagonal,-0.04012641143038409
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,hd95_normalized,303,16,0.1963622751407694,0.15356140521893857,-0.042800869921830825,prespecified,fraction of diagonal,-0.042800869921830825
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,precision,101,16,0.28207986127184714,0.42059238085301864,0.1385125195811715,supplementary,percentage points,13.85125195811715
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,precision,202,15,0.3296408300668683,0.4673439880085136,0.13770315794164528,supplementary,percentage points,13.770315794164528
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,precision,303,16,0.3391506139735647,0.4378546212289647,0.0987040072553999,supplementary,percentage points,9.87040072553999
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,recall,101,16,0.5785401024732513,0.49031502665964666,-0.08822507581360467,supplementary,percentage points,-8.822507581360467
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,recall,202,16,0.668404186873442,0.4875342735034127,-0.18086991337002944,supplementary,percentage points,-18.086991337002946
+C2_A,primary,segformer_mit_b0,final,registered_exposure,arm_effect,recall,303,16,0.6275557589375635,0.704776436207535,0.0772206772699715,supplementary,percentage points,7.7220677269971505
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,dice,101,144,0.29179388718485066,0.2819350442937242,-0.009858842891126485,prespecified,percentage points,-0.9858842891126485
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,dice,202,144,0.34245475958796284,0.2986955612688827,-0.04375919831908015,prespecified,percentage points,-4.375919831908015
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,dice,303,144,0.36035266875791566,0.32772460321132224,-0.03262806554659342,prespecified,percentage points,-3.262806554659342
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,iou,101,144,0.19795981067409324,0.18663537324784743,-0.01132443742624581,prespecified,percentage points,-1.1324437426245808
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,iou,202,144,0.24165073963018444,0.20782034364539617,-0.033830395984788264,prespecified,percentage points,-3.3830395984788266
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,iou,303,144,0.25511638182843477,0.22752369216287688,-0.02759268966555789,prespecified,percentage points,-2.759268966555789
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,empty_failure,101,144,0.0,0.006944444444444444,0.006944444444444444,prespecified,percentage points,0.6944444444444444
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,empty_failure,202,144,0.04861111111111111,0.08333333333333333,0.03472222222222222,prespecified,percentage points,3.472222222222222
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,empty_failure,303,144,0.034722222222222224,0.05555555555555555,0.02083333333333333,prespecified,percentage points,2.083333333333333
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,assd,101,143,349.3099544171773,318.92695127165814,-30.383003145519183,prespecified,pixels,-30.383003145519183
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,assd,202,127,269.00592955203626,251.26668762249616,-17.7392419295401,prespecified,pixels,-17.7392419295401
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,assd,303,135,237.9329339523239,259.1795455941505,21.246611641826604,prespecified,pixels,21.246611641826604
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,hd95,101,143,819.0765010579635,755.3497257818055,-63.72677527615792,prespecified,pixels,-63.72677527615792
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,hd95,202,127,700.3977910514365,650.6854424396574,-49.71234861177902,prespecified,pixels,-49.71234861177902
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,hd95,303,135,627.336959062078,659.5258267346491,32.188867672571064,prespecified,pixels,32.188867672571064
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,assd_normalized,101,143,0.09670254923893398,0.08829135505293231,-0.00841119418600167,prespecified,fraction of diagonal,-0.00841119418600167
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,assd_normalized,202,127,0.07447127921525894,0.06956036873458026,-0.004910910480678682,prespecified,fraction of diagonal,-0.004910910480678682
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,assd_normalized,303,135,0.06586906834498492,0.0717509548542954,0.0058818865093104855,prespecified,fraction of diagonal,0.0058818865093104855
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,hd95_normalized,101,143,0.2267521571384009,0.2091101130281399,-0.017642044110261018,prespecified,fraction of diagonal,-0.017642044110261018
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,hd95_normalized,202,127,0.1938972852605928,0.18013497823606353,-0.013762307024529269,prespecified,fraction of diagonal,-0.013762307024529269
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,hd95_normalized,303,135,0.17367121207388214,0.18258233963177248,0.008911127557890336,prespecified,fraction of diagonal,0.008911127557890336
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,precision,101,143,0.3284112363912044,0.39860595073097166,0.07019471433976729,supplementary,percentage points,7.019471433976729
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,precision,202,127,0.44751526480399895,0.5118069128660826,0.06429164806208361,supplementary,percentage points,6.429164806208361
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,precision,303,135,0.45537150114664243,0.48677668201491375,0.03140518086827126,supplementary,percentage points,3.1405180868271256
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,recall,101,144,0.6486750224729219,0.48553642074350317,-0.16313860172941874,supplementary,percentage points,-16.313860172941872
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,recall,202,144,0.5460562916734261,0.40855870508352826,-0.13749758658989783,supplementary,percentage points,-13.749758658989784
+C2_A,primary,segformer_mit_b0,final,not_registered,arm_effect,recall,303,144,0.5345257732394484,0.5135509776325021,-0.020974795606946015,supplementary,percentage points,-2.0974795606946017
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,dice,101,16,0.29074003866117903,0.3405843426937939,0.04984430403261486,prespecified,percentage points,4.984430403261486
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,dice,202,16,0.37630921672249934,0.37357490525043596,-0.0027343114720633777,prespecified,percentage points,-0.27343114720633777
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,dice,303,16,0.36196530402039123,0.4461789509573056,0.08421364693691435,prespecified,percentage points,8.421364693691435
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,iou,101,16,0.18915861339075365,0.2383126333367163,0.049154019945962635,prespecified,percentage points,4.915401994596263
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,iou,202,16,0.269133686545072,0.2655003857209821,-0.0036333008240899134,prespecified,percentage points,-0.36333008240899134
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,iou,303,16,0.2536760437475187,0.32952919016428056,0.07585314641676189,prespecified,percentage points,7.585314641676188
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,empty_failure,101,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,empty_failure,202,16,0.0,0.0625,0.0625,prespecified,percentage points,6.25
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,empty_failure,303,16,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,assd,101,16,309.31466677001725,255.9836259916364,-53.33104077838087,prespecified,pixels,-53.33104077838087
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,assd,202,15,305.9234532722366,212.56294100963842,-93.36051226259818,prespecified,pixels,-93.36051226259818
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,assd,303,16,256.38966274660777,217.29664649260593,-39.09301625400184,prespecified,pixels,-39.09301625400184
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,hd95,101,16,765.7775969658425,653.4271536552153,-112.35044331062716,prespecified,pixels,-112.35044331062716
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,hd95,202,15,823.3687880631927,678.4237472345372,-144.94504082865546,prespecified,pixels,-144.94504082865546
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,hd95,303,16,709.3018531414212,554.6961055259196,-154.60574761550163,prespecified,pixels,-154.60574761550163
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,assd_normalized,101,16,0.08563030172890246,0.07086620030087465,-0.01476410142802781,prespecified,fraction of diagonal,-0.01476410142802781
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,assd_normalized,202,15,0.08469148224751649,0.05884566989696519,-0.0258458123505513,prespecified,fraction of diagonal,-0.0258458123505513
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,assd_normalized,303,16,0.07097860702960912,0.06015614325096122,-0.0108224637786479,prespecified,fraction of diagonal,-0.0108224637786479
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,hd95_normalized,101,16,0.21199695239209126,0.18089399028386996,-0.031102962108221305,prespecified,fraction of diagonal,-0.031102962108221305
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,hd95_normalized,202,15,0.22794042872992593,0.18781401729954184,-0.04012641143038409,prespecified,fraction of diagonal,-0.04012641143038409
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,hd95_normalized,303,16,0.1963622751407694,0.15356140521893857,-0.042800869921830825,prespecified,fraction of diagonal,-0.042800869921830825
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,precision,101,16,0.28207986127184714,0.42059238085301864,0.1385125195811715,supplementary,percentage points,13.85125195811715
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,precision,202,15,0.3296408300668683,0.4673439880085136,0.13770315794164528,supplementary,percentage points,13.770315794164528
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,precision,303,16,0.3391506139735647,0.4378546212289647,0.0987040072553999,supplementary,percentage points,9.87040072553999
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,recall,101,16,0.5785401024732513,0.49031502665964666,-0.08822507581360467,supplementary,percentage points,-8.822507581360467
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,recall,202,16,0.668404186873442,0.4875342735034127,-0.18086991337002944,supplementary,percentage points,-18.086991337002946
+C2_A,primary,segformer_mit_b0,final,alternate_reference_canonical_subset,arm_effect,recall,303,16,0.6275557589375635,0.704776436207535,0.0772206772699715,supplementary,percentage points,7.7220677269971505
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,dice,101,16,0.29541544748279425,0.3485188482112732,0.05310340072847897,supplementary,percentage points,5.310340072847897
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,dice,202,16,0.3794511018905106,0.39730034666779346,0.017849244777282773,supplementary,percentage points,1.7849244777282773
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,dice,303,16,0.3671570340889616,0.4523111116642299,0.08515407757526826,supplementary,percentage points,8.515407757526825
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,iou,101,16,0.1907718490178536,0.24306946704099053,0.05229761802313693,supplementary,percentage points,5.229761802313693
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,iou,202,16,0.2679548645026526,0.28502906150973845,0.01707419700708586,supplementary,percentage points,1.7074197007085858
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,iou,303,16,0.2564801714499728,0.3302145629497228,0.07373439149974997,supplementary,percentage points,7.373439149974997
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,empty_failure,101,16,0.0,0.0,0.0,supplementary,percentage points,0.0
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,empty_failure,202,16,0.0,0.0625,0.0625,supplementary,percentage points,6.25
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,empty_failure,303,16,0.0,0.0,0.0,supplementary,percentage points,0.0
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,assd,101,16,308.31233342723,251.68778137970202,-56.62455204752794,supplementary,pixels,-56.62455204752794
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,assd,202,15,304.86943194475765,209.7605987234286,-95.10883322132912,supplementary,pixels,-95.10883322132912
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,assd,303,16,255.73703681120344,215.8085812772511,-39.92845553395236,supplementary,pixels,-39.92845553395236
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,hd95,101,16,765.9311186239008,661.1341297470947,-104.79698887680614,supplementary,pixels,-104.79698887680614
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,hd95,202,15,832.3571829338372,687.2037557295797,-145.15342720425753,supplementary,pixels,-145.15342720425753
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,hd95,303,16,712.6328223269009,560.6639370494147,-151.96888527748615,supplementary,pixels,-151.96888527748615
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,assd_normalized,101,16,0.08535281696727734,0.06967694382577211,-0.01567587314150524,supplementary,fraction of diagonal,-0.01567587314150524
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,assd_normalized,202,15,0.08439968824614177,0.05806987281620721,-0.026329815429934567,supplementary,fraction of diagonal,-0.026329815429934567
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,assd_normalized,303,16,0.07079793484762582,0.05974418905973671,-0.01105374578788912,supplementary,fraction of diagonal,-0.01105374578788912
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,hd95_normalized,101,16,0.21203945314395906,0.1830275803106751,-0.029011872833283946,supplementary,fraction of diagonal,-0.029011872833283946
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,hd95_normalized,202,15,0.2304287651960531,0.19024466433113515,-0.040184100864917895,supplementary,fraction of diagonal,-0.040184100864917895
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,hd95_normalized,303,16,0.1972844166589224,0.15521353254726897,-0.04207088411165343,supplementary,fraction of diagonal,-0.04207088411165343
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,precision,101,16,0.2853952076752589,0.42864800204478093,0.143252794369522,supplementary,percentage points,14.3252794369522
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,precision,202,15,0.3224360786614969,0.48254608069362614,0.1601100020321292,supplementary,percentage points,16.01100020321292
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,precision,303,16,0.3382819178021923,0.4365689273548406,0.09828700955264823,supplementary,percentage points,9.828700955264823
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,recall,101,16,0.5725433514348335,0.4929957091203837,-0.07954764231444975,supplementary,percentage points,-7.954764231444974
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,recall,202,16,0.6733103790760804,0.501544299120107,-0.17176607995597337,supplementary,percentage points,-17.176607995597337
+C2_A,primary,segformer_mit_b0,final,alternate_reference,arm_effect,recall,303,16,0.6286075300779683,0.708592369792927,0.07998483971495862,supplementary,percentage points,7.998483971495862
+C2_A,primary,segformer_mit_b0,final,alternate_reference,control_alternate_minus_canonical,dice,101,16,0.29074003866117903,0.2954154474827942,0.004675408821615157,prespecified,percentage points,0.4675408821615157
+C2_A,primary,segformer_mit_b0,final,alternate_reference,control_alternate_minus_canonical,dice,202,16,0.37630921672249934,0.3794511018905106,0.0031418851680112825,prespecified,percentage points,0.31418851680112825
+C2_A,primary,segformer_mit_b0,final,alternate_reference,control_alternate_minus_canonical,dice,303,16,0.36196530402039123,0.3671570340889616,0.005191730068570377,prespecified,percentage points,0.5191730068570377
+C2_A,primary,segformer_mit_b0,final,alternate_reference,control_alternate_minus_canonical,iou,101,16,0.18915861339075365,0.19077184901785357,0.0016132356270999182,prespecified,percentage points,0.16132356270999182
+C2_A,primary,segformer_mit_b0,final,alternate_reference,control_alternate_minus_canonical,iou,202,16,0.269133686545072,0.2679548645026526,-0.0011788220424194251,prespecified,percentage points,-0.11788220424194251
+C2_A,primary,segformer_mit_b0,final,alternate_reference,control_alternate_minus_canonical,iou,303,16,0.2536760437475187,0.2564801714499728,0.00280412770245414,prespecified,percentage points,0.280412770245414
+C2_A,primary,segformer_mit_b0,final,alternate_reference,exposure_alternate_minus_canonical,dice,101,16,0.3405843426937939,0.3485188482112732,0.007934505517479318,prespecified,percentage points,0.7934505517479318
+C2_A,primary,segformer_mit_b0,final,alternate_reference,exposure_alternate_minus_canonical,dice,202,16,0.37357490525043596,0.39730034666779346,0.023725441417357496,prespecified,percentage points,2.37254414173575
+C2_A,primary,segformer_mit_b0,final,alternate_reference,exposure_alternate_minus_canonical,dice,303,16,0.4461789509573056,0.4523111116642299,0.0061321607069242945,prespecified,percentage points,0.6132160706924294
+C2_A,primary,segformer_mit_b0,final,alternate_reference,exposure_alternate_minus_canonical,iou,101,16,0.2383126333367163,0.24306946704099047,0.004756833704274183,prespecified,percentage points,0.47568337042741826
+C2_A,primary,segformer_mit_b0,final,alternate_reference,exposure_alternate_minus_canonical,iou,202,16,0.2655003857209821,0.28502906150973834,0.019528675788756222,prespecified,percentage points,1.9528675788756222
+C2_A,primary,segformer_mit_b0,final,alternate_reference,exposure_alternate_minus_canonical,iou,303,16,0.32952919016428056,0.33021456294972285,0.0006853727854422842,prespecified,percentage points,0.06853727854422842
+C2_A,primary,segformer_mit_b0,final,alternate_reference,reference_by_arm_difference_in_differences,dice,101,16,0.04984430403261494,0.05310340072847896,0.003259096695864022,prespecified,percentage points,0.3259096695864022
+C2_A,primary,segformer_mit_b0,final,alternate_reference,reference_by_arm_difference_in_differences,dice,202,16,-0.0027343114720634176,0.01784924477728278,0.0205835562493462,prespecified,percentage points,2.0583556249346198
+C2_A,primary,segformer_mit_b0,final,alternate_reference,reference_by_arm_difference_in_differences,dice,303,16,0.08421364693691435,0.08515407757526824,0.0009404306383538896,prespecified,percentage points,0.09404306383538896
+C2_A,primary,segformer_mit_b0,final,alternate_reference,reference_by_arm_difference_in_differences,iou,101,16,0.0491540199459626,0.05229761802313694,0.0031435980771743408,prespecified,percentage points,0.3143598077174341
+C2_A,primary,segformer_mit_b0,final,alternate_reference,reference_by_arm_difference_in_differences,iou,202,16,-0.0036333008240899403,0.01707419700708586,0.0207074978311758,prespecified,percentage points,2.07074978311758
+C2_A,primary,segformer_mit_b0,final,alternate_reference,reference_by_arm_difference_in_differences,iou,303,16,0.07585314641676193,0.07373439149974999,-0.002118754917011939,prespecified,percentage points,-0.2118754917011939
+C2_B,primary,unet,final,full,arm_effect,dice,101,160,0.4583365497484782,0.43379025653172276,-0.024546293216755444,prespecified,percentage points,-2.4546293216755446
+C2_B,primary,unet,final,full,arm_effect,dice,202,160,0.4733926302759127,0.42155064705530887,-0.05184198322060385,prespecified,percentage points,-5.184198322060385
+C2_B,primary,unet,final,full,arm_effect,dice,303,160,0.43408436547910084,0.40021244155497604,-0.0338719239241248,prespecified,percentage points,-3.38719239241248
+C2_B,primary,unet,final,full,arm_effect,iou,101,160,0.3546703770675578,0.33938718658698247,-0.015283190480575304,prespecified,percentage points,-1.5283190480575304
+C2_B,primary,unet,final,full,arm_effect,iou,202,160,0.36658262902923555,0.32587451787183486,-0.040708111157400695,prespecified,percentage points,-4.070811115740069
+C2_B,primary,unet,final,full,arm_effect,iou,303,160,0.3345993967444685,0.3056401997437454,-0.02895919700072308,prespecified,percentage points,-2.895919700072308
+C2_B,primary,unet,final,full,arm_effect,empty_failure,101,160,0.10625,0.15625,0.05,prespecified,percentage points,5.0
+C2_B,primary,unet,final,full,arm_effect,empty_failure,202,160,0.10625,0.1375,0.031250000000000014,prespecified,percentage points,3.1250000000000013
+C2_B,primary,unet,final,full,arm_effect,empty_failure,303,160,0.13125,0.1875,0.056249999999999994,prespecified,percentage points,5.624999999999999
+C2_B,primary,unet,final,full,arm_effect,assd,101,133,153.38815856702195,174.00336920897064,20.615210641948693,prespecified,pixels,20.615210641948693
+C2_B,primary,unet,final,full,arm_effect,assd,202,136,144.36453376027805,153.27265741794668,8.908123657668625,prespecified,pixels,8.908123657668625
+C2_B,primary,unet,final,full,arm_effect,assd,303,127,147.40288161104348,173.53986789945313,26.136986288409645,prespecified,pixels,26.136986288409645
+C2_B,primary,unet,final,full,arm_effect,hd95,101,133,475.6910452083415,494.1828748643356,18.49182965599408,prespecified,pixels,18.49182965599408
+C2_B,primary,unet,final,full,arm_effect,hd95,202,136,480.61047252528846,450.6263993474987,-29.984073177789753,prespecified,pixels,-29.984073177789753
+C2_B,primary,unet,final,full,arm_effect,hd95,303,127,438.6943791157551,477.10280368287624,38.40842456712113,prespecified,pixels,38.40842456712113
+C2_B,primary,unet,final,full,arm_effect,assd_normalized,101,133,0.042463794028560396,0.048170884241607065,0.005707090213046669,prespecified,fraction of diagonal,0.005707090213046669
+C2_B,primary,unet,final,full,arm_effect,assd_normalized,202,136,0.039965704549135894,0.042431818828843476,0.002466114279707582,prespecified,fraction of diagonal,0.002466114279707582
+C2_B,primary,unet,final,full,arm_effect,assd_normalized,303,127,0.04080683712760446,0.04804256909444582,0.007235731966841359,prespecified,fraction of diagonal,0.007235731966841359
+C2_B,primary,unet,final,full,arm_effect,hd95_normalized,101,133,0.13168973898419628,0.13680899494931859,0.005119255965122305,prespecified,fraction of diagonal,0.005119255965122305
+C2_B,primary,unet,final,full,arm_effect,hd95_normalized,202,136,0.13305162734818,0.12475087245644824,-0.008300754891731751,prespecified,fraction of diagonal,-0.008300754891731751
+C2_B,primary,unet,final,full,arm_effect,hd95_normalized,303,127,0.12144762627239565,0.13208056850872268,0.010632942236327034,prespecified,fraction of diagonal,0.010632942236327034
+C2_B,primary,unet,final,full,arm_effect,precision,101,133,0.7654187776237501,0.7876168183449884,0.022198040721238387,supplementary,percentage points,2.219804072123839
+C2_B,primary,unet,final,full,arm_effect,precision,202,136,0.7645263790252237,0.8142270858667997,0.04970070684157612,supplementary,percentage points,4.970070684157612
+C2_B,primary,unet,final,full,arm_effect,precision,303,127,0.7761874412077183,0.8266246644570288,0.050437223249310395,supplementary,percentage points,5.043722324931039
+C2_B,primary,unet,final,full,arm_effect,recall,101,160,0.4336150666416481,0.40452278785857415,-0.029092278783073966,supplementary,percentage points,-2.9092278783073966
+C2_B,primary,unet,final,full,arm_effect,recall,202,160,0.45841703045328525,0.38648653033247593,-0.07193050012080927,supplementary,percentage points,-7.193050012080928
+C2_B,primary,unet,final,full,arm_effect,recall,303,160,0.4075203450570248,0.35617706522481946,-0.051343279832205324,supplementary,percentage points,-5.134327983220532
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,dice,101,160,0.2916885023324835,0.33983650118517506,0.048147998852691554,prespecified,percentage points,4.814799885269156
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,dice,202,160,0.3458402053014165,0.3746877215593872,0.028847516257970662,prespecified,percentage points,2.8847516257970662
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,dice,303,160,0.3605139322841632,0.3846117296294168,0.024097797345253635,prespecified,percentage points,2.4097797345253635
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,iou,101,160,0.1970796909457593,0.23148524930051328,0.03440555835475398,prespecified,percentage points,3.440555835475398
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,iou,202,160,0.24439903432167304,0.26492079805013014,0.0205217637284571,prespecified,percentage points,2.05217637284571
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,iou,303,160,0.2549723480203431,0.2760862218702755,0.021113873849932407,prespecified,percentage points,2.1113873849932405
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,101,160,0.0,0.0,0.0,prespecified,percentage points,0.0
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,202,160,0.04375,0.05,0.0062500000000000056,prespecified,percentage points,0.6250000000000006
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,empty_failure,303,160,0.03125,0.03125,0.0,prespecified,percentage points,0.0
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,assd,101,160,349.2517652445265,310.42042742283763,-38.83133782168886,prespecified,pixels,-38.83133782168886
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,assd,202,148,272.5881864120615,245.79563905014757,-26.792547361913904,prespecified,pixels,-26.792547361913904
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,assd,303,153,236.73544220314528,209.5828391775413,-27.15260302560398,prespecified,pixels,-27.15260302560398
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,hd95,101,160,817.7541646633144,781.2127527796405,-36.54141188367396,prespecified,pixels,-36.54141188367396
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,hd95,202,148,710.7808421576233,652.3058410591748,-58.4750010984485,prespecified,pixels,-58.4750010984485
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,hd95,303,153,629.7015646497481,585.0206165519681,-44.68094809777995,prespecified,pixels,-44.68094809777995
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,101,160,0.0966864402180994,0.08593641918311092,-0.010750021034988483,prespecified,fraction of diagonal,-0.010750021034988483
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,202,148,0.07546298691214119,0.06804577020320175,-0.007417216708939439,prespecified,fraction of diagonal,-0.007417216708939439
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,assd_normalized,303,153,0.06553755616397257,0.05802066207651457,-0.007516894087457995,prespecified,fraction of diagonal,-0.007516894087457995
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,101,160,0.226386083115325,0.21627000243323563,-0.010116080682089357,prespecified,fraction of diagonal,-0.010116080682089357
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,202,148,0.19677171668789556,0.18058356744833476,-0.0161881492395608,prespecified,fraction of diagonal,-0.0161881492395608
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,hd95_normalized,303,153,0.17432582665151095,0.16195640651667112,-0.012369420134839826,prespecified,fraction of diagonal,-0.012369420134839826
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,precision,101,160,0.3217454138148395,0.3799555864214367,0.058210172606597166,supplementary,percentage points,5.821017260659716
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,precision,202,148,0.4268583117261898,0.4308713276995603,0.004013015973370613,supplementary,percentage points,0.40130159733706133
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,precision,303,153,0.4537327568852258,0.5118316004200442,0.05809884353481841,supplementary,percentage points,5.8098843534818405
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,recall,101,160,0.6416615304729548,0.6008895020500213,-0.04077202842293353,supplementary,percentage points,-4.077202842293353
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,recall,202,160,0.5582910811934276,0.5995828859185621,0.04129180472513447,supplementary,percentage points,4.129180472513447
+C2_B,primary,segformer_mit_b0,final,full,arm_effect,recall,303,160,0.5438287718092598,0.488795007902214,-0.055033763907045764,supplementary,percentage points,-5.5033763907045765

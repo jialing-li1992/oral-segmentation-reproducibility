@@ -1,0 +1,34 @@
+{
+  "protocol": "R2.1",
+  "primary_split": "primary",
+  "allocation_seed": 261214,
+  "training_seeds": [101, 202, 303],
+  "models": ["unet", "segformer_mit_b0"],
+  "target_size": 512,
+  "updates": 6000,
+  "warmup_updates": 300,
+  "validation_interval": 100,
+  "gradient_accumulation": 8,
+  "learning_rate": 0.0003,
+  "minimum_learning_rate": 0.000001,
+  "weight_decay": 0.0001,
+  "prediction_threshold": 0.5,
+  "initialization": "scratch",
+  "validation_metric": "equal_patient_or_image_identity_macro_dice",
+  "validation_tie_break": "earliest_update",
+  "precision": {"cuda": "bfloat16", "mps": "float32", "cpu": "float32"},
+  "smoke": {
+    "target_size": 64,
+    "updates": 2,
+    "warmup_updates": 1,
+    "validation_interval": 1,
+    "gradient_accumulation": 2
+  },
+  "experiments": {
+    "C1": {"dataset": "SMART-OM", "manifest_experiment": "C1", "train": 170, "validation": 15, "test": 25, "test_exposed": 25, "training_reference": null},
+    "C2_A": {"dataset": "OralTriD", "manifest_experiment": "C2_A", "train": 430, "validation": 157, "test": 160, "test_exposed": 16, "training_reference": "different_reference"},
+    "C2_B": {"dataset": "OralTriD", "manifest_experiment": "C2_B", "train": 430, "validation": 157, "test": 160, "test_exposed": 0, "upweighted": 14, "training_reference": null, "reuse_control": "C2_A"},
+    "C2_A_SAME": {"dataset": "OralTriD", "manifest_experiment": "C2_A", "train": 430, "validation": 157, "test": 160, "test_exposed": 16, "training_reference": "same_reference", "reuse_control": "C2_A"},
+    "C2_A_SMART": {"dataset": "SMART-OM", "manifest_experiment": "SMART_DUPLICATE", "train": 170, "validation": 15, "test": 25, "test_exposed": 25, "training_reference": null, "reuse_control": "C1"}
+  }
+}
