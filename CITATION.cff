@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the study, this software version, and the SMART-OM and OralTriD dataset releases used in your work. No software DOI has been assigned."
+title: "Oral photograph segmentation: evaluation protocol sensitivity and reproducibility materials"
+type: software
+version: "2.4.1-rc1"
+authors:
+  - name: "Oral photograph segmentation study team"
